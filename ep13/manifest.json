@@ -1,0 +1,41 @@
+{
+ "id": "tr-a2-ep13",
+ "order": 13,
+ "level": "A2",
+ "language": "tr",
+ "titleEn": "Sokak Şenliği",
+ "titleAr": "حفلة الشارع",
+ "durationSeconds": 701.52,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 16545723,
+   "sha256": "cc64b4b93100fd5ff7844f1540cab27dcb4c430aaa67dda59197aab766fa0a55"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 11368250,
+   "sha256": "ae70c8c29afa7fa59a834974ec3cd0bba2c5e117f92425dd9050bafacdfb70de"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 9159191,
+   "sha256": "f1acc6f6772b43b6e6f7b19f48db84c07a9c29f450e0dd01774005df736e195e"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 186,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/turkish-podcasts-a2/main/ep13/lines/",
+  "ext": "mp3",
+  "count": 186,
+  "ver": "79b70edb",
+  "prefix": "tr-a2-ep13"
+ },
+ "arVtt": "ep13.ar.vtt",
+ "arVttBytes": 16114,
+ "arVttSha256": "125be6413c4a56a02a37e8b3bbd9d443f5f68ef3e06fc8cf1c4436adde09a7ed",
+ "arabicLatinLines": []
+}

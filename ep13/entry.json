@@ -1,0 +1,1522 @@
+{
+ "id": "tr-a2-ep13",
+ "kind": "podcast",
+ "level": "A2",
+ "order": 13,
+ "titleEn": "Sokak Şenliği",
+ "titleAr": "حفلة الشارع",
+ "productionStatus": "ready",
+ "voiceRevision": "tr-aoede-charon-1",
+ "producerReleaseHold": false,
+ "releaseStatus": "preview_ready",
+ "holdReasons": [],
+ "durationSeconds": 701.52,
+ "renditions": [],
+ "missing": [
+  "quizzes"
+ ],
+ "sentences": [],
+ "quiz": [],
+ "quizAvailable": false,
+ "arVtt": null,
+ "mediaNeedsReverify": false,
+ "contentMissing": false,
+ "format": "dialogue",
+ "transcript": [
+  {
+   "n": 1,
+   "speaker": "Elif",
+   "en": "Herkese merhaba ve «Türkçe Kolay»a tekrar hoş geldiniz. Türkçeyi adım adım öğreten podcast.",
+   "ar": "مرحباً بعودتكم إلى «توركجه كولاي»، البودكاست الذي يعلّمكم التركية خطوة بخطوة.",
+   "start": 0.0,
+   "end": 7.48
+  },
+  {
+   "n": 2,
+   "speaker": "Elif",
+   "en": "Bu, ikinci seviye, on üçüncü bölüm.",
+   "ar": "هذا هو المستوى المبتدئ الثاني، الحلقة الثالثة عشرة.",
+   "start": 7.83,
+   "end": 10.91
+  },
+  {
+   "n": 3,
+   "speaker": "Elif",
+   "en": "Bugün «Sokak Şenliği» hikâyesini dinleyeceksiniz.",
+   "ar": "اليوم تستمعون إلى قصة «حفلة الشارع».",
+   "start": 11.26,
+   "end": 14.9
+  },
+  {
+   "n": 4,
+   "speaker": "Elif",
+   "en": "Mahallede bir sokak şenliği düzenleniyor. Elif ilk kez bir stant açıyor.",
+   "ar": "في الحي تُنظَّم حفلة في الشارع. وتفتح إليف كشكاً لأول مرة.",
+   "start": 15.25,
+   "end": 20.93
+  },
+  {
+   "n": 5,
+   "speaker": "Elif",
+   "en": "Hazırlık, kalabalık, yağmur ve bir sürpriz: hepsi bugünkü hikâyede.",
+   "ar": "التحضير، والزحام، والمطر، ومفاجأة: كل ذلك في قصة اليوم.",
+   "start": 21.28,
+   "end": 28.24
+  },
+  {
+   "n": 6,
+   "speaker": "Elif",
+   "en": "Bir mahalle birlikte çalışınca neler olur? Dinleyelim.",
+   "ar": "ماذا يحدث حين يعمل حي معاً؟ لنستمع.",
+   "start": 28.59,
+   "end": 32.51
+  },
+  {
+   "n": 7,
+   "speaker": "Elif",
+   "en": "Önce konuşmayı dinleyin, sonra bir daha dinleyin ve yüksek sesle tekrar edin.",
+   "ar": "استمعوا إلى المحادثة أولاً، ثم استمعوا مرة أخرى وكرّروا بصوت عالٍ.",
+   "start": 32.86,
+   "end": 39.98
+  },
+  {
+   "n": 8,
+   "speaker": "Elif",
+   "en": "Hikâye üç bölümden oluşuyor. Her bölümden sonra önemli cümleleri tekrar ediyorum.",
+   "ar": "تتكوّن القصة من ثلاثة أجزاء. بعد كل جزء أكرّر الجمل المهمة.",
+   "start": 40.33,
+   "end": 46.69
+  },
+  {
+   "n": 9,
+   "speaker": "Elif",
+   "en": "Sonunda on cümle tekrar ediyoruz ve siz yüksek sesle cevap veriyorsunuz.",
+   "ar": "وفي النهاية نراجع عشر جمل، وأنتم تجيبون بصوت عالٍ.",
+   "start": 47.04,
+   "end": 53.12
+  },
+  {
+   "n": 10,
+   "speaker": "Elif",
+   "en": "Hazır mısınız? Başlayalım.",
+   "ar": "هل أنتم مستعدون؟ لنبدأ.",
+   "start": 54.12,
+   "end": 56.4
+  },
+  {
+   "n": 11,
+   "speaker": "Elif",
+   "en": "Birinci bölüm: hazırlık.",
+   "ar": "الجزء الأولى: التحضير.",
+   "start": 57.4,
+   "end": 59.84
+  },
+  {
+   "n": 12,
+   "speaker": "Kerem",
+   "en": "Elif, cumartesi sokak şenliği var. Biliyor musun?",
+   "ar": "إليف، السبت هناك حفلة في الشارع. هل تعرفين؟",
+   "start": 60.19,
+   "end": 63.79
+  },
+  {
+   "n": 13,
+   "speaker": "Elif",
+   "en": "Duyduydum. Bütün sokak konuşuyor.",
+   "ar": "سمعت. الشارع كله يتكلم عنه.",
+   "start": 64.14,
+   "end": 67.02
+  },
+  {
+   "n": 14,
+   "speaker": "Kerem",
+   "en": "Sen de bir şey yapmak ister misin?",
+   "ar": "هل تريدين أن تفعلي شيئاً أيضاً؟",
+   "start": 67.37,
+   "end": 69.57
+  },
+  {
+   "n": 15,
+   "speaker": "Elif",
+   "en": "Ne yapabilirim?",
+   "ar": "وماذا أستطيع أن أفعل؟",
+   "start": 69.92,
+   "end": 71.28
+  },
+  {
+   "n": 16,
+   "speaker": "Kerem",
+   "en": "Bir stant açabilirsin. Ya da yardım edebilirsin.",
+   "ar": "يمكنك أن تفتحي كشكاً. أو أن تساعدي.",
+   "start": 71.63,
+   "end": 74.87
+  },
+  {
+   "n": 17,
+   "speaker": "Elif",
+   "en": "Ben hiç stant açmadım.",
+   "ar": "لم أفتح كشكاً أبداً.",
+   "start": 75.22,
+   "end": 77.26
+  },
+  {
+   "n": 18,
+   "speaker": "Kerem",
+   "en": "Herkesin bir ilki vardır.",
+   "ar": "لكل واحد بدايته الأولى.",
+   "start": 77.61,
+   "end": 80.13
+  },
+  {
+   "n": 19,
+   "speaker": "Elif",
+   "en": "Ne satabilirim?",
+   "ar": "وماذا أبيع؟",
+   "start": 80.48,
+   "end": 82.12
+  },
+  {
+   "n": 20,
+   "speaker": "Kerem",
+   "en": "Börek satabilirsin. Artık börek yapmayı biliyorsun.",
+   "ar": "يمكنك بيع بوريك. الآن تعرفين صنعه.",
+   "start": 82.47,
+   "end": 86.15
+  },
+  {
+   "n": 21,
+   "speaker": "Elif",
+   "en": "Doğru! Börek yapabilirim.",
+   "ar": "صحيح! أستطيع صنع بوريك.",
+   "start": 86.5,
+   "end": 88.78
+  },
+  {
+   "n": 22,
+   "speaker": "Kerem",
+   "en": "Bir de ayran yap.",
+   "ar": "واصنعي عيراناً أيضاً.",
+   "start": 89.13,
+   "end": 90.85
+  },
+  {
+   "n": 23,
+   "speaker": "Elif",
+   "en": "Kaç tane yapmam gerek?",
+   "ar": "كم واحدة يجب أن أصنع؟",
+   "start": 91.2,
+   "end": 93.2
+  },
+  {
+   "n": 24,
+   "speaker": "Kerem",
+   "en": "Yüz tane yeter herhalde.",
+   "ar": "مائة تكفي على الأغلب.",
+   "start": 93.55,
+   "end": 95.35
+  },
+  {
+   "n": 25,
+   "speaker": "Elif",
+   "en": "Yüz mü? Bu çok fazla!",
+   "ar": "مائة؟ هذا كثير جداً!",
+   "start": 95.7,
+   "end": 98.38
+  },
+  {
+   "n": 26,
+   "speaker": "Kerem",
+   "en": "Komşun Fatma da yardım eder.",
+   "ar": "جارتك فاطمة ستساعد أيضاً.",
+   "start": 98.73,
+   "end": 101.17
+  },
+  {
+   "n": 27,
+   "speaker": "Elif",
+   "en": "Onu arayayım.",
+   "ar": "سأتصل بها.",
+   "start": 101.52,
+   "end": 102.8
+  },
+  {
+   "n": 28,
+   "speaker": "Kerem",
+   "en": "Ne dedi?",
+   "ar": "وماذا قالت؟",
+   "start": 103.15,
+   "end": 104.23
+  },
+  {
+   "n": 29,
+   "speaker": "Elif",
+   "en": "«Tabii, birlikte yaparız» dedi.",
+   "ar": "قالت: «طبعاً، نصنعه معاً».",
+   "start": 104.58,
+   "end": 107.38
+  },
+  {
+   "n": 30,
+   "speaker": "Kerem",
+   "en": "İşte mahalle bu.",
+   "ar": "هذه هي الجيرة.",
+   "start": 107.73,
+   "end": 109.33
+  },
+  {
+   "n": 31,
+   "speaker": "Elif",
+   "en": "Kaçta başlıyor?",
+   "ar": "متى تبدأ؟",
+   "start": 109.68,
+   "end": 111.4
+  },
+  {
+   "n": 32,
+   "speaker": "Kerem",
+   "en": "Saat on birde. Akşam altıya kadar.",
+   "ar": "في الحادية عشرة. حتى السادسة مساءً.",
+   "start": 111.75,
+   "end": 115.31
+  },
+  {
+   "n": 33,
+   "speaker": "Elif",
+   "en": "Fiyat ne olsun?",
+   "ar": "وكم يكون السعر؟",
+   "start": 115.66,
+   "end": 117.3
+  },
+  {
+   "n": 34,
+   "speaker": "Kerem",
+   "en": "Börek elli lira, ayran yirmi lira.",
+   "ar": "البوريك خمسون ليرة، والعيران عشرون.",
+   "start": 117.65,
+   "end": 120.65
+  },
+  {
+   "n": 35,
+   "speaker": "Elif",
+   "en": "Çok ucuz değil mi?",
+   "ar": "أليس رخيصاً جداً؟",
+   "start": 121.0,
+   "end": 122.72
+  },
+  {
+   "n": 36,
+   "speaker": "Kerem",
+   "en": "Bu bir şenlik. Amaç para değil.",
+   "ar": "هذه حفلة. الهدف ليس المال.",
+   "start": 123.07,
+   "end": 125.79
+  },
+  {
+   "n": 37,
+   "speaker": "Elif",
+   "en": "Peki amaç ne?",
+   "ar": "فما الهدف؟",
+   "start": 126.14,
+   "end": 128.02
+  },
+  {
+   "n": 38,
+   "speaker": "Kerem",
+   "en": "Komşuları tanımak.",
+   "ar": "أن نتعرّف على الجيران.",
+   "start": 128.37,
+   "end": 130.21
+  },
+  {
+   "n": 39,
+   "speaker": "Elif",
+   "en": "Birinci bölümün önemli cümleleri.",
+   "ar": "الجمل المهمة في الجزء الأولى.",
+   "start": 131.21,
+   "end": 133.89
+  },
+  {
+   "n": 40,
+   "speaker": "Elif",
+   "en": "Cumartesi sokak şenliği var.",
+   "ar": "السبت هناك حفلة في الشارع.",
+   "start": 134.24,
+   "end": 136.76
+  },
+  {
+   "n": 41,
+   "speaker": "Elif",
+   "en": "Bir daha: Cumartesi sokak şenliği var.",
+   "ar": "مرة أخرى: السبت هناك حفلة في الشارع.",
+   "start": 137.11,
+   "end": 141.47
+  },
+  {
+   "n": 42,
+   "speaker": "Elif",
+   "en": "Elif ilk kez stant açacak.",
+   "ar": "ستفتح إليف كشكاً لأول مرة.",
+   "start": 141.82,
+   "end": 144.5
+  },
+  {
+   "n": 43,
+   "speaker": "Elif",
+   "en": "Bir daha: Elif ilk kez stant açacak.",
+   "ar": "مرة أخرى: ستفتح إليف كشكاً لأول مرة.",
+   "start": 144.85,
+   "end": 148.69
+  },
+  {
+   "n": 44,
+   "speaker": "Elif",
+   "en": "Börek ve ayran satacak.",
+   "ar": "ستبيع بوريكاً وعيراناً.",
+   "start": 149.04,
+   "end": 151.32
+  },
+  {
+   "n": 45,
+   "speaker": "Elif",
+   "en": "Bir daha: Börek ve ayran satacak.",
+   "ar": "مرة أخرى: ستبيع بوريكاً وعيراناً.",
+   "start": 151.67,
+   "end": 155.87
+  },
+  {
+   "n": 46,
+   "speaker": "Elif",
+   "en": "Fatma ona yardım edecek.",
+   "ar": "فاطمة ستساعدها.",
+   "start": 156.22,
+   "end": 158.62
+  },
+  {
+   "n": 47,
+   "speaker": "Elif",
+   "en": "Bir daha: Fatma ona yardım edecek.",
+   "ar": "مرة أخرى: فاطمة ستساعدها.",
+   "start": 158.97,
+   "end": 163.09
+  },
+  {
+   "n": 48,
+   "speaker": "Elif",
+   "en": "Börek elli lira, ayran yirmi lira.",
+   "ar": "البوريك خمسون ليرة، والعيران عشرون.",
+   "start": 163.44,
+   "end": 167.08
+  },
+  {
+   "n": 49,
+   "speaker": "Elif",
+   "en": "Bir daha: Börek elli lira, ayran yirmi lira.",
+   "ar": "مرة أخرى: البوريك خمسون ليرة، والعيران عشرون.",
+   "start": 167.43,
+   "end": 172.71
+  },
+  {
+   "n": 50,
+   "speaker": "Elif",
+   "en": "Amaç para değil, komşuları tanımak.",
+   "ar": "الهدف ليس المال، بل التعرّف على الجيران.",
+   "start": 173.06,
+   "end": 176.1
+  },
+  {
+   "n": 51,
+   "speaker": "Elif",
+   "en": "Bir daha: Amaç para değil, komşuları tanımak.",
+   "ar": "مرة أخرى: الهدف ليس المال، بل التعرّف على الجيران.",
+   "start": 176.45,
+   "end": 180.77
+  },
+  {
+   "n": 52,
+   "speaker": "Elif",
+   "en": "Ikinci bölüm: şenlik.",
+   "ar": "الجزء الثانية: الحفلة.",
+   "start": 181.77,
+   "end": 184.01
+  },
+  {
+   "n": 53,
+   "speaker": "Kerem",
+   "en": "Stant nasıl gidiyor?",
+   "ar": "كيف يسير الكشك؟",
+   "start": 184.36,
+   "end": 185.96
+  },
+  {
+   "n": 54,
+   "speaker": "Elif",
+   "en": "Çok yorucu ama çok güzel.",
+   "ar": "مرهق جداً لكنه جميل جداً.",
+   "start": 186.31,
+   "end": 189.55
+  },
+  {
+   "n": 55,
+   "speaker": "Kerem",
+   "en": "Kaç tane sattın?",
+   "ar": "وكم بعتِ؟",
+   "start": 189.9,
+   "end": 191.58
+  },
+  {
+   "n": 56,
+   "speaker": "Elif",
+   "en": "Öğlene kadar kırk tane.",
+   "ar": "حتى الظهر أربعين.",
+   "start": 191.93,
+   "end": 194.37
+  },
+  {
+   "n": 57,
+   "speaker": "Kerem",
+   "en": "Çok iyi!",
+   "ar": "جيد جداً!",
+   "start": 194.72,
+   "end": 195.76
+  },
+  {
+   "n": 58,
+   "speaker": "Elif",
+   "en": "Sonra yağmur başladı.",
+   "ar": "ثم بدأ المطر.",
+   "start": 196.11,
+   "end": 198.27
+  },
+  {
+   "n": 59,
+   "speaker": "Kerem",
+   "en": "Yağmur mu? Ne oldu?",
+   "ar": "مطر؟ وماذا حدث؟",
+   "start": 198.62,
+   "end": 200.78
+  },
+  {
+   "n": 60,
+   "speaker": "Elif",
+   "en": "Herkes kaçtı. Ben de şemsiye açtım.",
+   "ar": "هرب الجميع. وأنا فتحت مظلة.",
+   "start": 201.13,
+   "end": 203.93
+  },
+  {
+   "n": 61,
+   "speaker": "Kerem",
+   "en": "Börekler ıslandı mı?",
+   "ar": "هل ابتلّ البوريك؟",
+   "start": 204.28,
+   "end": 206.28
+  },
+  {
+   "n": 62,
+   "speaker": "Elif",
+   "en": "Biraz. Ama Fatma hemen naylon getirdi.",
+   "ar": "قليلاً. لكن فاطمة أحضرت نايلوناً فوراً.",
+   "start": 206.63,
+   "end": 209.87
+  },
+  {
+   "n": 63,
+   "speaker": "Kerem",
+   "en": "Ya müşteriler?",
+   "ar": "وماذا عن الزبائن؟",
+   "start": 210.22,
+   "end": 211.66
+  },
+  {
+   "n": 64,
+   "speaker": "Elif",
+   "en": "Yağmur durunca geri geldiler.",
+   "ar": "حين توقف المطر عادوا.",
+   "start": 212.01,
+   "end": 214.77
+  },
+  {
+   "n": 65,
+   "speaker": "Kerem",
+   "en": "Toplam kaç sattın?",
+   "ar": "وكم بعتِ في المجموع؟",
+   "start": 215.12,
+   "end": 217.0
+  },
+  {
+   "n": 66,
+   "speaker": "Elif",
+   "en": "Doksan iki börek, yetmiş ayran.",
+   "ar": "اثنان وتسعون بوريك، وسبعون عيراناً.",
+   "start": 217.35,
+   "end": 220.11
+  },
+  {
+   "n": 67,
+   "speaker": "Kerem",
+   "en": "Yüz yapmışsın ama doksan iki satmışsın.",
+   "ar": "صنعتِ مائة وبعتِ اثنين وتسعين.",
+   "start": 220.46,
+   "end": 223.86
+  },
+  {
+   "n": 68,
+   "speaker": "Elif",
+   "en": "Kalan sekizi çocuklara verdim.",
+   "ar": "الثمانية الباقية أعطيتها للأطفال.",
+   "start": 224.21,
+   "end": 227.01
+  },
+  {
+   "n": 69,
+   "speaker": "Kerem",
+   "en": "Tabii ki.",
+   "ar": "طبعاً.",
+   "start": 227.36,
+   "end": 228.48
+  },
+  {
+   "n": 70,
+   "speaker": "Elif",
+   "en": "Bir de bir sürpriz oldu.",
+   "ar": "وحدثت مفاجأة أيضاً.",
+   "start": 228.83,
+   "end": 231.15
+  },
+  {
+   "n": 71,
+   "speaker": "Kerem",
+   "en": "Ne sürprizi?",
+   "ar": "أي مفاجأة؟",
+   "start": 231.5,
+   "end": 232.9
+  },
+  {
+   "n": 72,
+   "speaker": "Elif",
+   "en": "Belediye başkanı geldi.",
+   "ar": "جاء رئيس البلدية.",
+   "start": 233.25,
+   "end": 235.13
+  },
+  {
+   "n": 73,
+   "speaker": "Kerem",
+   "en": "Gerçekten mi?",
+   "ar": "حقاً؟",
+   "start": 235.48,
+   "end": 236.8
+  },
+  {
+   "n": 74,
+   "speaker": "Elif",
+   "en": "Evet. Bir börek aldı ve çok beğendi.",
+   "ar": "نعم. أخذ بوريكاً وأعجبه كثيراً.",
+   "start": 237.15,
+   "end": 240.55
+  },
+  {
+   "n": 75,
+   "speaker": "Kerem",
+   "en": "Adını söyledi mi?",
+   "ar": "هل ذكر اسمك؟",
+   "start": 240.9,
+   "end": 242.54
+  },
+  {
+   "n": 76,
+   "speaker": "Elif",
+   "en": "«Kim yaptı bunu?» diye sordu.",
+   "ar": "سأل: «من صنع هذا؟».",
+   "start": 242.89,
+   "end": 245.29
+  },
+  {
+   "n": 77,
+   "speaker": "Kerem",
+   "en": "Sen ne dedin?",
+   "ar": "وماذا قلتِ؟",
+   "start": 245.64,
+   "end": 247.2
+  },
+  {
+   "n": 78,
+   "speaker": "Elif",
+   "en": "Fatma beni gösterdi. Ben de gülümsedim.",
+   "ar": "أشارت فاطمة إليّ. فابتسمت.",
+   "start": 247.55,
+   "end": 251.11
+  },
+  {
+   "n": 79,
+   "speaker": "Kerem",
+   "en": "Ünlü oldun!",
+   "ar": "صرتِ مشهورة!",
+   "start": 251.46,
+   "end": 252.94
+  },
+  {
+   "n": 80,
+   "speaker": "Elif",
+   "en": "Sadece sokakta.",
+   "ar": "في الشارع فقط.",
+   "start": 253.29,
+   "end": 255.21
+  },
+  {
+   "n": 81,
+   "speaker": "Kerem",
+   "en": "Bu da bir şey.",
+   "ar": "هذا شيء أيضاً.",
+   "start": 255.56,
+   "end": 256.76
+  },
+  {
+   "n": 82,
+   "speaker": "Elif",
+   "en": "Ikinci bölümün önemli cümleleri.",
+   "ar": "الجمل المهمة في الجزء الثانية.",
+   "start": 257.76,
+   "end": 260.28
+  },
+  {
+   "n": 83,
+   "speaker": "Elif",
+   "en": "Öğlene kadar kırk börek sattı.",
+   "ar": "باعت أربعين بوريك حتى الظهر.",
+   "start": 260.63,
+   "end": 263.71
+  },
+  {
+   "n": 84,
+   "speaker": "Elif",
+   "en": "Bir daha: Öğlene kadar kırk börek sattı.",
+   "ar": "مرة أخرى: باعت أربعين بوريك حتى الظهر.",
+   "start": 264.06,
+   "end": 268.06
+  },
+  {
+   "n": 85,
+   "speaker": "Elif",
+   "en": "Sonra yağmur başladı.",
+   "ar": "ثم بدأ المطر.",
+   "start": 268.41,
+   "end": 270.41
+  },
+  {
+   "n": 86,
+   "speaker": "Elif",
+   "en": "Bir daha: Sonra yağmur başladı.",
+   "ar": "مرة أخرى: ثم بدأ المطر.",
+   "start": 270.76,
+   "end": 274.56
+  },
+  {
+   "n": 87,
+   "speaker": "Elif",
+   "en": "Fatma naylon getirdi.",
+   "ar": "أحضرت فاطمة نايلوناً.",
+   "start": 274.91,
+   "end": 277.79
+  },
+  {
+   "n": 88,
+   "speaker": "Elif",
+   "en": "Bir daha: Fatma naylon getirdi.",
+   "ar": "مرة أخرى: أحضرت فاطمة نايلوناً.",
+   "start": 278.14,
+   "end": 282.14
+  },
+  {
+   "n": 89,
+   "speaker": "Elif",
+   "en": "Yağmur durunca müşteriler geri geldi.",
+   "ar": "حين توقف المطر عاد الزبائن.",
+   "start": 282.49,
+   "end": 285.65
+  },
+  {
+   "n": 90,
+   "speaker": "Elif",
+   "en": "Bir daha: Yağmur durunca müşteriler geri geldi.",
+   "ar": "مرة أخرى: حين توقف المطر عاد الزبائن.",
+   "start": 286.0,
+   "end": 291.08
+  },
+  {
+   "n": 91,
+   "speaker": "Elif",
+   "en": "Toplam doksan iki börek sattı.",
+   "ar": "باعت في المجموع اثنين وتسعين بوريكاً.",
+   "start": 291.43,
+   "end": 294.47
+  },
+  {
+   "n": 92,
+   "speaker": "Elif",
+   "en": "Bir daha: Toplam doksan iki börek sattı.",
+   "ar": "مرة أخرى: باعت في المجموع اثنين وتسعين بوريكاً.",
+   "start": 294.82,
+   "end": 298.86
+  },
+  {
+   "n": 93,
+   "speaker": "Elif",
+   "en": "Belediye başkanı böreği çok beğendi.",
+   "ar": "أعجب رئيس البلدية بالبوريك كثيراً.",
+   "start": 299.21,
+   "end": 302.53
+  },
+  {
+   "n": 94,
+   "speaker": "Elif",
+   "en": "Bir daha: Belediye başkanı böreği çok beğendi.",
+   "ar": "مرة أخرى: أعجب رئيس البلدية بالبوريك كثيراً.",
+   "start": 302.88,
+   "end": 308.04
+  },
+  {
+   "n": 95,
+   "speaker": "Elif",
+   "en": "Üçüncü bölüm: akşam.",
+   "ar": "الجزء الثالثة: المساء.",
+   "start": 309.04,
+   "end": 311.36
+  },
+  {
+   "n": 96,
+   "speaker": "Kerem",
+   "en": "Şenlik bitti mi?",
+   "ar": "هل انتهت الحفلة؟",
+   "start": 311.71,
+   "end": 313.31
+  },
+  {
+   "n": 97,
+   "speaker": "Elif",
+   "en": "Bitti. Ama herkes çok yorgun ve mutlu.",
+   "ar": "انتهت. لكن الجميع متعبون وسعداء.",
+   "start": 313.66,
+   "end": 318.22
+  },
+  {
+   "n": 98,
+   "speaker": "Kerem",
+   "en": "Kaç para kazandın?",
+   "ar": "وكم ربحتِ؟",
+   "start": 318.57,
+   "end": 320.17
+  },
+  {
+   "n": 99,
+   "speaker": "Elif",
+   "en": "Altı bin iki yüz lira.",
+   "ar": "ستة آلاف ومائتا ليرة.",
+   "start": 320.52,
+   "end": 322.76
+  },
+  {
+   "n": 100,
+   "speaker": "Kerem",
+   "en": "Masraf ne kadardı?",
+   "ar": "وكم كانت التكلفة؟",
+   "start": 323.11,
+   "end": 324.79
+  },
+  {
+   "n": 101,
+   "speaker": "Elif",
+   "en": "Dört bin. Yani iki bin kâr.",
+   "ar": "أربعة آلاف. أي ربح ألفان.",
+   "start": 325.14,
+   "end": 328.22
+  },
+  {
+   "n": 102,
+   "speaker": "Kerem",
+   "en": "Bu parayla ne yapacaksın?",
+   "ar": "وماذا ستفعلين بهذا المال؟",
+   "start": 328.57,
+   "end": 330.81
+  },
+  {
+   "n": 103,
+   "speaker": "Elif",
+   "en": "Mahalle okuluna bağışlayacağım.",
+   "ar": "سأتبرّع به لمدرسة الحي.",
+   "start": 331.16,
+   "end": 333.52
+  },
+  {
+   "n": 104,
+   "speaker": "Kerem",
+   "en": "Ciddi misin?",
+   "ar": "هل أنتِ جدية؟",
+   "start": 333.87,
+   "end": 335.19
+  },
+  {
+   "n": 105,
+   "speaker": "Elif",
+   "en": "Ciddiyim. Fatma ile konuştuk.",
+   "ar": "جدية. تحدثت مع فاطمة.",
+   "start": 335.54,
+   "end": 338.3
+  },
+  {
+   "n": 106,
+   "speaker": "Kerem",
+   "en": "Neden?",
+   "ar": "لماذا؟",
+   "start": 338.65,
+   "end": 339.61
+  },
+  {
+   "n": 107,
+   "speaker": "Elif",
+   "en": "Çünkü çocukların sınıfında kitap az.",
+   "ar": "لأن الكتب قليلة في صف الأطفال.",
+   "start": 339.96,
+   "end": 343.48
+  },
+  {
+   "n": 108,
+   "speaker": "Kerem",
+   "en": "Çok güzel bir karar.",
+   "ar": "قرار جميل جداً.",
+   "start": 343.83,
+   "end": 345.75
+  },
+  {
+   "n": 109,
+   "speaker": "Elif",
+   "en": "Bir de yeni bir şey öğrendim.",
+   "ar": "وتعلّمت شيئاً جديداً أيضاً.",
+   "start": 346.1,
+   "end": 348.58
+  },
+  {
+   "n": 110,
+   "speaker": "Kerem",
+   "en": "Ne öğrendin?",
+   "ar": "وماذا تعلّمتِ؟",
+   "start": 348.93,
+   "end": 350.37
+  },
+  {
+   "n": 111,
+   "speaker": "Elif",
+   "en": "Mahallemde otuz iki kişinin adını artık biliyorum.",
+   "ar": "الآن أعرف أسماء اثنين وثلاثين شخصاً في حيي.",
+   "start": 350.72,
+   "end": 354.72
+  },
+  {
+   "n": 112,
+   "speaker": "Kerem",
+   "en": "Otuz iki mi?",
+   "ar": "اثنين وثلاثين؟",
+   "start": 355.07,
+   "end": 356.47
+  },
+  {
+   "n": 113,
+   "speaker": "Elif",
+   "en": "Saydım. Şenlikte tanıştım.",
+   "ar": "عددتهم. تعرّفت عليهم في الحفلة.",
+   "start": 356.82,
+   "end": 359.46
+  },
+  {
+   "n": 114,
+   "speaker": "Kerem",
+   "en": "Bu, kazandığın paradan daha değerli.",
+   "ar": "هذا أغلى من المال الذي ربحتِه.",
+   "start": 359.81,
+   "end": 363.37
+  },
+  {
+   "n": 115,
+   "speaker": "Elif",
+   "en": "Ben de öyle düşünüyorum.",
+   "ar": "أنا أيضاً أظن ذلك.",
+   "start": 363.72,
+   "end": 365.48
+  },
+  {
+   "n": 116,
+   "speaker": "Kerem",
+   "en": "Bir dahaki şenlikte ne yapacaksın?",
+   "ar": "وماذا ستفعلين في الحفلة القادمة؟",
+   "start": 365.83,
+   "end": 368.51
+  },
+  {
+   "n": 117,
+   "speaker": "Elif",
+   "en": "Belki iki stant açarım.",
+   "ar": "ربما أفتح كشكين.",
+   "start": 368.86,
+   "end": 370.9
+  },
+  {
+   "n": 118,
+   "speaker": "Kerem",
+   "en": "Hırslısın.",
+   "ar": "أنتِ طموحة.",
+   "start": 371.25,
+   "end": 372.49
+  },
+  {
+   "n": 119,
+   "speaker": "Elif",
+   "en": "Öğrendim. İnsan öğrenince daha çok ister.",
+   "ar": "تعلّمت. الإنسان حين يتعلّم يريد أكثر.",
+   "start": 372.84,
+   "end": 376.6
+  },
+  {
+   "n": 120,
+   "speaker": "Kerem",
+   "en": "Yarın ne yapacaksın?",
+   "ar": "وماذا ستفعلين غداً؟",
+   "start": 376.95,
+   "end": 378.87
+  },
+  {
+   "n": 121,
+   "speaker": "Elif",
+   "en": "Dinleneceğim. Bütün gün börek görmek istemiyorum.",
+   "ar": "سأستريح. لا أريد رؤية بوريك طوال اليوم.",
+   "start": 379.22,
+   "end": 383.42
+  },
+  {
+   "n": 122,
+   "speaker": "Kerem",
+   "en": "Anlıyorum.",
+   "ar": "أفهم.",
+   "start": 383.77,
+   "end": 384.97
+  },
+  {
+   "n": 123,
+   "speaker": "Elif",
+   "en": "Ama iki gün sonra yine yaparım.",
+   "ar": "لكنني سأصنعه بعد يومين.",
+   "start": 385.32,
+   "end": 387.92
+  },
+  {
+   "n": 124,
+   "speaker": "Kerem",
+   "en": "Tabii yaparsın.",
+   "ar": "طبعاً ستصنعينه.",
+   "start": 388.27,
+   "end": 389.91
+  },
+  {
+   "n": 125,
+   "speaker": "Elif",
+   "en": "Üçüncü bölümün önemli cümleleri.",
+   "ar": "الجمل المهمة في الجزء الثالثة.",
+   "start": 390.91,
+   "end": 393.79
+  },
+  {
+   "n": 126,
+   "speaker": "Elif",
+   "en": "Şenlik bitti, herkes yorgundu.",
+   "ar": "انتهت الحفلة، وكان الجميع متعبين.",
+   "start": 394.14,
+   "end": 397.14
+  },
+  {
+   "n": 127,
+   "speaker": "Elif",
+   "en": "Bir daha: Şenlik bitti, herkes yorgundu.",
+   "ar": "مرة أخرى: انتهت الحفلة، وكان الجميع متعبين.",
+   "start": 397.49,
+   "end": 402.33
+  },
+  {
+   "n": 128,
+   "speaker": "Elif",
+   "en": "Altı bin iki yüz lira kazandı.",
+   "ar": "ربحت ستة آلاف ومائتي ليرة.",
+   "start": 402.68,
+   "end": 405.16
+  },
+  {
+   "n": 129,
+   "speaker": "Elif",
+   "en": "Bir daha: Altı bin iki yüz lira kazandı.",
+   "ar": "مرة أخرى: ربحت ستة آلاف ومائتي ليرة.",
+   "start": 405.51,
+   "end": 409.95
+  },
+  {
+   "n": 130,
+   "speaker": "Elif",
+   "en": "İki bin lira kâr etti.",
+   "ar": "ربحت ألفي ليرة.",
+   "start": 410.3,
+   "end": 412.58
+  },
+  {
+   "n": 131,
+   "speaker": "Elif",
+   "en": "Bir daha: İki bin lira kâr etti.",
+   "ar": "مرة أخرى: ربحت ألفي ليرة.",
+   "start": 412.93,
+   "end": 417.01
+  },
+  {
+   "n": 132,
+   "speaker": "Elif",
+   "en": "Parayı okula bağışlayacak.",
+   "ar": "ستتبرّع بالمال للمدرسة.",
+   "start": 417.36,
+   "end": 419.76
+  },
+  {
+   "n": 133,
+   "speaker": "Elif",
+   "en": "Bir daha: Parayı okula bağışlayacak.",
+   "ar": "مرة أخرى: ستتبرّع بالمال للمدرسة.",
+   "start": 420.11,
+   "end": 423.59
+  },
+  {
+   "n": 134,
+   "speaker": "Elif",
+   "en": "Otuz iki kişinin adını öğrendi.",
+   "ar": "تعلّمت أسماء اثنين وثلاثين شخصاً.",
+   "start": 423.94,
+   "end": 426.66
+  },
+  {
+   "n": 135,
+   "speaker": "Elif",
+   "en": "Bir daha: Otuz iki kişinin adını öğrendi.",
+   "ar": "مرة أخرى: تعلّمت أسماء اثنين وثلاثين شخصاً.",
+   "start": 427.01,
+   "end": 431.73
+  },
+  {
+   "n": 136,
+   "speaker": "Elif",
+   "en": "Yarın dinlenecek.",
+   "ar": "غداً ستستريح.",
+   "start": 432.08,
+   "end": 434.16
+  },
+  {
+   "n": 137,
+   "speaker": "Elif",
+   "en": "Bir daha: Yarın dinlenecek.",
+   "ar": "مرة أخرى: غداً ستستريح.",
+   "start": 434.51,
+   "end": 437.83
+  },
+  {
+   "n": 138,
+   "speaker": "Elif",
+   "en": "Yeni kelimeler.",
+   "ar": "كلمات جديدة.",
+   "start": 438.83,
+   "end": 440.55
+  },
+  {
+   "n": 139,
+   "speaker": "Elif",
+   "en": "şenlik: sokakta yapılan eğlence.",
+   "ar": "الحفلة: احتفال في الشارع.",
+   "start": 440.9,
+   "end": 444.26
+  },
+  {
+   "n": 140,
+   "speaker": "Elif",
+   "en": "stant: satış yapılan küçük yer.",
+   "ar": "الكشك: مكان صغير للبيع.",
+   "start": 444.61,
+   "end": 447.77
+  },
+  {
+   "n": 141,
+   "speaker": "Elif",
+   "en": "bağışlamak: karşılıksız vermek.",
+   "ar": "التبرّع: أن تعطي بلا مقابل.",
+   "start": 448.12,
+   "end": 451.56
+  },
+  {
+   "n": 142,
+   "speaker": "Elif",
+   "en": "kâr: kazandığın para.",
+   "ar": "الربح: المال الذي تكسبه.",
+   "start": 451.91,
+   "end": 454.39
+  },
+  {
+   "n": 143,
+   "speaker": "Elif",
+   "en": "masraf: harcanan para.",
+   "ar": "التكلفة: المال المصروف.",
+   "start": 454.74,
+   "end": 457.38
+  },
+  {
+   "n": 144,
+   "speaker": "Elif",
+   "en": "müşteri: satın alan kişi.",
+   "ar": "الزبون: من يشتري.",
+   "start": 457.73,
+   "end": 460.49
+  },
+  {
+   "n": 145,
+   "speaker": "Elif",
+   "en": "naylon: yağmurdan koruyan örtü.",
+   "ar": "النايلون: غطاء يحمي من المطر.",
+   "start": 460.84,
+   "end": 464.32
+  },
+  {
+   "n": 146,
+   "speaker": "Elif",
+   "en": "hırslı: daha fazlasını isteyen.",
+   "ar": "طموح: من يريد المزيد.",
+   "start": 464.67,
+   "end": 467.83
+  },
+  {
+   "n": 147,
+   "speaker": "Elif",
+   "en": "Şimdi on cümle. Ben söylüyorum, siz tekrar edin.",
+   "ar": "الآن عشر جمل. أنا أقول، وأنتم تكرّرون.",
+   "start": 468.83,
+   "end": 473.35
+  },
+  {
+   "n": 148,
+   "speaker": "Elif",
+   "en": "Tekrar edin: Cumartesi sokak şenliği vardı.",
+   "ar": "كرّروا: كان يوم السبت حفلة في الشارع.",
+   "start": 477.35,
+   "end": 482.51
+  },
+  {
+   "n": 149,
+   "speaker": "Elif",
+   "en": "Tekrar edin: Elif ilk kez stant açtı.",
+   "ar": "كرّروا: فتحت إليف كشكاً لأول مرة.",
+   "start": 486.51,
+   "end": 491.19
+  },
+  {
+   "n": 150,
+   "speaker": "Elif",
+   "en": "Tekrar edin: Börek ve ayran sattı.",
+   "ar": "كرّروا: باعت بوريكاً وعيراناً.",
+   "start": 495.19,
+   "end": 499.55
+  },
+  {
+   "n": 151,
+   "speaker": "Elif",
+   "en": "Tekrar edin: Öğlene kadar kırk tane sattı.",
+   "ar": "كرّروا: باعت أربعين حتى الظهر.",
+   "start": 503.55,
+   "end": 507.91
+  },
+  {
+   "n": 152,
+   "speaker": "Elif",
+   "en": "Tekrar edin: Sonra yağmur başladı.",
+   "ar": "كرّروا: ثم بدأ المطر.",
+   "start": 511.91,
+   "end": 515.51
+  },
+  {
+   "n": 153,
+   "speaker": "Elif",
+   "en": "Tekrar edin: Fatma naylon getirdi.",
+   "ar": "كرّروا: أحضرت فاطمة نايلوناً.",
+   "start": 519.51,
+   "end": 523.51
+  },
+  {
+   "n": 154,
+   "speaker": "Elif",
+   "en": "Tekrar edin: Toplam doksan iki börek sattı.",
+   "ar": "كرّروا: باعت في المجموع اثنين وتسعين بوريكاً.",
+   "start": 527.51,
+   "end": 531.71
+  },
+  {
+   "n": 155,
+   "speaker": "Elif",
+   "en": "Tekrar edin: İki bin lira kâr etti.",
+   "ar": "كرّروا: ربحت ألفي ليرة.",
+   "start": 535.71,
+   "end": 539.27
+  },
+  {
+   "n": 156,
+   "speaker": "Elif",
+   "en": "Tekrar edin: Parayı okula bağışlayacak.",
+   "ar": "كرّروا: ستتبرّع بالمال للمدرسة.",
+   "start": 543.27,
+   "end": 547.23
+  },
+  {
+   "n": 157,
+   "speaker": "Elif",
+   "en": "Tekrar edin: Otuz iki kişinin adını öğrendi.",
+   "ar": "كرّروا: تعلّمت أسماء اثنين وثلاثين شخصاً.",
+   "start": 551.23,
+   "end": 555.51
+  },
+  {
+   "n": 158,
+   "speaker": "Elif",
+   "en": "Şimdi kısa sorular. Cevabı duyacaksınız.",
+   "ar": "الآن أسئلة قصيرة. وستسمعون الجواب.",
+   "start": 556.51,
+   "end": 560.35
+  },
+  {
+   "n": 159,
+   "speaker": "Elif",
+   "en": "Elif ne sattı?",
+   "ar": "ماذا باعت إليف؟",
+   "start": 560.7,
+   "end": 562.38
+  },
+  {
+   "n": 160,
+   "speaker": "Elif",
+   "en": "Cevap: börek ve ayran sattı.",
+   "ar": "الجواب: باعت بوريكاً وعيراناً.",
+   "start": 562.73,
+   "end": 565.77
+  },
+  {
+   "n": 161,
+   "speaker": "Elif",
+   "en": "Şenlikte ne oldu?",
+   "ar": "وماذا حدث في الحفلة؟",
+   "start": 566.12,
+   "end": 568.04
+  },
+  {
+   "n": 162,
+   "speaker": "Elif",
+   "en": "Cevap: yağmur başladı.",
+   "ar": "الجواب: بدأ المطر.",
+   "start": 568.39,
+   "end": 570.83
+  },
+  {
+   "n": 163,
+   "speaker": "Elif",
+   "en": "Kaç börek sattı?",
+   "ar": "وكم بوريكاً باعت؟",
+   "start": 571.18,
+   "end": 572.9
+  },
+  {
+   "n": 164,
+   "speaker": "Elif",
+   "en": "Cevap: doksan iki börek sattı.",
+   "ar": "الجواب: باعت اثنين وتسعين بوريكاً.",
+   "start": 573.25,
+   "end": 576.21
+  },
+  {
+   "n": 165,
+   "speaker": "Elif",
+   "en": "Ne kadar kâr etti?",
+   "ar": "وكم ربحت؟",
+   "start": 576.56,
+   "end": 578.28
+  },
+  {
+   "n": 166,
+   "speaker": "Elif",
+   "en": "Cevap: iki bin lira kâr etti.",
+   "ar": "الجواب: ربحت ألفي ليرة.",
+   "start": 578.63,
+   "end": 581.39
+  },
+  {
+   "n": 167,
+   "speaker": "Elif",
+   "en": "Parayı ne yapacak?",
+   "ar": "وماذا ستفعل بالمال؟",
+   "start": 581.74,
+   "end": 583.42
+  },
+  {
+   "n": 168,
+   "speaker": "Elif",
+   "en": "Cevap: okula bağışlayacak.",
+   "ar": "الجواب: ستتبرّع به للمدرسة.",
+   "start": 583.77,
+   "end": 586.41
+  },
+  {
+   "n": 169,
+   "speaker": "Elif",
+   "en": "Şimdi alıştırma zamanı.",
+   "ar": "الآن وقت التمرين.",
+   "start": 587.41,
+   "end": 589.69
+  },
+  {
+   "n": 170,
+   "speaker": "Elif",
+   "en": "Birinci alıştırma: bir şenlikte ne satardınız? Söyleyin. Şimdi sıra sizde.",
+   "ar": "التمرين الأول: ماذا تبيعون في حفلة؟ قولوا ذلك. الآن دوركم.",
+   "start": 595.69,
+   "end": 601.65
+  },
+  {
+   "n": 171,
+   "speaker": "Elif",
+   "en": "İkinci alıştırma: fiyat söyleyin: «... lira» ile üç cümle kurun. Şimdi sıra sizde.",
+   "ar": "التمرين الثاني: قولوا أسعاراً: كوّنوا ثلاث جمل بـ«... ليرة». الآن دوركم.",
+   "start": 607.65,
+   "end": 615.21
+  },
+  {
+   "n": 172,
+   "speaker": "Elif",
+   "en": "Üçüncü alıştırma: bir komşunuzla tanışın ve adını öğrenin. Şimdi sıra sizde.",
+   "ar": "التمرين الثالث: تعرّفوا على جار واعرفوا اسمه. الآن دوركم.",
+   "start": 621.21,
+   "end": 627.69
+  },
+  {
+   "n": 173,
+   "speaker": "Elif",
+   "en": "Dördüncü alıştırma: bu bölümü bir kez daha dinleyin, ama metne bakmayın.",
+   "ar": "التمرين الرابع: استمعوا إلى هذه الحلقة مرة أخرى، لكن دون النظر إلى النص.",
+   "start": 633.69,
+   "end": 639.65
+  },
+  {
+   "n": 174,
+   "speaker": "Elif",
+   "en": "Bugün «Sokak Şenliği» hikâyesini dinlediniz.",
+   "ar": "استمعتم اليوم إلى قصة «حفلة الشارع».",
+   "start": 640.0,
+   "end": 643.24
+  },
+  {
+   "n": 175,
+   "speaker": "Elif",
+   "en": "Elif börek sattı, yağmuru gördü ve otuz iki komşu tanıdı.",
+   "ar": "باعت إليف بوريكاً، ورأت المطر، وتعرّفت على اثنين وثلاثين جاراً.",
+   "start": 643.59,
+   "end": 649.23
+  },
+  {
+   "n": 176,
+   "speaker": "Elif",
+   "en": "Mahalle, tanıdıkça güzelleşir.",
+   "ar": "الحي يصبح أجمل كلما عرفته أكثر.",
+   "start": 649.58,
+   "end": 652.58
+  },
+  {
+   "n": 177,
+   "speaker": "Elif",
+   "en": "Bugünün cümlelerini üç kez yüksek sesle söyleyin.",
+   "ar": "قولوا جمل اليوم ثلاث مرات بصوت عالٍ.",
+   "start": 652.93,
+   "end": 657.25
+  },
+  {
+   "n": 178,
+   "speaker": "Elif",
+   "en": "Gelecek bölümde Elif okulda öğretmenle uzun bir konuşma yapıyor.",
+   "ar": "في الحلقة القادمة تُجري إليف حديثاً طويلاً مع المعلّمة في المدرسة.",
+   "start": 657.6,
+   "end": 663.36
+  },
+  {
+   "n": 179,
+   "speaker": "Elif",
+   "en": "Bu podcast, günlük videolarınızla birlikte ilerliyor.",
+   "ar": "هذا البودكاست يسير مع فيديوهاتكم اليومية.",
+   "start": 663.71,
+   "end": 667.83
+  },
+  {
+   "n": 180,
+   "speaker": "Elif",
+   "en": "Her gün videonuzu izleyin, cümlelerinizi öğrenin ve yüksek sesle konuşun.",
+   "ar": "شاهدوا فيديوكل يوم، وتعلّموا جملكم، وتحدثوا بصوت عالٍ.",
+   "start": 668.18,
+   "end": 674.02
+  },
+  {
+   "n": 181,
+   "speaker": "Elif",
+   "en": "Adım adım, gün gün Türkçe konuşacaksınız.",
+   "ar": "خطوة بخطوة، ويوماً بعد يوم، ستتحدثون التركية.",
+   "start": 674.37,
+   "end": 678.37
+  },
+  {
+   "n": 182,
+   "speaker": "Elif",
+   "en": "«Türkçe Kolay»ı dinlediğiniz için teşekkür ederim, ikinci seviye.",
+   "ar": "شكراً لاستماعكم إلى «توركجه كولاي»، المستوى المبتدئ الثاني.",
+   "start": 678.72,
+   "end": 683.0
+  },
+  {
+   "n": 183,
+   "speaker": "Elif",
+   "en": "Alıştırmaya devam, gülümsemeye devam, yakında görüşürüz.",
+   "ar": "واصلوا التمرين، وواصلوا الابتسام، إلى اللقاء قريباً.",
+   "start": 683.35,
+   "end": 688.27
+  },
+  {
+   "n": 184,
+   "speaker": "Elif",
+   "en": "Son bir kez sloganımız: dinleyin, tekrarlayın, hatırlayın.",
+   "ar": "وللمرة الأخيرة شعارنا: استمعوا، وكرّروا، واحفظوا.",
+   "start": 688.62,
+   "end": 693.74
+  },
+  {
+   "n": 185,
+   "speaker": "Elif",
+   "en": "Dinleyin. Tekrarlayın. Hatırlayın.",
+   "ar": "استمعوا. كرّروا. احفظوا.",
+   "start": 694.09,
+   "end": 697.97
+  },
+  {
+   "n": 186,
+   "speaker": "Elif",
+   "en": "«Türkçe Kolay»da bir sonraki bölümde görüşürüz.",
+   "ar": "إلى الحلقة القادمة في «توركجه كولاي».",
+   "start": 698.32,
+   "end": 701.52
+  }
+ ],
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/turkish-podcasts-a2/main/ep13/lines/",
+  "ext": "mp3",
+  "count": 186,
+  "ver": "79b70edb",
+  "prefix": "tr-a2-ep13"
+ }
+}
