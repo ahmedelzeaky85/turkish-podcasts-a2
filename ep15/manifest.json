@@ -1,0 +1,41 @@
+{
+ "id": "tr-a2-ep15",
+ "order": 15,
+ "level": "A2",
+ "language": "tr",
+ "titleEn": "Bisikletle Şehirde",
+ "titleAr": "بالدراجة في المدينة",
+ "durationSeconds": 729.19,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 17117826,
+   "sha256": "dc0cbe387d0a86ddc65db820591c9e538c69425b378a13f2e603b4095f588c57"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 11882967,
+   "sha256": "8d2f1ab55dbe5097da002a4487d1b74984a4c105ea0f0158aa0b73c2ff5ce475"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 9601291,
+   "sha256": "f20365b3a7b7df4efd64ddda127c1e1cebb56e3300a8749ce4851cffbdd36691"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 183,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/turkish-podcasts-a2/main/ep15/lines/",
+  "ext": "mp3",
+  "count": 183,
+  "ver": "48f1abe7",
+  "prefix": "tr-a2-ep15"
+ },
+ "arVtt": "ep15.ar.vtt",
+ "arVttBytes": 16594,
+ "arVttSha256": "9aa9f25c052b7caef9a28b4e1e51c58d5f3d8cba57d08f6c0b6b76fa6e9746e0",
+ "arabicLatinLines": []
+}

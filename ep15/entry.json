@@ -1,0 +1,1498 @@
+{
+ "id": "tr-a2-ep15",
+ "kind": "podcast",
+ "level": "A2",
+ "order": 15,
+ "titleEn": "Bisikletle Şehirde",
+ "titleAr": "بالدراجة في المدينة",
+ "productionStatus": "ready",
+ "voiceRevision": "tr-aoede-charon-1",
+ "producerReleaseHold": false,
+ "releaseStatus": "preview_ready",
+ "holdReasons": [],
+ "durationSeconds": 729.19,
+ "renditions": [],
+ "missing": [
+  "quizzes"
+ ],
+ "sentences": [],
+ "quiz": [],
+ "quizAvailable": false,
+ "arVtt": null,
+ "mediaNeedsReverify": false,
+ "contentMissing": false,
+ "format": "dialogue",
+ "transcript": [
+  {
+   "n": 1,
+   "speaker": "Elif",
+   "en": "Herkese merhaba ve «Türkçe Kolay»a tekrar hoş geldiniz. Türkçeyi adım adım öğreten podcast.",
+   "ar": "مرحباً بعودتكم إلى «توركجه كولاي»، البودكاست الذي يعلّمكم التركية خطوة بخطوة.",
+   "start": 0.0,
+   "end": 7.6
+  },
+  {
+   "n": 2,
+   "speaker": "Elif",
+   "en": "Bu, ikinci seviye, on beşinci bölüm.",
+   "ar": "هذا هو المستوى المبتدئ الثاني، الحلقة الخامسة عشرة.",
+   "start": 7.95,
+   "end": 11.27
+  },
+  {
+   "n": 3,
+   "speaker": "Elif",
+   "en": "Bugün «Bisikletle Şehirde» hikâyesini dinleyeceksiniz.",
+   "ar": "اليوم تستمعون إلى قصة «بالدراجة في المدينة».",
+   "start": 11.62,
+   "end": 16.02
+  },
+  {
+   "n": 4,
+   "speaker": "Elif",
+   "en": "Kerem bisiklet alıyor ve işe bisikletle gitmeye başlıyor.",
+   "ar": "يشتري كريم دراجة ويبدأ الذهاب إلى العمل بالدراجة.",
+   "start": 16.37,
+   "end": 21.97
+  },
+  {
+   "n": 5,
+   "speaker": "Elif",
+   "en": "Yol, trafik, kask ve bir yanlış dönüş: hepsi bugünkü hikâyede.",
+   "ar": "الطريق، والزحام، والخوذة، ومنعطف خاطئ: كل ذلك في قصة اليوم.",
+   "start": 22.32,
+   "end": 29.44
+  },
+  {
+   "n": 6,
+   "speaker": "Elif",
+   "en": "Bisiklet sağlıklıdır ama dikkat ister.",
+   "ar": "الدراجة مفيدة للصحة لكنها تحتاج إلى انتباه.",
+   "start": 29.79,
+   "end": 33.31
+  },
+  {
+   "n": 7,
+   "speaker": "Elif",
+   "en": "Önce konuşmayı dinleyin, sonra bir daha dinleyin ve yüksek sesle tekrar edin.",
+   "ar": "استمعوا إلى المحادثة أولاً، ثم استمعوا مرة أخرى وكرّروا بصوت عالٍ.",
+   "start": 33.66,
+   "end": 41.02
+  },
+  {
+   "n": 8,
+   "speaker": "Elif",
+   "en": "Hikâye üç bölümden oluşuyor. Her bölümden sonra önemli cümleleri tekrar ediyorum.",
+   "ar": "تتكوّن القصة من ثلاثة أجزاء. بعد كل جزء أكرّر الجمل المهمة.",
+   "start": 41.37,
+   "end": 48.05
+  },
+  {
+   "n": 9,
+   "speaker": "Elif",
+   "en": "Sonunda on cümle tekrar ediyoruz ve siz yüksek sesle cevap veriyorsunuz.",
+   "ar": "وفي النهاية نراجع عشر جمل، وأنتم تجيبون بصوت عالٍ.",
+   "start": 48.4,
+   "end": 54.36
+  },
+  {
+   "n": 10,
+   "speaker": "Elif",
+   "en": "Hazır mısınız? Başlayalım.",
+   "ar": "هل أنتم مستعدون؟ لنبدأ.",
+   "start": 55.36,
+   "end": 57.68
+  },
+  {
+   "n": 11,
+   "speaker": "Elif",
+   "en": "Birinci bölüm: bisiklet.",
+   "ar": "الجزء الأولى: الدراجة.",
+   "start": 58.68,
+   "end": 61.08
+  },
+  {
+   "n": 12,
+   "speaker": "Kerem",
+   "en": "Elif, bisiklet aldım!",
+   "ar": "إليف، اشتريت دراجة!",
+   "start": 61.43,
+   "end": 63.47
+  },
+  {
+   "n": 13,
+   "speaker": "Elif",
+   "en": "Gerçekten mi? Ne zaman?",
+   "ar": "حقاً؟ متى؟",
+   "start": 63.82,
+   "end": 66.26
+  },
+  {
+   "n": 14,
+   "speaker": "Kerem",
+   "en": "Dün. İkinci el bir bisiklet.",
+   "ar": "أمس. دراجة مستعملة.",
+   "start": 66.61,
+   "end": 69.25
+  },
+  {
+   "n": 15,
+   "speaker": "Elif",
+   "en": "Neden bisiklet?",
+   "ar": "لماذا دراجة؟",
+   "start": 69.6,
+   "end": 71.36
+  },
+  {
+   "n": 16,
+   "speaker": "Kerem",
+   "en": "Çünkü otobüs her sabah kalabalık ve geç.",
+   "ar": "لأن الحافلة كل صباح مزدحمة ومتأخرة.",
+   "start": 71.71,
+   "end": 75.59
+  },
+  {
+   "n": 17,
+   "speaker": "Elif",
+   "en": "İşe kaç dakika sürüyor?",
+   "ar": "كم دقيقة تستغرق إلى العمل؟",
+   "start": 75.94,
+   "end": 78.1
+  },
+  {
+   "n": 18,
+   "speaker": "Kerem",
+   "en": "Bisikletle yirmi dakika. Otobüsle kırk.",
+   "ar": "بالدراجة عشرون دقيقة. وبالحافلة أربعون.",
+   "start": 78.45,
+   "end": 82.53
+  },
+  {
+   "n": 19,
+   "speaker": "Elif",
+   "en": "Yarı yarıya. Çok iyi.",
+   "ar": "النصف. جيد جداً.",
+   "start": 82.88,
+   "end": 85.28
+  },
+  {
+   "n": 20,
+   "speaker": "Kerem",
+   "en": "Bir de spor oluyor.",
+   "ar": "وهي رياضة أيضاً.",
+   "start": 85.63,
+   "end": 87.35
+  },
+  {
+   "n": 21,
+   "speaker": "Elif",
+   "en": "Kaça aldın?",
+   "ar": "بكم اشتريتها؟",
+   "start": 87.7,
+   "end": 89.1
+  },
+  {
+   "n": 22,
+   "speaker": "Kerem",
+   "en": "Üç bin lira. Yeni olsa on bin.",
+   "ar": "ثلاثة آلاف ليرة. الجديدة عشرة آلاف.",
+   "start": 89.45,
+   "end": 92.65
+  },
+  {
+   "n": 23,
+   "speaker": "Elif",
+   "en": "İyi fiyat. Ama kask aldın mı?",
+   "ar": "سعر جيد. لكن هل اشتريت خوذة؟",
+   "start": 93.0,
+   "end": 95.72
+  },
+  {
+   "n": 24,
+   "speaker": "Kerem",
+   "en": "Kask mı? Gerekli mi?",
+   "ar": "خوذة؟ هل هي ضرورية؟",
+   "start": 96.07,
+   "end": 98.19
+  },
+  {
+   "n": 25,
+   "speaker": "Elif",
+   "en": "Çok gerekli. Kasksız binmek tehlikeli.",
+   "ar": "ضرورية جداً. الركوب بلا خوذة خطر.",
+   "start": 98.54,
+   "end": 102.14
+  },
+  {
+   "n": 26,
+   "speaker": "Kerem",
+   "en": "Kimse kask takmıyor ki.",
+   "ar": "لا أحد يلبس خوذة.",
+   "start": 102.49,
+   "end": 104.37
+  },
+  {
+   "n": 27,
+   "speaker": "Elif",
+   "en": "Herkes yanlış yapıyor diye sen de yapma.",
+   "ar": "لا تفعلها لأن الجميع يفعلون الخطأ.",
+   "start": 104.72,
+   "end": 107.8
+  },
+  {
+   "n": 28,
+   "speaker": "Kerem",
+   "en": "Haklısın. Yarın kask alacağım.",
+   "ar": "أنتِ محقة. سأشتري خوذة غداً.",
+   "start": 108.15,
+   "end": 110.83
+  },
+  {
+   "n": 29,
+   "speaker": "Elif",
+   "en": "Bir de ışık al. Akşam lazım olur.",
+   "ar": "واشترِ ضوءاً أيضاً. ستحتاجه مساءً.",
+   "start": 111.18,
+   "end": 113.9
+  },
+  {
+   "n": 30,
+   "speaker": "Kerem",
+   "en": "Işık da mı gerekli?",
+   "ar": "هل الضوء ضروري أيضاً؟",
+   "start": 114.25,
+   "end": 115.89
+  },
+  {
+   "n": 31,
+   "speaker": "Elif",
+   "en": "Karanlıkta görünmek gerek. Bu kural.",
+   "ar": "يجب أن تُرى في الظلام. هذه قاعدة.",
+   "start": 116.24,
+   "end": 119.28
+  },
+  {
+   "n": 32,
+   "speaker": "Kerem",
+   "en": "Tamam, tamam. Kask ve ışık.",
+   "ar": "حسناً، حسناً. خوذة وضوء.",
+   "start": 119.63,
+   "end": 122.35
+  },
+  {
+   "n": 33,
+   "speaker": "Elif",
+   "en": "Bir de zil al. İnsanlar duysun.",
+   "ar": "واشترِ جرساً أيضاً. ليسمع الناس.",
+   "start": 122.7,
+   "end": 125.34
+  },
+  {
+   "n": 34,
+   "speaker": "Kerem",
+   "en": "Sen beni çok iyi eğitiyorsun.",
+   "ar": "أنتِ تدرّبينني جيداً جداً.",
+   "start": 125.69,
+   "end": 128.25
+  },
+  {
+   "n": 35,
+   "speaker": "Elif",
+   "en": "Çünkü seni seviyorum ve kaza istemiyorum.",
+   "ar": "لأنني أحبك ولا أريد حادثاً.",
+   "start": 128.6,
+   "end": 132.2
+  },
+  {
+   "n": 36,
+   "speaker": "Kerem",
+   "en": "Anladım. Yarın hepsini alacağım.",
+   "ar": "فهمت. سأشتري كل شيء غداً.",
+   "start": 132.55,
+   "end": 135.51
+  },
+  {
+   "n": 37,
+   "speaker": "Elif",
+   "en": "Birinci bölümün önemli cümleleri.",
+   "ar": "الجمل المهمة في الجزء الأولى.",
+   "start": 136.51,
+   "end": 139.31
+  },
+  {
+   "n": 38,
+   "speaker": "Elif",
+   "en": "Kerem ikinci el bir bisiklet aldı.",
+   "ar": "اشترى كريم دراجة مستعملة.",
+   "start": 139.66,
+   "end": 143.1
+  },
+  {
+   "n": 39,
+   "speaker": "Elif",
+   "en": "Bir daha: Kerem ikinci el bir bisiklet aldı.",
+   "ar": "مرة أخرى: اشترى كريم دراجة مستعملة.",
+   "start": 143.45,
+   "end": 148.81
+  },
+  {
+   "n": 40,
+   "speaker": "Elif",
+   "en": "Bisikletle iş yirmi dakika sürüyor.",
+   "ar": "بالدراجة يستغرق العمل عشرين دقيقة.",
+   "start": 149.16,
+   "end": 152.4
+  },
+  {
+   "n": 41,
+   "speaker": "Elif",
+   "en": "Bir daha: Bisikletle iş yirmi dakika sürüyor.",
+   "ar": "مرة أخرى: بالدراجة يستغرق العمل عشرين دقيقة.",
+   "start": 152.75,
+   "end": 157.59
+  },
+  {
+   "n": 42,
+   "speaker": "Elif",
+   "en": "Otobüsle kırk dakika sürüyordu.",
+   "ar": "بالحافلة كان يستغرق أربعين دقيقة.",
+   "start": 157.94,
+   "end": 160.7
+  },
+  {
+   "n": 43,
+   "speaker": "Elif",
+   "en": "Bir daha: Otobüsle kırk dakika sürüyordu.",
+   "ar": "مرة أخرى: بالحافلة كان يستغرق أربعين دقيقة.",
+   "start": 161.05,
+   "end": 165.73
+  },
+  {
+   "n": 44,
+   "speaker": "Elif",
+   "en": "Elif kask almasını söyledi.",
+   "ar": "طلبت إليف أن يشتري خوذة.",
+   "start": 166.08,
+   "end": 168.72
+  },
+  {
+   "n": 45,
+   "speaker": "Elif",
+   "en": "Bir daha: Elif kask almasını söyledi.",
+   "ar": "مرة أخرى: طلبت إليف أن يشتري خوذة.",
+   "start": 169.07,
+   "end": 173.03
+  },
+  {
+   "n": 46,
+   "speaker": "Elif",
+   "en": "Bir de ışık ve zil alacak.",
+   "ar": "وسيشتري ضوءاً وجرساً أيضاً.",
+   "start": 173.38,
+   "end": 176.14
+  },
+  {
+   "n": 47,
+   "speaker": "Elif",
+   "en": "Bir daha: Bir de ışık ve zil alacak.",
+   "ar": "مرة أخرى: وسيشتري ضوءاً وجرساً أيضاً.",
+   "start": 176.49,
+   "end": 180.37
+  },
+  {
+   "n": 48,
+   "speaker": "Elif",
+   "en": "Kasksız binmek tehlikeli.",
+   "ar": "الركوب بلا خوذة خطر.",
+   "start": 180.72,
+   "end": 183.08
+  },
+  {
+   "n": 49,
+   "speaker": "Elif",
+   "en": "Bir daha: Kasksız binmek tehlikeli.",
+   "ar": "مرة أخرى: الركوب بلا خوذة خطر.",
+   "start": 183.43,
+   "end": 187.23
+  },
+  {
+   "n": 50,
+   "speaker": "Elif",
+   "en": "Ikinci bölüm: yol.",
+   "ar": "الجزء الثانية: الطريق.",
+   "start": 188.23,
+   "end": 190.63
+  },
+  {
+   "n": 51,
+   "speaker": "Elif",
+   "en": "İlk gün nasıl geçti?",
+   "ar": "كيف مضى اليوم الأول؟",
+   "start": 190.98,
+   "end": 192.86
+  },
+  {
+   "n": 52,
+   "speaker": "Kerem",
+   "en": "Karışık. Ama güzeldi.",
+   "ar": "مختلط. لكنه كان جميلاً.",
+   "start": 193.21,
+   "end": 195.25
+  },
+  {
+   "n": 53,
+   "speaker": "Elif",
+   "en": "Ne oldu?",
+   "ar": "وماذا حدث؟",
+   "start": 195.6,
+   "end": 196.76
+  },
+  {
+   "n": 54,
+   "speaker": "Kerem",
+   "en": "Sabah yola çıktım. Hava güzeldi.",
+   "ar": "انطلقت صباحاً. كان الجو جميلاً.",
+   "start": 197.11,
+   "end": 200.31
+  },
+  {
+   "n": 55,
+   "speaker": "Elif",
+   "en": "Trafik nasıldı?",
+   "ar": "كيف كان الزحام؟",
+   "start": 200.66,
+   "end": 202.14
+  },
+  {
+   "n": 56,
+   "speaker": "Kerem",
+   "en": "Çok araba vardı. Ama bisiklet yolu da vardı.",
+   "ar": "كانت السيارات كثيرة. لكن كان هناك مسار للدراجات.",
+   "start": 202.49,
+   "end": 206.41
+  },
+  {
+   "n": 57,
+   "speaker": "Elif",
+   "en": "Bisiklet yolu mu? Nerede?",
+   "ar": "مسار للدراجات؟ أين؟",
+   "start": 206.76,
+   "end": 209.04
+  },
+  {
+   "n": 58,
+   "speaker": "Kerem",
+   "en": "Ana caddede. Ama her yerde yok.",
+   "ar": "في الشارع الرئيسي. لكنه ليس في كل مكان.",
+   "start": 209.39,
+   "end": 212.51
+  },
+  {
+   "n": 59,
+   "speaker": "Elif",
+   "en": "Tehlikeli yerler var mı?",
+   "ar": "هل هناك أماكن خطرة؟",
+   "start": 212.86,
+   "end": 215.02
+  },
+  {
+   "n": 60,
+   "speaker": "Kerem",
+   "en": "Bir kavşak var. Orada dikkat etmek gerek.",
+   "ar": "هناك تقاطع. هناك يجب الانتباه.",
+   "start": 215.37,
+   "end": 218.33
+  },
+  {
+   "n": 61,
+   "speaker": "Elif",
+   "en": "Sen dikkat ettin mi?",
+   "ar": "وهل انتبهت؟",
+   "start": 218.68,
+   "end": 220.44
+  },
+  {
+   "n": 62,
+   "speaker": "Kerem",
+   "en": "Ettim. Ama bir kere yanlış döndüm.",
+   "ar": "انتبهت. لكنني في مرة انعطفت خطأً.",
+   "start": 220.79,
+   "end": 223.51
+  },
+  {
+   "n": 63,
+   "speaker": "Elif",
+   "en": "Ne oldu?",
+   "ar": "وماذا حدث؟",
+   "start": 223.86,
+   "end": 225.22
+  },
+  {
+   "n": 64,
+   "speaker": "Kerem",
+   "en": "Tek yön bir sokağa girdim.",
+   "ar": "دخلت شارعاً باتجاه واحد.",
+   "start": 225.57,
+   "end": 227.77
+  },
+  {
+   "n": 65,
+   "speaker": "Elif",
+   "en": "Aaa! Sonra?",
+   "ar": "آه! ثم؟",
+   "start": 228.12,
+   "end": 229.76
+  },
+  {
+   "n": 66,
+   "speaker": "Kerem",
+   "en": "Bir adam bağırdı: «Tek yön!»",
+   "ar": "صرخ رجل: «اتجاه واحد!».",
+   "start": 230.11,
+   "end": 232.87
+  },
+  {
+   "n": 67,
+   "speaker": "Elif",
+   "en": "Ne yaptın?",
+   "ar": "وماذا فعلت؟",
+   "start": 233.22,
+   "end": 234.58
+  },
+  {
+   "n": 68,
+   "speaker": "Kerem",
+   "en": "Hemen döndüm ve özür diledim.",
+   "ar": "انعطفت فوراً واعتذرت.",
+   "start": 234.93,
+   "end": 237.65
+  },
+  {
+   "n": 69,
+   "speaker": "Elif",
+   "en": "Adam kızdı mı?",
+   "ar": "هل غضب الرجل؟",
+   "start": 238.0,
+   "end": 239.76
+  },
+  {
+   "n": 70,
+   "speaker": "Kerem",
+   "en": "Kızmadı. Sadece güldü.",
+   "ar": "لم يغضب. ضحك فقط.",
+   "start": 240.11,
+   "end": 242.43
+  },
+  {
+   "n": 71,
+   "speaker": "Elif",
+   "en": "İyi insanmış.",
+   "ar": "إذن هو طيب.",
+   "start": 242.78,
+   "end": 244.38
+  },
+  {
+   "n": 72,
+   "speaker": "Kerem",
+   "en": "İşe zamanında vardım. Bu en önemlisi.",
+   "ar": "وصلت إلى العمل في الوقت. هذا الأهم.",
+   "start": 244.73,
+   "end": 248.29
+  },
+  {
+   "n": 73,
+   "speaker": "Elif",
+   "en": "Yoruldun mu?",
+   "ar": "هل تعبت؟",
+   "start": 248.64,
+   "end": 250.0
+  },
+  {
+   "n": 74,
+   "speaker": "Kerem",
+   "en": "Biraz. Ama otobüsten daha az yorucu.",
+   "ar": "قليلاً. لكنه أقل إرهاقاً من الحافلة.",
+   "start": 250.35,
+   "end": 253.55
+  },
+  {
+   "n": 75,
+   "speaker": "Elif",
+   "en": "Akşam karanlıkta dönerken ışığı yaktın mı?",
+   "ar": "هل أشعلت الضوء عند العودة في الظلام؟",
+   "start": 253.9,
+   "end": 257.66
+  },
+  {
+   "n": 76,
+   "speaker": "Kerem",
+   "en": "Yaktım. Ve kaskı hiç çıkarmadım.",
+   "ar": "أشعلته. ولم أخلع الخوذة أبداً.",
+   "start": 258.01,
+   "end": 261.13
+  },
+  {
+   "n": 77,
+   "speaker": "Elif",
+   "en": "Aferin. Yarın yine gidecek misin?",
+   "ar": "أحسنت. هل ستذهب غداً أيضاً؟",
+   "start": 261.48,
+   "end": 264.68
+  },
+  {
+   "n": 78,
+   "speaker": "Kerem",
+   "en": "Gideceğim. Alışınca daha kolay olacak.",
+   "ar": "سأذهب. حين أتعوّد سيكون أسهل.",
+   "start": 265.03,
+   "end": 268.39
+  },
+  {
+   "n": 79,
+   "speaker": "Elif",
+   "en": "Ikinci bölümün önemli cümleleri.",
+   "ar": "الجمل المهمة في الجزء الثانية.",
+   "start": 269.39,
+   "end": 272.03
+  },
+  {
+   "n": 80,
+   "speaker": "Elif",
+   "en": "Sabah hava güzeldi.",
+   "ar": "كان الجو جميلاً صباحاً.",
+   "start": 272.38,
+   "end": 274.9
+  },
+  {
+   "n": 81,
+   "speaker": "Elif",
+   "en": "Bir daha: Sabah hava güzeldi.",
+   "ar": "مرة أخرى: كان الجو جميلاً صباحاً.",
+   "start": 275.25,
+   "end": 278.53
+  },
+  {
+   "n": 82,
+   "speaker": "Elif",
+   "en": "Bisiklet yolu ana caddede var.",
+   "ar": "مسار الدراجات موجود في الشارع الرئيسي.",
+   "start": 278.88,
+   "end": 281.64
+  },
+  {
+   "n": 83,
+   "speaker": "Elif",
+   "en": "Bir daha: Bisiklet yolu ana caddede var.",
+   "ar": "مرة أخرى: مسار الدراجات موجود في الشارع الرئيسي.",
+   "start": 281.99,
+   "end": 286.27
+  },
+  {
+   "n": 84,
+   "speaker": "Elif",
+   "en": "Bir kavşakta dikkat etmek gerek.",
+   "ar": "يجب الانتباه عند تقاطع.",
+   "start": 286.62,
+   "end": 289.5
+  },
+  {
+   "n": 85,
+   "speaker": "Elif",
+   "en": "Bir daha: Bir kavşakta dikkat etmek gerek.",
+   "ar": "مرة أخرى: يجب الانتباه عند تقاطع.",
+   "start": 289.85,
+   "end": 294.05
+  },
+  {
+   "n": 86,
+   "speaker": "Elif",
+   "en": "Kerem yanlışlıkla tek yön sokağa girdi.",
+   "ar": "دخل كريم بالخطأ شارعاً باتجاه واحد.",
+   "start": 294.4,
+   "end": 297.84
+  },
+  {
+   "n": 87,
+   "speaker": "Elif",
+   "en": "Bir daha: Kerem yanlışlıkla tek yön sokağa girdi.",
+   "ar": "مرة أخرى: دخل كريم بالخطأ شارعاً باتجاه واحد.",
+   "start": 298.19,
+   "end": 303.55
+  },
+  {
+   "n": 88,
+   "speaker": "Elif",
+   "en": "Bir adam «tek yön!» diye bağırdı.",
+   "ar": "صرخ رجل: «اتجاه واحد!».",
+   "start": 303.9,
+   "end": 307.3
+  },
+  {
+   "n": 89,
+   "speaker": "Elif",
+   "en": "Bir daha: Bir adam «tek yön!» diye bağırdı.",
+   "ar": "مرة أخرى: صرخ رجل: «اتجاه واحد!».",
+   "start": 307.65,
+   "end": 312.33
+  },
+  {
+   "n": 90,
+   "speaker": "Elif",
+   "en": "İşe zamanında vardı.",
+   "ar": "وصل إلى العمل في الوقت.",
+   "start": 312.68,
+   "end": 314.84
+  },
+  {
+   "n": 91,
+   "speaker": "Elif",
+   "en": "Bir daha: İşe zamanında vardı.",
+   "ar": "مرة أخرى: وصل إلى العمل في الوقت.",
+   "start": 315.19,
+   "end": 318.95
+  },
+  {
+   "n": 92,
+   "speaker": "Elif",
+   "en": "Üçüncü bölüm: şehir.",
+   "ar": "الجزء الثالثة: المدينة.",
+   "start": 319.95,
+   "end": 322.15
+  },
+  {
+   "n": 93,
+   "speaker": "Elif",
+   "en": "Bir hafta oldu. Nasıl gidiyor?",
+   "ar": "مرّ أسبوع. كيف يسير الأمر؟",
+   "start": 322.5,
+   "end": 325.02
+  },
+  {
+   "n": 94,
+   "speaker": "Kerem",
+   "en": "Çok iyi. Artık yolumu biliyorum.",
+   "ar": "جيد جداً. الآن أعرف طريقي.",
+   "start": 325.37,
+   "end": 328.05
+  },
+  {
+   "n": 95,
+   "speaker": "Elif",
+   "en": "Kaç kilometre?",
+   "ar": "كم كيلومتراً؟",
+   "start": 328.4,
+   "end": 330.04
+  },
+  {
+   "n": 96,
+   "speaker": "Kerem",
+   "en": "Gidiş dönüş on iki kilometre.",
+   "ar": "ذهاباً وعودة اثنا عشر كيلومتراً.",
+   "start": 330.39,
+   "end": 333.03
+  },
+  {
+   "n": 97,
+   "speaker": "Elif",
+   "en": "Bu ciddi bir spor.",
+   "ar": "هذه رياضة جدية.",
+   "start": 333.38,
+   "end": 335.46
+  },
+  {
+   "n": 98,
+   "speaker": "Kerem",
+   "en": "Ve para da biriktiriyorum.",
+   "ar": "وأوفّر المال أيضاً.",
+   "start": 335.81,
+   "end": 337.69
+  },
+  {
+   "n": 99,
+   "speaker": "Elif",
+   "en": "Ne kadar?",
+   "ar": "كم؟",
+   "start": 338.04,
+   "end": 339.32
+  },
+  {
+   "n": 100,
+   "speaker": "Kerem",
+   "en": "Ayda bin lira. Otobüs parası gitmiyor.",
+   "ar": "ألف ليرة في الشهر. لا أدفع أجرة الحافلة.",
+   "start": 339.67,
+   "end": 342.79
+  },
+  {
+   "n": 101,
+   "speaker": "Elif",
+   "en": "Bir yılda on iki bin.",
+   "ar": "في سنة اثنا عشر ألفاً.",
+   "start": 343.14,
+   "end": 345.34
+  },
+  {
+   "n": 102,
+   "speaker": "Kerem",
+   "en": "Ve şehri daha iyi tanıdım.",
+   "ar": "وتعرّفت على المدينة أكثر.",
+   "start": 345.69,
+   "end": 348.01
+  },
+  {
+   "n": 103,
+   "speaker": "Elif",
+   "en": "Nasıl?",
+   "ar": "كيف؟",
+   "start": 348.36,
+   "end": 349.48
+  },
+  {
+   "n": 104,
+   "speaker": "Kerem",
+   "en": "Bisikletle her sokağı görüyorsun. Otobüste göremezsin.",
+   "ar": "بالدراجة ترى كل شارع. في الحافلة لا ترى.",
+   "start": 349.83,
+   "end": 353.87
+  },
+  {
+   "n": 105,
+   "speaker": "Elif",
+   "en": "Doğru. Bir de parkları gördün mü?",
+   "ar": "صحيح. وهل رأيت الحدائق؟",
+   "start": 354.22,
+   "end": 357.14
+  },
+  {
+   "n": 106,
+   "speaker": "Kerem",
+   "en": "Gördüm. Nehir kenarında güzel bir yol var.",
+   "ar": "رأيت. هناك طريق جميل بجانب النهر.",
+   "start": 357.49,
+   "end": 361.33
+  },
+  {
+   "n": 107,
+   "speaker": "Elif",
+   "en": "Bana da gösterir misin?",
+   "ar": "هل تريني إياه أيضاً؟",
+   "start": 361.68,
+   "end": 363.56
+  },
+  {
+   "n": 108,
+   "speaker": "Kerem",
+   "en": "Gösteririm. Ama senin bisikletin yok.",
+   "ar": "سأريك. لكن ليس عندك دراجة.",
+   "start": 363.91,
+   "end": 366.99
+  },
+  {
+   "n": 109,
+   "speaker": "Elif",
+   "en": "Kiralayabilirim.",
+   "ar": "يمكنني أن أستأجر واحدة.",
+   "start": 367.34,
+   "end": 368.94
+  },
+  {
+   "n": 110,
+   "speaker": "Kerem",
+   "en": "Pazar günü kiralayalım. Birlikte gidelim.",
+   "ar": "لنستأجر يوم الأحد. ولنذهب معاً.",
+   "start": 369.29,
+   "end": 372.21
+  },
+  {
+   "n": 111,
+   "speaker": "Elif",
+   "en": "Çocuklar da gelsin mi?",
+   "ar": "هل يأتي الأطفال أيضاً؟",
+   "start": 372.56,
+   "end": 374.56
+  },
+  {
+   "n": 112,
+   "speaker": "Kerem",
+   "en": "Onlara da bisiklet kiralarız.",
+   "ar": "نستأجر لهم دراجات أيضاً.",
+   "start": 374.91,
+   "end": 377.47
+  },
+  {
+   "n": 113,
+   "speaker": "Elif",
+   "en": "Çok güzel bir gün olur.",
+   "ar": "سيكون يوماً جميلاً جداً.",
+   "start": 377.82,
+   "end": 379.94
+  },
+  {
+   "n": 114,
+   "speaker": "Kerem",
+   "en": "Bir şey daha: kaza yaptım mı diye sormuyorsun.",
+   "ar": "شيء آخر: لا تسألين إن كنت تعرّضت لحادث.",
+   "start": 380.29,
+   "end": 383.97
+  },
+  {
+   "n": 115,
+   "speaker": "Elif",
+   "en": "Sormuyorum çünkü dikkatlisin.",
+   "ar": "لا أسأل لأنك منتبه.",
+   "start": 384.32,
+   "end": 387.12
+  },
+  {
+   "n": 116,
+   "speaker": "Kerem",
+   "en": "Bir kere düştüm ama.",
+   "ar": "لكنني وقعت مرة.",
+   "start": 387.47,
+   "end": 389.35
+  },
+  {
+   "n": 117,
+   "speaker": "Elif",
+   "en": "Ne?! Ne zaman?",
+   "ar": "ماذا؟! متى؟",
+   "start": 389.7,
+   "end": 391.38
+  },
+  {
+   "n": 118,
+   "speaker": "Kerem",
+   "en": "Geçen salı. Yavaş düştüm, bir şey olmadı.",
+   "ar": "الثلاثاء الماضي. وقعت ببطء، لم يحدث شيء.",
+   "start": 391.73,
+   "end": 395.49
+  },
+  {
+   "n": 119,
+   "speaker": "Elif",
+   "en": "Kask vardı, değil mi?",
+   "ar": "كانت الخوذة موجودة، أليس كذلك؟",
+   "start": 395.84,
+   "end": 397.84
+  },
+  {
+   "n": 120,
+   "speaker": "Kerem",
+   "en": "Vardı. İşte bu yüzden bir şey olmadı.",
+   "ar": "كانت. لهذا لم يحدث شيء.",
+   "start": 398.19,
+   "end": 401.31
+  },
+  {
+   "n": 121,
+   "speaker": "Elif",
+   "en": "Bak, kask işe yaradı.",
+   "ar": "انظر، الخوذة نفعت.",
+   "start": 401.66,
+   "end": 404.06
+  },
+  {
+   "n": 122,
+   "speaker": "Elif",
+   "en": "Üçüncü bölümün önemli cümleleri.",
+   "ar": "الجمل المهمة في الجزء الثالثة.",
+   "start": 405.06,
+   "end": 407.54
+  },
+  {
+   "n": 123,
+   "speaker": "Elif",
+   "en": "Gidiş dönüş on iki kilometre.",
+   "ar": "الذهاب والعودة اثنا عشر كيلومتراً.",
+   "start": 407.89,
+   "end": 410.69
+  },
+  {
+   "n": 124,
+   "speaker": "Elif",
+   "en": "Bir daha: Gidiş dönüş on iki kilometre.",
+   "ar": "مرة أخرى: الذهاب والعودة اثنا عشر كيلومتراً.",
+   "start": 411.04,
+   "end": 415.2
+  },
+  {
+   "n": 125,
+   "speaker": "Elif",
+   "en": "Ayda bin lira biriktiriyor.",
+   "ar": "يوفّر ألف ليرة في الشهر.",
+   "start": 415.55,
+   "end": 417.99
+  },
+  {
+   "n": 126,
+   "speaker": "Elif",
+   "en": "Bir daha: Ayda bin lira biriktiriyor.",
+   "ar": "مرة أخرى: يوفّر ألف ليرة في الشهر.",
+   "start": 418.34,
+   "end": 422.1
+  },
+  {
+   "n": 127,
+   "speaker": "Elif",
+   "en": "Bisikletle şehri daha iyi tanıdı.",
+   "ar": "بالدراجة تعرّف على المدينة أكثر.",
+   "start": 422.45,
+   "end": 425.89
+  },
+  {
+   "n": 128,
+   "speaker": "Elif",
+   "en": "Bir daha: Bisikletle şehri daha iyi tanıdı.",
+   "ar": "مرة أخرى: بالدراجة تعرّف على المدينة أكثر.",
+   "start": 426.24,
+   "end": 431.48
+  },
+  {
+   "n": 129,
+   "speaker": "Elif",
+   "en": "Pazar günü birlikte bisiklet kiralayacaklar.",
+   "ar": "يوم الأحد سيستأجرون دراجات معاً.",
+   "start": 431.83,
+   "end": 435.35
+  },
+  {
+   "n": 130,
+   "speaker": "Elif",
+   "en": "Bir daha: Pazar günü birlikte bisiklet kiralayacaklar.",
+   "ar": "مرة أخرى: يوم الأحد سيستأجرون دراجات معاً.",
+   "start": 435.7,
+   "end": 440.18
+  },
+  {
+   "n": 131,
+   "speaker": "Elif",
+   "en": "Kerem bir kere düştü ama kask vardı.",
+   "ar": "وقع كريم مرة لكن الخوذة كانت موجودة.",
+   "start": 440.53,
+   "end": 443.73
+  },
+  {
+   "n": 132,
+   "speaker": "Elif",
+   "en": "Bir daha: Kerem bir kere düştü ama kask vardı.",
+   "ar": "مرة أخرى: وقع كريم مرة لكن الخوذة كانت موجودة.",
+   "start": 444.08,
+   "end": 449.32
+  },
+  {
+   "n": 133,
+   "speaker": "Elif",
+   "en": "Kask işe yaradı.",
+   "ar": "الخوذة نفعت.",
+   "start": 449.67,
+   "end": 451.43
+  },
+  {
+   "n": 134,
+   "speaker": "Elif",
+   "en": "Bir daha: Kask işe yaradı.",
+   "ar": "مرة أخرى: الخوذة نفعت.",
+   "start": 451.78,
+   "end": 455.18
+  },
+  {
+   "n": 135,
+   "speaker": "Elif",
+   "en": "Yeni kelimeler.",
+   "ar": "كلمات جديدة.",
+   "start": 456.18,
+   "end": 457.9
+  },
+  {
+   "n": 136,
+   "speaker": "Elif",
+   "en": "bisiklet: iki tekerlekli araç.",
+   "ar": "الدراجة: مركبة بعجلتين.",
+   "start": 458.25,
+   "end": 461.41
+  },
+  {
+   "n": 137,
+   "speaker": "Elif",
+   "en": "kask: başı koruyan başlık.",
+   "ar": "الخوذة: غطاء يحمي الرأس.",
+   "start": 461.76,
+   "end": 464.76
+  },
+  {
+   "n": 138,
+   "speaker": "Elif",
+   "en": "kavşak: yolların kesiştiği yer.",
+   "ar": "التقاطع: مكان تلاقي الطرق.",
+   "start": 465.11,
+   "end": 468.27
+  },
+  {
+   "n": 139,
+   "speaker": "Elif",
+   "en": "tek yön: sadece bir tarafa gidilir.",
+   "ar": "اتجاه واحد: السير إلى جهة واحدة فقط.",
+   "start": 468.62,
+   "end": 472.22
+  },
+  {
+   "n": 140,
+   "speaker": "Elif",
+   "en": "bisiklet yolu: bisikletler için yol.",
+   "ar": "مسار الدراجات: طريق للدراجات.",
+   "start": 472.57,
+   "end": 475.81
+  },
+  {
+   "n": 141,
+   "speaker": "Elif",
+   "en": "zil: ses çıkaran küçük alet.",
+   "ar": "الجرس: أداة صغيرة تُصدر صوتاً.",
+   "start": 476.16,
+   "end": 479.64
+  },
+  {
+   "n": 142,
+   "speaker": "Elif",
+   "en": "kaza: istenmeyen kötü olay.",
+   "ar": "الحادث: أمر سيئ غير مرغوب.",
+   "start": 479.99,
+   "end": 483.23
+  },
+  {
+   "n": 143,
+   "speaker": "Elif",
+   "en": "biriktirmek: para toplamak.",
+   "ar": "التوفير: جمع المال.",
+   "start": 483.58,
+   "end": 486.34
+  },
+  {
+   "n": 144,
+   "speaker": "Elif",
+   "en": "Şimdi on cümle. Ben söylüyorum, siz tekrar edin.",
+   "ar": "الآن عشر جمل. أنا أقول، وأنتم تكرّرون.",
+   "start": 487.34,
+   "end": 492.38
+  },
+  {
+   "n": 145,
+   "speaker": "Elif",
+   "en": "Tekrar edin: Kerem ikinci el bir bisiklet aldı.",
+   "ar": "كرّروا: اشترى كريم دراجة مستعملة.",
+   "start": 496.38,
+   "end": 501.3
+  },
+  {
+   "n": 146,
+   "speaker": "Elif",
+   "en": "Tekrar edin: Bisikletle işe yirmi dakikada gidiyor.",
+   "ar": "كرّروا: يذهب إلى العمل بالدراجة في عشرين دقيقة.",
+   "start": 505.3,
+   "end": 510.26
+  },
+  {
+   "n": 147,
+   "speaker": "Elif",
+   "en": "Tekrar edin: Elif kask almasını söyledi.",
+   "ar": "كرّروا: طلبت إليف أن يشتري خوذة.",
+   "start": 514.26,
+   "end": 518.42
+  },
+  {
+   "n": 148,
+   "speaker": "Elif",
+   "en": "Tekrar edin: Işık ve zil de aldı.",
+   "ar": "كرّروا: واشترى ضوءاً وجرساً أيضاً.",
+   "start": 522.42,
+   "end": 526.62
+  },
+  {
+   "n": 149,
+   "speaker": "Elif",
+   "en": "Tekrar edin: Bir kere yanlış yola girdi.",
+   "ar": "كرّروا: دخل طريقاً خطأً مرة.",
+   "start": 530.62,
+   "end": 534.34
+  },
+  {
+   "n": 150,
+   "speaker": "Elif",
+   "en": "Tekrar edin: Bir adam «tek yön!» diye bağırdı.",
+   "ar": "كرّروا: صرخ رجل: «اتجاه واحد!».",
+   "start": 538.34,
+   "end": 542.98
+  },
+  {
+   "n": 151,
+   "speaker": "Elif",
+   "en": "Tekrar edin: İşe zamanında vardı.",
+   "ar": "كرّروا: وصل إلى العمل في الوقت.",
+   "start": 546.98,
+   "end": 550.9
+  },
+  {
+   "n": 152,
+   "speaker": "Elif",
+   "en": "Tekrar edin: Ayda bin lira biriktiriyor.",
+   "ar": "كرّروا: يوفّر ألف ليرة في الشهر.",
+   "start": 554.9,
+   "end": 559.14
+  },
+  {
+   "n": 153,
+   "speaker": "Elif",
+   "en": "Tekrar edin: Pazar günü birlikte bisiklet kiralayacaklar.",
+   "ar": "كرّروا: يوم الأحد سيستأجرون دراجات معاً.",
+   "start": 563.14,
+   "end": 568.46
+  },
+  {
+   "n": 154,
+   "speaker": "Elif",
+   "en": "Tekrar edin: Kask sayesinde düşünce bir şey olmadı.",
+   "ar": "كرّروا: بفضل الخوذة لم يحدث شيء عند السقوط.",
+   "start": 572.46,
+   "end": 577.26
+  },
+  {
+   "n": 155,
+   "speaker": "Elif",
+   "en": "Şimdi kısa sorular. Cevabı duyacaksınız.",
+   "ar": "الآن أسئلة قصيرة. وستسمعون الجواب.",
+   "start": 578.26,
+   "end": 581.98
+  },
+  {
+   "n": 156,
+   "speaker": "Elif",
+   "en": "Kerem neden bisiklet aldı?",
+   "ar": "لماذا اشترى كريم دراجة؟",
+   "start": 582.33,
+   "end": 584.73
+  },
+  {
+   "n": 157,
+   "speaker": "Elif",
+   "en": "Cevap: çünkü otobüs kalabalık ve geç.",
+   "ar": "الجواب: لأن الحافلة مزدحمة ومتأخرة.",
+   "start": 585.08,
+   "end": 588.88
+  },
+  {
+   "n": 158,
+   "speaker": "Elif",
+   "en": "Elif ne almasını söyledi?",
+   "ar": "بماذا طلبت إليف أن يشتري؟",
+   "start": 589.23,
+   "end": 591.63
+  },
+  {
+   "n": 159,
+   "speaker": "Elif",
+   "en": "Cevap: kask, ışık ve zil.",
+   "ar": "الجواب: خوذة وضوءاً وجرساً.",
+   "start": 591.98,
+   "end": 595.5
+  },
+  {
+   "n": 160,
+   "speaker": "Elif",
+   "en": "İlk gün ne oldu?",
+   "ar": "وماذا حدث في اليوم الأول؟",
+   "start": 595.85,
+   "end": 597.81
+  },
+  {
+   "n": 161,
+   "speaker": "Elif",
+   "en": "Cevap: yanlışlıkla tek yön sokağa girdi.",
+   "ar": "الجواب: دخل بالخطأ شارعاً باتجاه واحد.",
+   "start": 598.16,
+   "end": 601.8
+  },
+  {
+   "n": 162,
+   "speaker": "Elif",
+   "en": "Ayda ne kadar biriktiriyor?",
+   "ar": "وكم يوفّر في الشهر؟",
+   "start": 602.15,
+   "end": 604.59
+  },
+  {
+   "n": 163,
+   "speaker": "Elif",
+   "en": "Cevap: bin lira.",
+   "ar": "الجواب: ألف ليرة.",
+   "start": 604.94,
+   "end": 606.9
+  },
+  {
+   "n": 164,
+   "speaker": "Elif",
+   "en": "Bir kere ne oldu?",
+   "ar": "وماذا حدث مرة؟",
+   "start": 607.25,
+   "end": 609.45
+  },
+  {
+   "n": 165,
+   "speaker": "Elif",
+   "en": "Cevap: düştü ama kask vardı.",
+   "ar": "الجواب: وقع، لكن الخوذة كانت موجودة.",
+   "start": 609.8,
+   "end": 612.96
+  },
+  {
+   "n": 166,
+   "speaker": "Elif",
+   "en": "Şimdi alıştırma zamanı.",
+   "ar": "الآن وقت التمرين.",
+   "start": 613.96,
+   "end": 616.12
+  },
+  {
+   "n": 167,
+   "speaker": "Elif",
+   "en": "Birinci alıştırma: işe nasıl gittiğinizi üç cümleyle anlatın. Şimdi sıra sizde.",
+   "ar": "التمرين الأول: احكوا كيف تذهبون إلى العمل في ثلاث جمل. الآن دوركم.",
+   "start": 622.12,
+   "end": 629.0
+  },
+  {
+   "n": 168,
+   "speaker": "Elif",
+   "en": "İkinci alıştırma: bir yol tarifi verin: «düz git, sağa dön». Şimdi sıra sizde.",
+   "ar": "التمرين الثاني: أعطوا وصف طريق: «امشِ مستقيماً، انعطف يميناً». الآن دوركم.",
+   "start": 635.0,
+   "end": 643.4
+  },
+  {
+   "n": 169,
+   "speaker": "Elif",
+   "en": "Üçüncü alıştırma: güvenlik için üç kural söyleyin. Şimdi sıra sizde.",
+   "ar": "التمرين الثالث: قولوا ثلاث قواعد للسلامة. الآن دوركم.",
+   "start": 649.4,
+   "end": 655.12
+  },
+  {
+   "n": 170,
+   "speaker": "Elif",
+   "en": "Dördüncü alıştırma: bu bölümü bir kez daha dinleyin, ama metne bakmayın.",
+   "ar": "التمرين الرابع: استمعوا إلى هذه الحلقة مرة أخرى، لكن دون النظر إلى النص.",
+   "start": 661.12,
+   "end": 667.12
+  },
+  {
+   "n": 171,
+   "speaker": "Elif",
+   "en": "Bugün «Bisikletle Şehirde» hikâyesini dinlediniz.",
+   "ar": "استمعتم اليوم إلى قصة «بالدراجة في المدينة».",
+   "start": 667.47,
+   "end": 671.55
+  },
+  {
+   "n": 172,
+   "speaker": "Elif",
+   "en": "Kerem bisikletle hem para biriktirdi hem şehri tanıdı.",
+   "ar": "وفّر كريم بالدراجة، وتعرّف على المدينة أيضاً.",
+   "start": 671.9,
+   "end": 677.06
+  },
+  {
+   "n": 173,
+   "speaker": "Elif",
+   "en": "Küçük bir kural, büyük bir kazayı önler.",
+   "ar": "قاعدة صغيرة تمنع حادثاً كبيراً.",
+   "start": 677.41,
+   "end": 681.29
+  },
+  {
+   "n": 174,
+   "speaker": "Elif",
+   "en": "Bugünün cümlelerini üç kez yüksek sesle söyleyin.",
+   "ar": "قولوا جمل اليوم ثلاث مرات بصوت عالٍ.",
+   "start": 681.64,
+   "end": 685.52
+  },
+  {
+   "n": 175,
+   "speaker": "Elif",
+   "en": "Gelecek bölümde Elif'in anahtarı kayboluyor ve kimse eve giremiyor.",
+   "ar": "في الحلقة القادمة يضيع مفتاح إليف، ولا يستطيع أحد الدخول إلى البيت.",
+   "start": 685.87,
+   "end": 691.11
+  },
+  {
+   "n": 176,
+   "speaker": "Elif",
+   "en": "Bu podcast, günlük videolarınızla birlikte ilerliyor.",
+   "ar": "هذا البودكاست يسير مع فيديوهاتكم اليومية.",
+   "start": 691.46,
+   "end": 695.26
+  },
+  {
+   "n": 177,
+   "speaker": "Elif",
+   "en": "Her gün videonuzu izleyin, cümlelerinizi öğrenin ve yüksek sesle konuşun.",
+   "ar": "شاهدوا فيديوكل يوم، وتعلّموا جملكم، وتحدثوا بصوت عالٍ.",
+   "start": 695.61,
+   "end": 701.93
+  },
+  {
+   "n": 178,
+   "speaker": "Elif",
+   "en": "Adım adım, gün gün Türkçe konuşacaksınız.",
+   "ar": "خطوة بخطوة، ويوماً بعد يوم، ستتحدثون التركية.",
+   "start": 702.28,
+   "end": 706.16
+  },
+  {
+   "n": 179,
+   "speaker": "Elif",
+   "en": "«Türkçe Kolay»ı dinlediğiniz için teşekkür ederim, ikinci seviye.",
+   "ar": "شكراً لاستماعكم إلى «توركجه كولاي»، المستوى المبتدئ الثاني.",
+   "start": 706.51,
+   "end": 711.07
+  },
+  {
+   "n": 180,
+   "speaker": "Elif",
+   "en": "Alıştırmaya devam, gülümsemeye devam, yakında görüşürüz.",
+   "ar": "واصلوا التمرين، وواصلوا الابتسام، إلى اللقاء قريباً.",
+   "start": 711.42,
+   "end": 715.74
+  },
+  {
+   "n": 181,
+   "speaker": "Elif",
+   "en": "Son bir kez sloganımız: dinleyin, tekrarlayın, hatırlayın.",
+   "ar": "وللمرة الأخيرة شعارنا: استمعوا، وكرّروا، واحفظوا.",
+   "start": 716.09,
+   "end": 720.89
+  },
+  {
+   "n": 182,
+   "speaker": "Elif",
+   "en": "Dinleyin. Tekrarlayın. Hatırlayın.",
+   "ar": "استمعوا. كرّروا. احفظوا.",
+   "start": 721.24,
+   "end": 725.44
+  },
+  {
+   "n": 183,
+   "speaker": "Elif",
+   "en": "«Türkçe Kolay»da bir sonraki bölümde görüşürüz.",
+   "ar": "إلى الحلقة القادمة في «توركجه كولاي».",
+   "start": 725.79,
+   "end": 729.19
+  }
+ ],
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/turkish-podcasts-a2/main/ep15/lines/",
+  "ext": "mp3",
+  "count": 183,
+  "ver": "48f1abe7",
+  "prefix": "tr-a2-ep15"
+ }
+}
