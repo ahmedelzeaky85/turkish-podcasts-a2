@@ -1,0 +1,41 @@
+{
+ "id": "tr-a2-ep01",
+ "order": 1,
+ "level": "A2",
+ "language": "tr",
+ "titleEn": "Yeni İşte İlk Gün",
+ "titleAr": "أول يوم في العمل الجديد",
+ "durationSeconds": 855.42,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 20475077,
+   "sha256": "93fa4eee3dd03bd4b189ae304883b07001538a6c850b66c59887f61427d1056a"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 14188777,
+   "sha256": "e5b5cdc579867d7b72abfb1f7ed1637511ec0cbd8d1ecf6a412aab89046193c0"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 11511760,
+   "sha256": "5fc2830f4d77dcc1c42433a42071b684893470dd3eee8c096cdd4a8e9142d93a"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 209,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/turkish-podcasts-a2/main/ep01/lines/",
+  "ext": "mp3",
+  "count": 209,
+  "ver": "70305eda",
+  "prefix": "tr-a2-ep01"
+ },
+ "arVtt": "ep01.ar.vtt",
+ "arVttBytes": 19682,
+ "arVttSha256": "8e49fd77671ca0b61fc894c3a1685961665f5b6218f7b201179f2425c04480c9",
+ "arabicLatinLines": []
+}
