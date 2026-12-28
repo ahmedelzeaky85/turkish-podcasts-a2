@@ -1,0 +1,41 @@
+{
+ "id": "tr-a2-ep02",
+ "order": 2,
+ "level": "A2",
+ "language": "tr",
+ "titleEn": "Belediyeden Bir Mektup",
+ "titleAr": "خطاب من البلدية",
+ "durationSeconds": 759.86,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 18134655,
+   "sha256": "4c6fa42a3218f05df7a866d0f8643282d7c892ab4a9669c1c19db03be1f3397f"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 12504377,
+   "sha256": "1b51d51062306475b9f71582cecc9b5e2fbdc46a62b5d6cd57c3f5300ba618bc"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 10057308,
+   "sha256": "7387c668a237be62aa37e87a54337930d54927001b72399a72212e3af57b0ea4"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 192,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/turkish-podcasts-a2/main/ep02/lines/",
+  "ext": "mp3",
+  "count": 192,
+  "ver": "70be8874",
+  "prefix": "tr-a2-ep02"
+ },
+ "arVtt": "ep02.ar.vtt",
+ "arVttBytes": 17356,
+ "arVttSha256": "e279e1a7f389c9fe0ff5aec8e988701ef2f5f4257f64b43b2345d20e5add9ae9",
+ "arabicLatinLines": []
+}
