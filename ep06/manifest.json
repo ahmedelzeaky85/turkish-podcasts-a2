@@ -1,0 +1,41 @@
+{
+ "id": "tr-a2-ep06",
+ "order": 6,
+ "level": "A2",
+ "language": "tr",
+ "titleEn": "Ablama Trenle",
+ "titleAr": "بالقطار إلى أختي",
+ "durationSeconds": 724.95,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 16969492,
+   "sha256": "9f8e5808f7cd79e40861f430d03d4f38243e5b2ecfe3dea4e827a29c6d0befd1"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 11750288,
+   "sha256": "d356db6027e5706eb6ce4881bf605e489d44a60722e1c8507e86b4d77791892f"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 9488586,
+   "sha256": "8791508b218d3c9501f673d9d6631226bded802d8ec6d1bac5053ee7d662f020"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 187,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/turkish-podcasts-a2/main/ep06/lines/",
+  "ext": "mp3",
+  "count": 187,
+  "ver": "365c5c35",
+  "prefix": "tr-a2-ep06"
+ },
+ "arVtt": "ep06.ar.vtt",
+ "arVttBytes": 16820,
+ "arVttSha256": "31537545ae2a1b5187bd353ed626785ac4e6ae98df79ba3b3c9f41838f8b2b79",
+ "arabicLatinLines": []
+}
