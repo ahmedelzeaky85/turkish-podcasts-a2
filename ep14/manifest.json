@@ -1,0 +1,41 @@
+{
+ "id": "tr-a2-ep14",
+ "order": 14,
+ "level": "A2",
+ "language": "tr",
+ "titleEn": "Okulda Bir Konuşma",
+ "titleAr": "حديث في المدرسة",
+ "durationSeconds": 727.56,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 17189939,
+   "sha256": "7ac95e8dcc9f8996a181734a637bea386167ded8d60548f2c54c60af68063e41"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 11874885,
+   "sha256": "de0074e6f1072a23d6f7a7f2fc91b78551fc4c92876858725e979a926fe867d3"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 9565892,
+   "sha256": "50e4a90eb5f2d2e98d665d2eb8dafccd677ad1a5f136fd286b0dcbf3e16b628b"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 190,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/turkish-podcasts-a2/main/ep14/lines/",
+  "ext": "mp3",
+  "count": 190,
+  "ver": "a25ef0cc",
+  "prefix": "tr-a2-ep14"
+ },
+ "arVtt": "ep14.ar.vtt",
+ "arVttBytes": 16530,
+ "arVttSha256": "9ca6d95a8c9b961a011f5c65850aec2ea98b7e585567ef8218edea1e3346e012",
+ "arabicLatinLines": []
+}
