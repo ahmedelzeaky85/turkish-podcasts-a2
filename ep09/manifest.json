@@ -1,0 +1,41 @@
+{
+ "id": "tr-a2-ep09",
+ "order": 9,
+ "level": "A2",
+ "language": "tr",
+ "titleEn": "Komşulara Yemek",
+ "titleAr": "طعام للجيران",
+ "durationSeconds": 784.32,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 18477455,
+   "sha256": "ad9b7cc535e07ab9b90b741fad787787e263f8392ff317a213685fde890eda1f"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 12829065,
+   "sha256": "91f7be3fa52de9014016547b399552a14ca36f36a3e6570fbf7c74cae19a1ace"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 10394277,
+   "sha256": "f602c5f35e1871fd32b42a0e5c2a5ee1939ecb95484b19426e41ea5c5830a088"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 194,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/turkish-podcasts-a2/main/ep09/lines/",
+  "ext": "mp3",
+  "count": 194,
+  "ver": "3e5f50e3",
+  "prefix": "tr-a2-ep09"
+ },
+ "arVtt": "ep09.ar.vtt",
+ "arVttBytes": 17178,
+ "arVttSha256": "16c734e5cc425dbab709cd00579376d72930f414bf8638086dbe4b26f68f1afb",
+ "arabicLatinLines": []
+}
