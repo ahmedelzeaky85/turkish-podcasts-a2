@@ -1,0 +1,41 @@
+{
+ "id": "tr-a2-ep04",
+ "order": 4,
+ "level": "A2",
+ "language": "tr",
+ "titleEn": "İlk Veli Toplantısı",
+ "titleAr": "أول اجتماع للآباء",
+ "durationSeconds": 781.59,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 18580879,
+   "sha256": "3685fbe2ab13dca18aeab55a3b53452f297f1e76bd132d767fef049883bf18a0"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 12851574,
+   "sha256": "9fb32e6ea97e1986fda9d67e208f4673f2be5fb2d423fd1cb67e2044ea9fa8e8"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 10385663,
+   "sha256": "58549d230daf4cd8917375ca5c27a5490f40d5b8dc8f718c85859fe1d2530379"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 191,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/turkish-podcasts-a2/main/ep04/lines/",
+  "ext": "mp3",
+  "count": 191,
+  "ver": "a573ea46",
+  "prefix": "tr-a2-ep04"
+ },
+ "arVtt": "ep04.ar.vtt",
+ "arVttBytes": 17555,
+ "arVttSha256": "4d806af31b3c6f2bd5344ec1a6f67d1449441f5992cdc5a1903c0005636620c2",
+ "arabicLatinLines": []
+}
