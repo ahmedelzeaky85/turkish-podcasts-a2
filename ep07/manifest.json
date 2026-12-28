@@ -1,0 +1,41 @@
+{
+ "id": "tr-a2-ep07",
+ "order": 7,
+ "level": "A2",
+ "language": "tr",
+ "titleEn": "Ablama Hediye",
+ "titleAr": "هدية لأختي",
+ "durationSeconds": 738.51,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 17428075,
+   "sha256": "8c99071ebcc8dd74d9ecbc08bdbf735eac0751164e4b8770dc45762044a7613f"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 12076796,
+   "sha256": "b94b331a12608cefbccc7b749f4f7603b39b3e713a7f3d267a0122a22cc3af6a"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 9723576,
+   "sha256": "ac1b77755eeb2f3155cd27d0a0e2761a3d76052953498aea5324ab209e365ef1"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 191,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/turkish-podcasts-a2/main/ep07/lines/",
+  "ext": "mp3",
+  "count": 191,
+  "ver": "3b6203d5",
+  "prefix": "tr-a2-ep07"
+ },
+ "arVtt": "ep07.ar.vtt",
+ "arVttBytes": 16782,
+ "arVttSha256": "5d59317a029305c8a73238b1e8af4b7edb8078f9ecaaa35f5fa54eebf6a8083f",
+ "arabicLatinLines": []
+}
