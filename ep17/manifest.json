@@ -1,0 +1,41 @@
+{
+ "id": "tr-a2-ep17",
+ "order": 17,
+ "level": "A2",
+ "language": "tr",
+ "titleEn": "Kira Artıyor",
+ "titleAr": "الإيجار يرتفع",
+ "durationSeconds": 738.87,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 17284329,
+   "sha256": "816441ddc1ed870c50f677482570d4c1dccc76fad26a53980e46e86f1f36b475"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 12003581,
+   "sha256": "05a64d16e05b88d707c85f981cf9ee52513c536cc33898491fdefc44b48a4923"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 9735627,
+   "sha256": "7de5f656387ae99cc592e0130a4c3aa9f897336751faeae78725d870ee91a858"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 183,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/turkish-podcasts-a2/main/ep17/lines/",
+  "ext": "mp3",
+  "count": 183,
+  "ver": "dcd0c680",
+  "prefix": "tr-a2-ep17"
+ },
+ "arVtt": "ep17.ar.vtt",
+ "arVttBytes": 16633,
+ "arVttSha256": "6de441dd1184173807ce4e7d7bf61e0aa4408ba4ab9419e56c454479b014457d",
+ "arabicLatinLines": []
+}

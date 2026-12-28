@@ -1,0 +1,1498 @@
+{
+ "id": "tr-a2-ep17",
+ "kind": "podcast",
+ "level": "A2",
+ "order": 17,
+ "titleEn": "Kira Artıyor",
+ "titleAr": "الإيجار يرتفع",
+ "productionStatus": "ready",
+ "voiceRevision": "tr-aoede-charon-1",
+ "producerReleaseHold": false,
+ "releaseStatus": "preview_ready",
+ "holdReasons": [],
+ "durationSeconds": 738.87,
+ "renditions": [],
+ "missing": [
+  "quizzes"
+ ],
+ "sentences": [],
+ "quiz": [],
+ "quizAvailable": false,
+ "arVtt": null,
+ "mediaNeedsReverify": false,
+ "contentMissing": false,
+ "format": "dialogue",
+ "transcript": [
+  {
+   "n": 1,
+   "speaker": "Elif",
+   "en": "Herkese merhaba ve «Türkçe Kolay»a tekrar hoş geldiniz. Türkçeyi adım adım öğreten podcast.",
+   "ar": "مرحباً بعودتكم إلى «توركجه كولاي»، البودكاست الذي يعلّمكم التركية خطوة بخطوة.",
+   "start": 0.0,
+   "end": 8.04
+  },
+  {
+   "n": 2,
+   "speaker": "Elif",
+   "en": "Bu, ikinci seviye, on yedinci bölüm.",
+   "ar": "هذا هو المستوى المبتدئ الثاني، الحلقة السابعة عشرة.",
+   "start": 8.39,
+   "end": 11.59
+  },
+  {
+   "n": 3,
+   "speaker": "Elif",
+   "en": "Bugün «Kira Artıyor» hikâyesini dinleyeceksiniz.",
+   "ar": "اليوم تستمعون إلى قصة «الإيجار يرتفع».",
+   "start": 11.94,
+   "end": 15.86
+  },
+  {
+   "n": 4,
+   "speaker": "Elif",
+   "en": "Ev sahibi Elif'e haber veriyor: kiraya zam geliyor.",
+   "ar": "يخبر صاحب البيت إليف: سيرتفع الإيجار.",
+   "start": 16.21,
+   "end": 20.93
+  },
+  {
+   "n": 5,
+   "speaker": "Elif",
+   "en": "Elif ne yapacağını bilmiyor. Konuşmak mı, taşınmak mı?",
+   "ar": "لا تعرف إليف ماذا تفعل. أن تتكلم أم تنتقل؟",
+   "start": 21.28,
+   "end": 26.32
+  },
+  {
+   "n": 6,
+   "speaker": "Elif",
+   "en": "Komşular da aynı haberi almış. Birlikte konuşmaya karar veriyorlar.",
+   "ar": "الجيران أيضاً تلقّوا الخبر نفسه. فيقرّرون الكلام معاً.",
+   "start": 26.67,
+   "end": 31.35
+  },
+  {
+   "n": 7,
+   "speaker": "Elif",
+   "en": "Önce konuşmayı dinleyin, sonra bir daha dinleyin ve yüksek sesle tekrar edin.",
+   "ar": "استمعوا إلى المحادثة أولاً، ثم استمعوا مرة أخرى وكرّروا بصوت عالٍ.",
+   "start": 31.7,
+   "end": 38.38
+  },
+  {
+   "n": 8,
+   "speaker": "Elif",
+   "en": "Hikâye üç bölümden oluşuyor. Her bölümden sonra önemli cümleleri tekrar ediyorum.",
+   "ar": "تتكوّن القصة من ثلاثة أجزاء. بعد كل جزء أكرّر الجمل المهمة.",
+   "start": 38.73,
+   "end": 45.77
+  },
+  {
+   "n": 9,
+   "speaker": "Elif",
+   "en": "Sonunda on cümle tekrar ediyoruz ve siz yüksek sesle cevap veriyorsunuz.",
+   "ar": "وفي النهاية نراجع عشر جمل، وأنتم تجيبون بصوت عالٍ.",
+   "start": 46.12,
+   "end": 52.48
+  },
+  {
+   "n": 10,
+   "speaker": "Elif",
+   "en": "Hazır mısınız? Başlayalım.",
+   "ar": "هل أنتم مستعدون؟ لنبدأ.",
+   "start": 53.48,
+   "end": 55.76
+  },
+  {
+   "n": 11,
+   "speaker": "Elif",
+   "en": "Birinci bölüm: haber.",
+   "ar": "الجزء الأولى: الخبر.",
+   "start": 56.76,
+   "end": 59.16
+  },
+  {
+   "n": 12,
+   "speaker": "Kerem",
+   "en": "Elif, canın sıkkın. Ne oldu?",
+   "ar": "إليف، أنتِ مكتئبة. ماذا حدث؟",
+   "start": 59.51,
+   "end": 62.55
+  },
+  {
+   "n": 13,
+   "speaker": "Elif",
+   "en": "Ev sahibi aradı.",
+   "ar": "اتصل صاحب البيت.",
+   "start": 62.9,
+   "end": 64.5
+  },
+  {
+   "n": 14,
+   "speaker": "Kerem",
+   "en": "Hayırdır?",
+   "ar": "ما الخير؟",
+   "start": 64.85,
+   "end": 66.01
+  },
+  {
+   "n": 15,
+   "speaker": "Elif",
+   "en": "Kiraya zam yapacakmış.",
+   "ar": "قال إنه سيرفع الإيجار.",
+   "start": 66.36,
+   "end": 68.76
+  },
+  {
+   "n": 16,
+   "speaker": "Kerem",
+   "en": "Ne kadar?",
+   "ar": "بكم؟",
+   "start": 69.11,
+   "end": 70.31
+  },
+  {
+   "n": 17,
+   "speaker": "Elif",
+   "en": "On bir binden on dört bine çıkacak.",
+   "ar": "من أحد عشر ألفاً إلى أربعة عشر ألفاً.",
+   "start": 70.66,
+   "end": 73.82
+  },
+  {
+   "n": 18,
+   "speaker": "Kerem",
+   "en": "Üç bin lira zam mı? Bu çok.",
+   "ar": "زيادة ثلاثة آلاف ليرة؟ هذا كثير.",
+   "start": 74.17,
+   "end": 77.33
+  },
+  {
+   "n": 19,
+   "speaker": "Elif",
+   "en": "Yüzde otuz. Benim bütçem kaldırmaz.",
+   "ar": "ثلاثون بالمائة. ميزانيتي لا تتحمل.",
+   "start": 77.68,
+   "end": 81.2
+  },
+  {
+   "n": 20,
+   "speaker": "Kerem",
+   "en": "Neden yapıyor?",
+   "ar": "ولماذا يفعل؟",
+   "start": 81.55,
+   "end": 82.99
+  },
+  {
+   "n": 21,
+   "speaker": "Elif",
+   "en": "«Masraflar arttı» dedi.",
+   "ar": "قال: «المصاريف زادت».",
+   "start": 83.34,
+   "end": 86.06
+  },
+  {
+   "n": 22,
+   "speaker": "Kerem",
+   "en": "Bütün ev sahipleri aynı şeyi söylüyor.",
+   "ar": "كل أصحاب البيوت يقولون الشيء نفسه.",
+   "start": 86.41,
+   "end": 89.85
+  },
+  {
+   "n": 23,
+   "speaker": "Elif",
+   "en": "Ne yapacağımı bilmiyorum.",
+   "ar": "لا أعرف ماذا أفعل.",
+   "start": 90.2,
+   "end": 92.32
+  },
+  {
+   "n": 24,
+   "speaker": "Kerem",
+   "en": "Taşınmayı düşündün mü?",
+   "ar": "هل فكّرتِ في الانتقال؟",
+   "start": 92.67,
+   "end": 94.51
+  },
+  {
+   "n": 25,
+   "speaker": "Elif",
+   "en": "Düşündüm. Ama taşınmak da masraf.",
+   "ar": "فكّرت. لكن الانتقال مصروف أيضاً.",
+   "start": 94.86,
+   "end": 98.06
+  },
+  {
+   "n": 26,
+   "speaker": "Kerem",
+   "en": "Depozito, taşıma, yeni ev...",
+   "ar": "التأمين، والنقل، والبيت الجديد...",
+   "start": 98.41,
+   "end": 101.69
+  },
+  {
+   "n": 27,
+   "speaker": "Elif",
+   "en": "Ve çocuklar okul değiştirmek istemez.",
+   "ar": "والأطفال لا يريدون تغيير المدرسة.",
+   "start": 102.04,
+   "end": 105.16
+  },
+  {
+   "n": 28,
+   "speaker": "Kerem",
+   "en": "Doğru. O zaman önce konuş.",
+   "ar": "صحيح. إذن تكلمي أولاً.",
+   "start": 105.51,
+   "end": 107.99
+  },
+  {
+   "n": 29,
+   "speaker": "Elif",
+   "en": "Ne diyeceğim?",
+   "ar": "وماذا أقول؟",
+   "start": 108.34,
+   "end": 109.66
+  },
+  {
+   "n": 30,
+   "speaker": "Kerem",
+   "en": "«Zam çok yüksek, biraz indirelim» de.",
+   "ar": "قولي: «الزيادة عالية جداً، لنخفّضها قليلاً».",
+   "start": 110.01,
+   "end": 113.41
+  },
+  {
+   "n": 31,
+   "speaker": "Elif",
+   "en": "Dinler mi?",
+   "ar": "هل يسمع؟",
+   "start": 113.76,
+   "end": 115.04
+  },
+  {
+   "n": 32,
+   "speaker": "Kerem",
+   "en": "Denemek gerek.",
+   "ar": "يجب أن نحاول.",
+   "start": 115.39,
+   "end": 116.87
+  },
+  {
+   "n": 33,
+   "speaker": "Elif",
+   "en": "Komşular da aynı haberi almış.",
+   "ar": "الجيران أيضاً تلقّوا الخبر نفسه.",
+   "start": 117.22,
+   "end": 119.86
+  },
+  {
+   "n": 34,
+   "speaker": "Kerem",
+   "en": "Hepinize mi?",
+   "ar": "لكم جميعاً؟",
+   "start": 120.21,
+   "end": 121.41
+  },
+  {
+   "n": 35,
+   "speaker": "Elif",
+   "en": "Evet. Fatma da üzgün.",
+   "ar": "نعم. فاطمة أيضاً حزينة.",
+   "start": 121.76,
+   "end": 124.4
+  },
+  {
+   "n": 36,
+   "speaker": "Kerem",
+   "en": "O zaman birlikte konuşun. Tek kişi zor, beş kişi kolay.",
+   "ar": "إذن تكلموا معاً. الشخص الواحد صعب، والخمسة سهلون.",
+   "start": 124.75,
+   "end": 129.59
+  },
+  {
+   "n": 37,
+   "speaker": "Elif",
+   "en": "Haklısın. Yarın akşam toplanacağız.",
+   "ar": "أنت محق. سنجتمع مساء غد.",
+   "start": 129.94,
+   "end": 132.98
+  },
+  {
+   "n": 38,
+   "speaker": "Elif",
+   "en": "Birinci bölümün önemli cümleleri.",
+   "ar": "الجمل المهمة في الجزء الأولى.",
+   "start": 133.98,
+   "end": 137.1
+  },
+  {
+   "n": 39,
+   "speaker": "Elif",
+   "en": "Ev sahibi kiraya zam yapacak.",
+   "ar": "سيرفع صاحب البيت الإيجار.",
+   "start": 137.45,
+   "end": 140.37
+  },
+  {
+   "n": 40,
+   "speaker": "Elif",
+   "en": "Bir daha: Ev sahibi kiraya zam yapacak.",
+   "ar": "مرة أخرى: سيرفع صاحب البيت الإيجار.",
+   "start": 140.72,
+   "end": 145.68
+  },
+  {
+   "n": 41,
+   "speaker": "Elif",
+   "en": "On bir binden on dört bine çıkacak.",
+   "ar": "من أحد عشر ألفاً إلى أربعة عشر ألفاً.",
+   "start": 146.03,
+   "end": 149.15
+  },
+  {
+   "n": 42,
+   "speaker": "Elif",
+   "en": "Bir daha: On bir binden on dört bine çıkacak.",
+   "ar": "مرة أخرى: من أحد عشر ألفاً إلى أربعة عشر ألفاً.",
+   "start": 149.5,
+   "end": 154.42
+  },
+  {
+   "n": 43,
+   "speaker": "Elif",
+   "en": "Bu yüzde otuz zam demek.",
+   "ar": "هذا يعني زيادة ثلاثين بالمائة.",
+   "start": 154.77,
+   "end": 157.49
+  },
+  {
+   "n": 44,
+   "speaker": "Elif",
+   "en": "Bir daha: Bu yüzde otuz zam demek.",
+   "ar": "مرة أخرى: هذا يعني زيادة ثلاثين بالمائة.",
+   "start": 157.84,
+   "end": 161.72
+  },
+  {
+   "n": 45,
+   "speaker": "Elif",
+   "en": "Elif'in bütçesi kaldırmıyor.",
+   "ar": "ميزانية إليف لا تتحمل.",
+   "start": 162.07,
+   "end": 164.71
+  },
+  {
+   "n": 46,
+   "speaker": "Elif",
+   "en": "Bir daha: Elif'in bütçesi kaldırmıyor.",
+   "ar": "مرة أخرى: ميزانية إليف لا تتحمل.",
+   "start": 165.06,
+   "end": 169.74
+  },
+  {
+   "n": 47,
+   "speaker": "Elif",
+   "en": "Taşınmak da masraflı.",
+   "ar": "الانتقال أيضاً مكلف.",
+   "start": 170.09,
+   "end": 172.05
+  },
+  {
+   "n": 48,
+   "speaker": "Elif",
+   "en": "Bir daha: Taşınmak da masraflı.",
+   "ar": "مرة أخرى: الانتقال أيضاً مكلف.",
+   "start": 172.4,
+   "end": 175.68
+  },
+  {
+   "n": 49,
+   "speaker": "Elif",
+   "en": "Komşular da aynı haberi almış.",
+   "ar": "الجيران أيضاً تلقّوا الخبر نفسه.",
+   "start": 176.03,
+   "end": 178.63
+  },
+  {
+   "n": 50,
+   "speaker": "Elif",
+   "en": "Bir daha: Komşular da aynı haberi almış.",
+   "ar": "مرة أخرى: الجيران أيضاً تلقّوا الخبر نفسه.",
+   "start": 178.98,
+   "end": 183.82
+  },
+  {
+   "n": 51,
+   "speaker": "Elif",
+   "en": "Ikinci bölüm: toplantı.",
+   "ar": "الجزء الثانية: الاجتماع.",
+   "start": 184.82,
+   "end": 187.22
+  },
+  {
+   "n": 52,
+   "speaker": "Kerem",
+   "en": "Toplantı nasıl geçti?",
+   "ar": "كيف مضى الاجتماع؟",
+   "start": 187.57,
+   "end": 189.53
+  },
+  {
+   "n": 53,
+   "speaker": "Elif",
+   "en": "Fatma'nın evinde beş kişi toplandık.",
+   "ar": "اجتمعنا خمسة في بيت فاطمة.",
+   "start": 189.88,
+   "end": 193.24
+  },
+  {
+   "n": 54,
+   "speaker": "Kerem",
+   "en": "Kimler vardı?",
+   "ar": "ومن كان حاضراً؟",
+   "start": 193.59,
+   "end": 195.03
+  },
+  {
+   "n": 55,
+   "speaker": "Elif",
+   "en": "Ben, Fatma, üst kattaki Ali bey, yan komşu Ayşe ve oğlu.",
+   "ar": "أنا، وفاطمة، والسيد علي من الأعلى، والجارة عائشة وابنها.",
+   "start": 195.38,
+   "end": 202.78
+  },
+  {
+   "n": 56,
+   "speaker": "Kerem",
+   "en": "Herkes aynı şeyi mi istiyor?",
+   "ar": "هل الجميع يريد الشيء نفسه؟",
+   "start": 203.13,
+   "end": 205.41
+  },
+  {
+   "n": 57,
+   "speaker": "Elif",
+   "en": "Herkes aynı şeyi istiyor: zam düşsün.",
+   "ar": "الجميع يريد الشيء نفسه: أن تنخفض الزيادة.",
+   "start": 205.76,
+   "end": 208.92
+  },
+  {
+   "n": 58,
+   "speaker": "Kerem",
+   "en": "Bir plan yaptınız mı?",
+   "ar": "وهل وضعتم خطة؟",
+   "start": 209.27,
+   "end": 210.99
+  },
+  {
+   "n": 59,
+   "speaker": "Elif",
+   "en": "Yaptık. Önce bir mektup yazacağız.",
+   "ar": "وضعنا. أولاً سنكتب خطاباً.",
+   "start": 211.34,
+   "end": 214.02
+  },
+  {
+   "n": 60,
+   "speaker": "Kerem",
+   "en": "Mektupta ne yazacak?",
+   "ar": "وماذا سيكون في الخطاب؟",
+   "start": 214.37,
+   "end": 216.17
+  },
+  {
+   "n": 61,
+   "speaker": "Elif",
+   "en": "«Zam çok yüksek. Biz burada oturmak istiyoruz.»",
+   "ar": "«الزيادة عالية جداً. نحن نريد البقاء هنا».",
+   "start": 216.52,
+   "end": 220.12
+  },
+  {
+   "n": 62,
+   "speaker": "Kerem",
+   "en": "Bir de ne kadar ödeyebileceğinizi yazın.",
+   "ar": "واكتبوا أيضاً كم تستطيعون الدفع.",
+   "start": 220.47,
+   "end": 223.71
+  },
+  {
+   "n": 63,
+   "speaker": "Elif",
+   "en": "Onu da yazdık. «Yüzde on beş olabilir» dedik.",
+   "ar": "كتبنا هذا أيضاً. قلنا: «خمسة عشر بالمائة ممكن».",
+   "start": 224.06,
+   "end": 228.26
+  },
+  {
+   "n": 64,
+   "speaker": "Kerem",
+   "en": "Sonra?",
+   "ar": "ثم؟",
+   "start": 228.61,
+   "end": 229.81
+  },
+  {
+   "n": 65,
+   "speaker": "Elif",
+   "en": "Mektubu hepimiz imzalayacağız.",
+   "ar": "سنوقّع الخطاب كلنا.",
+   "start": 230.16,
+   "end": 233.12
+  },
+  {
+   "n": 66,
+   "speaker": "Kerem",
+   "en": "Beş imza iyi bir şey.",
+   "ar": "خمسة توقيعات أمر جيد.",
+   "start": 233.47,
+   "end": 235.63
+  },
+  {
+   "n": 67,
+   "speaker": "Elif",
+   "en": "Ali bey mektubu yazdı. Çok güzel yazıyor.",
+   "ar": "السيد علي كتب الخطاب. خطه جميل جداً.",
+   "start": 235.98,
+   "end": 240.3
+  },
+  {
+   "n": 68,
+   "speaker": "Kerem",
+   "en": "Ev sahibi cevap verdi mi?",
+   "ar": "هل أجاب صاحب البيت؟",
+   "start": 240.65,
+   "end": 242.93
+  },
+  {
+   "n": 69,
+   "speaker": "Elif",
+   "en": "Henüz vermedi. Ama iki gün sonra arayacak.",
+   "ar": "لم يجب بعد. لكنه سيتصل بعد يومين.",
+   "start": 243.28,
+   "end": 247.6
+  },
+  {
+   "n": 70,
+   "speaker": "Kerem",
+   "en": "Bu arada ne yapacaksınız?",
+   "ar": "وماذا ستفعلون في هذه الأثناء؟",
+   "start": 247.95,
+   "end": 250.11
+  },
+  {
+   "n": 71,
+   "speaker": "Elif",
+   "en": "Bekleyeceğiz. Ve başka evlere de bakacağız.",
+   "ar": "سننتظر. وسننظر إلى بيوت أخرى أيضاً.",
+   "start": 250.46,
+   "end": 253.74
+  },
+  {
+   "n": 72,
+   "speaker": "Kerem",
+   "en": "İyi fikir. Plan B her zaman gerekir.",
+   "ar": "فكرة جيدة. الخطة البديلة ضرورية دائماً.",
+   "start": 254.09,
+   "end": 257.45
+  },
+  {
+   "n": 73,
+   "speaker": "Elif",
+   "en": "Ben de öyle düşündüm.",
+   "ar": "أنا أيضاً فكّرت هكذا.",
+   "start": 257.8,
+   "end": 259.4
+  },
+  {
+   "n": 74,
+   "speaker": "Kerem",
+   "en": "Kaç ev baktın?",
+   "ar": "وكم بيتاً نظرتِ؟",
+   "start": 259.75,
+   "end": 261.27
+  },
+  {
+   "n": 75,
+   "speaker": "Elif",
+   "en": "İki ev baktım. Biri güzeldi ama çok uzak.",
+   "ar": "نظرت إلى بيتين. واحد كان جميلاً لكنه بعيد جداً.",
+   "start": 261.62,
+   "end": 265.66
+  },
+  {
+   "n": 76,
+   "speaker": "Kerem",
+   "en": "Diğeri?",
+   "ar": "والآخر؟",
+   "start": 266.01,
+   "end": 267.05
+  },
+  {
+   "n": 77,
+   "speaker": "Elif",
+   "en": "Diğeri küçüktü ve kirası yine yüksekti.",
+   "ar": "الآخر كان صغيراً وإيجاره مرتفع أيضاً.",
+   "start": 267.4,
+   "end": 271.24
+  },
+  {
+   "n": 78,
+   "speaker": "Kerem",
+   "en": "Yani bu ev en iyisi.",
+   "ar": "أي أن هذا البيت هو الأفضل.",
+   "start": 271.59,
+   "end": 273.79
+  },
+  {
+   "n": 79,
+   "speaker": "Elif",
+   "en": "Belki. Ama ev sahibi bizi dinlemeli.",
+   "ar": "ربما. لكن صاحب البيت يجب أن يسمعنا.",
+   "start": 274.14,
+   "end": 277.54
+  },
+  {
+   "n": 80,
+   "speaker": "Elif",
+   "en": "Ikinci bölümün önemli cümleleri.",
+   "ar": "الجمل المهمة في الجزء الثانية.",
+   "start": 278.54,
+   "end": 281.38
+  },
+  {
+   "n": 81,
+   "speaker": "Elif",
+   "en": "Beş kişi Fatma'nın evinde toplandı.",
+   "ar": "اجتمع خمسة في بيت فاطمة.",
+   "start": 281.73,
+   "end": 285.13
+  },
+  {
+   "n": 82,
+   "speaker": "Elif",
+   "en": "Bir daha: Beş kişi Fatma'nın evinde toplandı.",
+   "ar": "مرة أخرى: اجتمع خمسة في بيت فاطمة.",
+   "start": 285.48,
+   "end": 290.0
+  },
+  {
+   "n": 83,
+   "speaker": "Elif",
+   "en": "Bir mektup yazmaya karar verdiler.",
+   "ar": "قرّروا كتابة خطاب.",
+   "start": 290.35,
+   "end": 293.11
+  },
+  {
+   "n": 84,
+   "speaker": "Elif",
+   "en": "Bir daha: Bir mektup yazmaya karar verdiler.",
+   "ar": "مرة أخرى: قرّروا كتابة خطاب.",
+   "start": 293.46,
+   "end": 297.86
+  },
+  {
+   "n": 85,
+   "speaker": "Elif",
+   "en": "«Zam çok yüksek» diye yazdılar.",
+   "ar": "كتبوا: «الزيادة عالية جداً».",
+   "start": 298.21,
+   "end": 301.17
+  },
+  {
+   "n": 86,
+   "speaker": "Elif",
+   "en": "Bir daha: «Zam çok yüksek» diye yazdılar.",
+   "ar": "مرة أخرى: كتبوا: «الزيادة عالية جداً».",
+   "start": 301.52,
+   "end": 305.32
+  },
+  {
+   "n": 87,
+   "speaker": "Elif",
+   "en": "«Yüzde on beş olabilir» dediler.",
+   "ar": "قالوا: «خمسة عشر بالمائة ممكن».",
+   "start": 305.67,
+   "end": 308.31
+  },
+  {
+   "n": 88,
+   "speaker": "Elif",
+   "en": "Bir daha: «Yüzde on beş olabilir» dediler.",
+   "ar": "مرة أخرى: قالوا: «خمسة عشر بالمائة ممكن».",
+   "start": 308.66,
+   "end": 312.34
+  },
+  {
+   "n": 89,
+   "speaker": "Elif",
+   "en": "Beş kişi mektubu imzaladı.",
+   "ar": "وقّع خمسة أشخاص الخطاب.",
+   "start": 312.69,
+   "end": 316.01
+  },
+  {
+   "n": 90,
+   "speaker": "Elif",
+   "en": "Bir daha: Beş kişi mektubu imzaladı.",
+   "ar": "مرة أخرى: وقّع خمسة أشخاص الخطاب.",
+   "start": 316.36,
+   "end": 320.56
+  },
+  {
+   "n": 91,
+   "speaker": "Elif",
+   "en": "Elif iki ev baktı ama hiçbiri iyi değildi.",
+   "ar": "نظرت إليف إلى بيتين، ولم يكن أي منهما جيداً.",
+   "start": 320.91,
+   "end": 325.39
+  },
+  {
+   "n": 92,
+   "speaker": "Elif",
+   "en": "Bir daha: Elif iki ev baktı ama hiçbiri iyi değildi.",
+   "ar": "مرة أخرى: نظرت إليف إلى بيتين، ولم يكن أي منهما جيداً.",
+   "start": 325.74,
+   "end": 331.22
+  },
+  {
+   "n": 93,
+   "speaker": "Elif",
+   "en": "Üçüncü bölüm: cevap.",
+   "ar": "الجزء الثالثة: الجواب.",
+   "start": 332.22,
+   "end": 334.34
+  },
+  {
+   "n": 94,
+   "speaker": "Kerem",
+   "en": "Ev sahibi aradı mı?",
+   "ar": "هل اتصل صاحب البيت؟",
+   "start": 334.69,
+   "end": 336.33
+  },
+  {
+   "n": 95,
+   "speaker": "Elif",
+   "en": "Aradı. Dün akşam.",
+   "ar": "اتصل. مساء أمس.",
+   "start": 336.68,
+   "end": 338.92
+  },
+  {
+   "n": 96,
+   "speaker": "Kerem",
+   "en": "Ne dedi?",
+   "ar": "وماذا قال؟",
+   "start": 339.27,
+   "end": 340.43
+  },
+  {
+   "n": 97,
+   "speaker": "Elif",
+   "en": "«Mektubu okudum» dedi.",
+   "ar": "قال: «قرأت الخطاب».",
+   "start": 340.78,
+   "end": 343.1
+  },
+  {
+   "n": 98,
+   "speaker": "Kerem",
+   "en": "Ve?",
+   "ar": "ثم؟",
+   "start": 343.45,
+   "end": 344.45
+  },
+  {
+   "n": 99,
+   "speaker": "Elif",
+   "en": "«Beş imza gördüm, düşündüm» dedi.",
+   "ar": "قال: «رأيت خمسة توقيعات، فكّرت».",
+   "start": 344.8,
+   "end": 348.16
+  },
+  {
+   "n": 100,
+   "speaker": "Kerem",
+   "en": "Yani işe yaradı!",
+   "ar": "إذن نفع!",
+   "start": 348.51,
+   "end": 349.99
+  },
+  {
+   "n": 101,
+   "speaker": "Elif",
+   "en": "«Yüzde otuz değil, yüzde yirmi yapacağım» dedi.",
+   "ar": "قال: «لن تكون ثلاثين، بل عشرين بالمائة».",
+   "start": 350.34,
+   "end": 354.22
+  },
+  {
+   "n": 102,
+   "speaker": "Kerem",
+   "en": "Üçte bir indirim.",
+   "ar": "تخفيض الثلث.",
+   "start": 354.57,
+   "end": 356.37
+  },
+  {
+   "n": 103,
+   "speaker": "Elif",
+   "en": "Ama hâlâ yüksek.",
+   "ar": "لكنه ما زال مرتفعاً.",
+   "start": 356.72,
+   "end": 358.64
+  },
+  {
+   "n": 104,
+   "speaker": "Kerem",
+   "en": "Ne dedin?",
+   "ar": "وماذا قلتِ؟",
+   "start": 358.99,
+   "end": 360.07
+  },
+  {
+   "n": 105,
+   "speaker": "Elif",
+   "en": "«Yüzde on beş olabilir mi?» diye sordum.",
+   "ar": "سألت: «هل يمكن خمسة عشر بالمائة؟».",
+   "start": 360.42,
+   "end": 363.38
+  },
+  {
+   "n": 106,
+   "speaker": "Kerem",
+   "en": "Cevap?",
+   "ar": "والجواب؟",
+   "start": 363.73,
+   "end": 364.81
+  },
+  {
+   "n": 107,
+   "speaker": "Elif",
+   "en": "«Yüzde on sekiz, son söz» dedi.",
+   "ar": "قال: «ثمانية عشر بالمائة، وهذا القرار الأخير».",
+   "start": 365.16,
+   "end": 368.4
+  },
+  {
+   "n": 108,
+   "speaker": "Kerem",
+   "en": "Yani pazarlık işe yaradı.",
+   "ar": "أي أن المساومة نفعت.",
+   "start": 368.75,
+   "end": 371.15
+  },
+  {
+   "n": 109,
+   "speaker": "Elif",
+   "en": "Yaradı. Ama yine de her ay fazla para ödeyeceğim.",
+   "ar": "نفعت. لكنني سأدفع مالاً أكثر كل شهر.",
+   "start": 371.5,
+   "end": 375.3
+  },
+  {
+   "n": 110,
+   "speaker": "Kerem",
+   "en": "Ne kadar fark?",
+   "ar": "كم الفرق؟",
+   "start": 375.65,
+   "end": 377.21
+  },
+  {
+   "n": 111,
+   "speaker": "Elif",
+   "en": "İki bin lira kadar.",
+   "ar": "حوالي ألفي ليرة.",
+   "start": 377.56,
+   "end": 379.24
+  },
+  {
+   "n": 112,
+   "speaker": "Kerem",
+   "en": "Bunu karşılayabilir misin?",
+   "ar": "هل تستطيعين تغطيته؟",
+   "start": 379.59,
+   "end": 381.75
+  },
+  {
+   "n": 113,
+   "speaker": "Elif",
+   "en": "Karşılayabilirim ama zor.",
+   "ar": "أستطيع، لكن بصعوبة.",
+   "start": 382.1,
+   "end": 384.7
+  },
+  {
+   "n": 114,
+   "speaker": "Kerem",
+   "en": "Bir öneri: cumartesi stant işini tekrar yap.",
+   "ar": "اقتراح: أعيدي عمل الكشك يوم السبت.",
+   "start": 385.05,
+   "end": 388.89
+  },
+  {
+   "n": 115,
+   "speaker": "Elif",
+   "en": "Şenlik yılda bir kere.",
+   "ar": "الحفلة مرة في السنة.",
+   "start": 389.24,
+   "end": 391.56
+  },
+  {
+   "n": 116,
+   "speaker": "Kerem",
+   "en": "Sadece şenlikte değil. Her cumartesi pazar olabilir.",
+   "ar": "ليس في الحفلة فقط. يمكن كل سبت سوقاً.",
+   "start": 391.91,
+   "end": 395.91
+  },
+  {
+   "n": 117,
+   "speaker": "Elif",
+   "en": "Doğru! Mahallede cumartesi pazarı var.",
+   "ar": "صحيح! في الحي سوق يوم السبت.",
+   "start": 396.26,
+   "end": 399.5
+  },
+  {
+   "n": 118,
+   "speaker": "Kerem",
+   "en": "Bir tezgâh tutarsın, börek satarsın.",
+   "ar": "تأخذين طاولة، وتبيعين بوريكاً.",
+   "start": 399.85,
+   "end": 402.85
+  },
+  {
+   "n": 119,
+   "speaker": "Elif",
+   "en": "Bu iyi bir fikir. Fatma ile konuşayım.",
+   "ar": "فكرة جيدة. سأتحدث مع فاطمة.",
+   "start": 403.2,
+   "end": 406.28
+  },
+  {
+   "n": 120,
+   "speaker": "Kerem",
+   "en": "Ve böylece zam kendini öder.",
+   "ar": "وهكذا تدفع الزيادة نفسها.",
+   "start": 406.63,
+   "end": 409.83
+  },
+  {
+   "n": 121,
+   "speaker": "Elif",
+   "en": "Haklısın. Hem de bir iş kurmuş olurum.",
+   "ar": "أنت محق. وأيضاً أكون قد أسست عملاً.",
+   "start": 410.18,
+   "end": 413.22
+  },
+  {
+   "n": 122,
+   "speaker": "Elif",
+   "en": "Üçüncü bölümün önemli cümleleri.",
+   "ar": "الجمل المهمة في الجزء الثالثة.",
+   "start": 414.22,
+   "end": 417.06
+  },
+  {
+   "n": 123,
+   "speaker": "Elif",
+   "en": "Ev sahibi aradı ve mektubu okuduğunu söyledi.",
+   "ar": "اتصل صاحب البيت وقال إنه قرأ الخطاب.",
+   "start": 417.41,
+   "end": 421.29
+  },
+  {
+   "n": 124,
+   "speaker": "Elif",
+   "en": "Bir daha: Ev sahibi aradı ve mektubu okuduğunu söyledi.",
+   "ar": "مرة أخرى: اتصل صاحب البيت وقال إنه قرأ الخطاب.",
+   "start": 421.64,
+   "end": 427.32
+  },
+  {
+   "n": 125,
+   "speaker": "Elif",
+   "en": "Zammı yüzde yirmiye indirdi.",
+   "ar": "خفّض الزيادة إلى عشرين بالمائة.",
+   "start": 427.67,
+   "end": 430.47
+  },
+  {
+   "n": 126,
+   "speaker": "Elif",
+   "en": "Bir daha: Zammı yüzde yirmiye indirdi.",
+   "ar": "مرة أخرى: خفّض الزيادة إلى عشرين بالمائة.",
+   "start": 430.82,
+   "end": 434.94
+  },
+  {
+   "n": 127,
+   "speaker": "Elif",
+   "en": "Elif pazarlık yaptı.",
+   "ar": "ساومت إليف.",
+   "start": 435.29,
+   "end": 437.65
+  },
+  {
+   "n": 128,
+   "speaker": "Elif",
+   "en": "Bir daha: Elif pazarlık yaptı.",
+   "ar": "مرة أخرى: ساومت إليف.",
+   "start": 438.0,
+   "end": 441.56
+  },
+  {
+   "n": 129,
+   "speaker": "Elif",
+   "en": "Yüzde on sekizde anlaştılar.",
+   "ar": "اتفقوا على ثمانية عشر بالمائة.",
+   "start": 441.91,
+   "end": 444.47
+  },
+  {
+   "n": 130,
+   "speaker": "Elif",
+   "en": "Bir daha: Yüzde on sekizde anlaştılar.",
+   "ar": "مرة أخرى: اتفقوا على ثمانية عشر بالمائة.",
+   "start": 444.82,
+   "end": 448.62
+  },
+  {
+   "n": 131,
+   "speaker": "Elif",
+   "en": "Ayda iki bin lira fazla ödeyecek.",
+   "ar": "ستدفع ألفي ليرة أكثر شهرياً.",
+   "start": 448.97,
+   "end": 452.65
+  },
+  {
+   "n": 132,
+   "speaker": "Elif",
+   "en": "Bir daha: Ayda iki bin lira fazla ödeyecek.",
+   "ar": "مرة أخرى: ستدفع ألفي ليرة أكثر شهرياً.",
+   "start": 453.0,
+   "end": 457.92
+  },
+  {
+   "n": 133,
+   "speaker": "Elif",
+   "en": "Cumartesi pazarında börek satacak.",
+   "ar": "ستبيع بوريكاً في سوق السبت.",
+   "start": 458.27,
+   "end": 461.51
+  },
+  {
+   "n": 134,
+   "speaker": "Elif",
+   "en": "Bir daha: Cumartesi pazarında börek satacak.",
+   "ar": "مرة أخرى: ستبيع بوريكاً في سوق السبت.",
+   "start": 461.86,
+   "end": 466.3
+  },
+  {
+   "n": 135,
+   "speaker": "Elif",
+   "en": "Yeni kelimeler.",
+   "ar": "كلمات جديدة.",
+   "start": 467.3,
+   "end": 469.02
+  },
+  {
+   "n": 136,
+   "speaker": "Elif",
+   "en": "zam: fiyatın artması.",
+   "ar": "الزيادة: ارتفاع السعر.",
+   "start": 469.37,
+   "end": 472.41
+  },
+  {
+   "n": 137,
+   "speaker": "Elif",
+   "en": "kira: ev için her ay verilen para.",
+   "ar": "الإيجار: المال الشهري للبيت.",
+   "start": 472.76,
+   "end": 476.76
+  },
+  {
+   "n": 138,
+   "speaker": "Elif",
+   "en": "depozito: başta verilen güvence parası.",
+   "ar": "التأمين: مال الضمان في البداية.",
+   "start": 477.11,
+   "end": 480.91
+  },
+  {
+   "n": 139,
+   "speaker": "Elif",
+   "en": "imza: adını yazmak.",
+   "ar": "التوقيع: كتابة اسمك.",
+   "start": 481.26,
+   "end": 483.9
+  },
+  {
+   "n": 140,
+   "speaker": "Elif",
+   "en": "pazarlık: fiyatı düşürmek için konuşmak.",
+   "ar": "المساومة: الكلام لتخفيض السعر.",
+   "start": 484.25,
+   "end": 487.97
+  },
+  {
+   "n": 141,
+   "speaker": "Elif",
+   "en": "tezgâh: pazarda satış yeri.",
+   "ar": "الطاولة: مكان البيع في السوق.",
+   "start": 488.32,
+   "end": 491.32
+  },
+  {
+   "n": 142,
+   "speaker": "Elif",
+   "en": "plan B: ikinci çözüm.",
+   "ar": "الخطة البديلة: الحل الثاني.",
+   "start": 491.67,
+   "end": 494.35
+  },
+  {
+   "n": 143,
+   "speaker": "Elif",
+   "en": "bütçe: paranın sınırı.",
+   "ar": "الميزانية: حدّ المال.",
+   "start": 494.7,
+   "end": 497.18
+  },
+  {
+   "n": 144,
+   "speaker": "Elif",
+   "en": "Şimdi on cümle. Ben söylüyorum, siz tekrar edin.",
+   "ar": "الآن عشر جمل. أنا أقول، وأنتم تكرّرون.",
+   "start": 498.18,
+   "end": 503.26
+  },
+  {
+   "n": 145,
+   "speaker": "Elif",
+   "en": "Tekrar edin: Ev sahibi kiraya zam yapacak.",
+   "ar": "كرّروا: سيرفع صاحب البيت الإيجار.",
+   "start": 507.26,
+   "end": 511.86
+  },
+  {
+   "n": 146,
+   "speaker": "Elif",
+   "en": "Tekrar edin: On bir binden on dört bine çıkacak.",
+   "ar": "كرّروا: من أحد عشر ألفاً إلى أربعة عشر ألفاً.",
+   "start": 515.86,
+   "end": 520.14
+  },
+  {
+   "n": 147,
+   "speaker": "Elif",
+   "en": "Tekrar edin: Bu yüzde otuz zam demek.",
+   "ar": "كرّروا: هذا يعني زيادة ثلاثين بالمائة.",
+   "start": 524.14,
+   "end": 527.7
+  },
+  {
+   "n": 148,
+   "speaker": "Elif",
+   "en": "Tekrar edin: Komşularla birlikte bir mektup yazdık.",
+   "ar": "كرّروا: كتبنا خطاباً مع الجيران.",
+   "start": 531.7,
+   "end": 536.14
+  },
+  {
+   "n": 149,
+   "speaker": "Elif",
+   "en": "Tekrar edin: Beş kişi imzaladık.",
+   "ar": "كرّروا: وقّعنا خمسة أشخاص.",
+   "start": 540.14,
+   "end": 543.9
+  },
+  {
+   "n": 150,
+   "speaker": "Elif",
+   "en": "Tekrar edin: Ev sahibi zammı yüzde yirmiye indirdi.",
+   "ar": "كرّروا: خفّض صاحب البيت الزيادة إلى عشرين بالمائة.",
+   "start": 547.9,
+   "end": 553.18
+  },
+  {
+   "n": 151,
+   "speaker": "Elif",
+   "en": "Tekrar edin: Pazarlık yaptım, yüzde on sekiz oldu.",
+   "ar": "كرّروا: ساومت، فصارت ثمانية عشر بالمائة.",
+   "start": 557.18,
+   "end": 562.46
+  },
+  {
+   "n": 152,
+   "speaker": "Elif",
+   "en": "Tekrar edin: Ayda iki bin lira fazla ödeyeceğim.",
+   "ar": "كرّروا: سأدفع ألفي ليرة أكثر شهرياً.",
+   "start": 566.46,
+   "end": 571.34
+  },
+  {
+   "n": 153,
+   "speaker": "Elif",
+   "en": "Tekrar edin: Cumartesi pazarında börek satacağım.",
+   "ar": "كرّروا: سأبيع بوريكاً في سوق السبت.",
+   "start": 575.34,
+   "end": 579.54
+  },
+  {
+   "n": 154,
+   "speaker": "Elif",
+   "en": "Tekrar edin: Böylece zam kendini ödeyecek.",
+   "ar": "كرّروا: وهكذا تدفع الزيادة نفسها.",
+   "start": 583.54,
+   "end": 588.46
+  },
+  {
+   "n": 155,
+   "speaker": "Elif",
+   "en": "Şimdi kısa sorular. Cevabı duyacaksınız.",
+   "ar": "الآن أسئلة قصيرة. وستسمعون الجواب.",
+   "start": 589.46,
+   "end": 593.14
+  },
+  {
+   "n": 156,
+   "speaker": "Elif",
+   "en": "Ev sahibi ne yapacak?",
+   "ar": "وماذا سيفعل صاحب البيت؟",
+   "start": 593.49,
+   "end": 595.85
+  },
+  {
+   "n": 157,
+   "speaker": "Elif",
+   "en": "Cevap: kiraya zam yapacak.",
+   "ar": "الجواب: سيرفع الإيجار.",
+   "start": 596.2,
+   "end": 599.28
+  },
+  {
+   "n": 158,
+   "speaker": "Elif",
+   "en": "Zam ne kadar olacaktı?",
+   "ar": "وكم كانت الزيادة؟",
+   "start": 599.63,
+   "end": 601.67
+  },
+  {
+   "n": 159,
+   "speaker": "Elif",
+   "en": "Cevap: yüzde otuz.",
+   "ar": "الجواب: ثلاثين بالمائة.",
+   "start": 602.02,
+   "end": 604.26
+  },
+  {
+   "n": 160,
+   "speaker": "Elif",
+   "en": "Komşular ne yaptı?",
+   "ar": "وماذا فعل الجيران؟",
+   "start": 604.61,
+   "end": 606.61
+  },
+  {
+   "n": 161,
+   "speaker": "Elif",
+   "en": "Cevap: bir mektup yazdılar.",
+   "ar": "الجواب: كتبوا خطاباً.",
+   "start": 606.96,
+   "end": 609.96
+  },
+  {
+   "n": 162,
+   "speaker": "Elif",
+   "en": "Sonunda kaçta anlaştılar?",
+   "ar": "وبكم اتفقوا في النهاية؟",
+   "start": 610.31,
+   "end": 612.71
+  },
+  {
+   "n": 163,
+   "speaker": "Elif",
+   "en": "Cevap: yüzde on sekizde.",
+   "ar": "الجواب: ثمانية عشر بالمائة.",
+   "start": 613.06,
+   "end": 615.5
+  },
+  {
+   "n": 164,
+   "speaker": "Elif",
+   "en": "Elif ek gelir için ne yapacak?",
+   "ar": "وماذا ستفعل إليف لدخل إضافي؟",
+   "start": 615.85,
+   "end": 618.89
+  },
+  {
+   "n": 165,
+   "speaker": "Elif",
+   "en": "Cevap: cumartesi pazarında börek satacak.",
+   "ar": "الجواب: ستبيع بوريكاً في سوق السبت.",
+   "start": 619.24,
+   "end": 623.04
+  },
+  {
+   "n": 166,
+   "speaker": "Elif",
+   "en": "Şimdi alıştırma zamanı.",
+   "ar": "الآن وقت التمرين.",
+   "start": 624.04,
+   "end": 626.16
+  },
+  {
+   "n": 167,
+   "speaker": "Elif",
+   "en": "Birinci alıştırma: evinizle ilgili bir sorunu ve çözümünü anlatın. Şimdi sıra sizde.",
+   "ar": "التمرين الأول: احكوا مشكلة في بيتكم وحلها. الآن دوركم.",
+   "start": 632.16,
+   "end": 639.84
+  },
+  {
+   "n": 168,
+   "speaker": "Elif",
+   "en": "İkinci alıştırma: bir mektuba iki cümle yazın. Şimdi sıra sizde.",
+   "ar": "التمرين الثاني: اكتبوا جملتين في خطاب. الآن دوركم.",
+   "start": 645.84,
+   "end": 652.04
+  },
+  {
+   "n": 169,
+   "speaker": "Elif",
+   "en": "Üçüncü alıştırma: pazarlık için üç cümle söyleyin. Şimdi sıra sizde.",
+   "ar": "التمرين الثالث: قولوا ثلاث جمل للمساومة. الآن دوركم.",
+   "start": 658.04,
+   "end": 663.92
+  },
+  {
+   "n": 170,
+   "speaker": "Elif",
+   "en": "Dördüncü alıştırma: bu bölümü bir kez daha dinleyin, ama metne bakmayın.",
+   "ar": "التمرين الرابع: استمعوا إلى هذه الحلقة مرة أخرى، لكن دون النظر إلى النص.",
+   "start": 669.92,
+   "end": 675.84
+  },
+  {
+   "n": 171,
+   "speaker": "Elif",
+   "en": "Bugün «Kira Artıyor» hikâyesini dinlediniz.",
+   "ar": "استمعتم اليوم إلى قصة «الإيجار يرتفع».",
+   "start": 676.19,
+   "end": 680.15
+  },
+  {
+   "n": 172,
+   "speaker": "Elif",
+   "en": "Beş komşu birlikte konuştu ve zam düştü.",
+   "ar": "تحدث خمسة جيران معاً فانخفضت الزيادة.",
+   "start": 680.5,
+   "end": 684.82
+  },
+  {
+   "n": 173,
+   "speaker": "Elif",
+   "en": "Tek başına zor olan, birlikte kolay olur.",
+   "ar": "ما يصعب على الواحد يسهل على الجماعة.",
+   "start": 685.17,
+   "end": 688.85
+  },
+  {
+   "n": 174,
+   "speaker": "Elif",
+   "en": "Bugünün cümlelerini üç kez yüksek sesle söyleyin.",
+   "ar": "قولوا جمل اليوم ثلاث مرات بصوت عالٍ.",
+   "start": 689.2,
+   "end": 693.04
+  },
+  {
+   "n": 175,
+   "speaker": "Elif",
+   "en": "Gelecek bölümde Elif ilk kez tek başına tatile gidiyor ve biraz korkuyor.",
+   "ar": "في الحلقة القادمة تسافر إليف وحدها في عطلة لأول مرة، وتخاف قليلاً.",
+   "start": 693.39,
+   "end": 699.63
+  },
+  {
+   "n": 176,
+   "speaker": "Elif",
+   "en": "Bu podcast, günlük videolarınızla birlikte ilerliyor.",
+   "ar": "هذا البودكاست يسير مع فيديوهاتكم اليومية.",
+   "start": 699.98,
+   "end": 703.94
+  },
+  {
+   "n": 177,
+   "speaker": "Elif",
+   "en": "Her gün videonuzu izleyin, cümlelerinizi öğrenin ve yüksek sesle konuşun.",
+   "ar": "شاهدوا فيديوكل يوم، وتعلّموا جملكم، وتحدثوا بصوت عالٍ.",
+   "start": 704.29,
+   "end": 710.49
+  },
+  {
+   "n": 178,
+   "speaker": "Elif",
+   "en": "Adım adım, gün gün Türkçe konuşacaksınız.",
+   "ar": "خطوة بخطوة، ويوماً بعد يوم، ستتحدثون التركية.",
+   "start": 710.84,
+   "end": 715.08
+  },
+  {
+   "n": 179,
+   "speaker": "Elif",
+   "en": "«Türkçe Kolay»ı dinlediğiniz için teşekkür ederim, ikinci seviye.",
+   "ar": "شكراً لاستماعكم إلى «توركجه كولاي»، المستوى المبتدئ الثاني.",
+   "start": 715.43,
+   "end": 719.91
+  },
+  {
+   "n": 180,
+   "speaker": "Elif",
+   "en": "Alıştırmaya devam, gülümsemeye devam, yakında görüşürüz.",
+   "ar": "واصلوا التمرين، وواصلوا الابتسام، إلى اللقاء قريباً.",
+   "start": 720.26,
+   "end": 725.26
+  },
+  {
+   "n": 181,
+   "speaker": "Elif",
+   "en": "Son bir kez sloganımız: dinleyin, tekrarlayın, hatırlayın.",
+   "ar": "وللمرة الأخيرة شعارنا: استمعوا، وكرّروا، واحفظوا.",
+   "start": 725.61,
+   "end": 731.21
+  },
+  {
+   "n": 182,
+   "speaker": "Elif",
+   "en": "Dinleyin. Tekrarlayın. Hatırlayın.",
+   "ar": "استمعوا. كرّروا. احفظوا.",
+   "start": 731.56,
+   "end": 735.52
+  },
+  {
+   "n": 183,
+   "speaker": "Elif",
+   "en": "«Türkçe Kolay»da bir sonraki bölümde görüşürüz.",
+   "ar": "إلى الحلقة القادمة في «توركجه كولاي».",
+   "start": 735.87,
+   "end": 738.87
+  }
+ ],
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/turkish-podcasts-a2/main/ep17/lines/",
+  "ext": "mp3",
+  "count": 183,
+  "ver": "dcd0c680",
+  "prefix": "tr-a2-ep17"
+ }
+}
