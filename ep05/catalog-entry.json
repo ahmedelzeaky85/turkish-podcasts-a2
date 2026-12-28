@@ -1,0 +1,1584 @@
+{
+ "id": "tr-a2-ep05",
+ "kind": "podcast",
+ "level": "A2",
+ "order": 5,
+ "titleEn": "Doktorda",
+ "titleAr": "عند الطبيب",
+ "productionStatus": "ready",
+ "voiceRevision": "tr-aoede-charon-1",
+ "producerReleaseHold": false,
+ "releaseStatus": "preview_ready",
+ "holdReasons": [],
+ "durationSeconds": 756.55,
+ "renditions": [
+  {
+   "quality": "720p",
+   "url": "https://raw.githubusercontent.com/ahmedelzeaky85/turkish-podcasts-a2/main/ep05/720.mp4",
+   "bytes": 17947835,
+   "producerVerified": false,
+   "sha256": "951b8bf16bd7d24f35a6f6b7e6f16a09c95079939a980bdab056b7075093bae8"
+  },
+  {
+   "quality": "480p",
+   "url": "https://raw.githubusercontent.com/ahmedelzeaky85/turkish-podcasts-a2/main/ep05/480.mp4",
+   "bytes": 12377721,
+   "producerVerified": false,
+   "sha256": "8c07d389c645811e330b42b27d2927b496b6cbcadd447a351718d77b0440f1f9"
+  },
+  {
+   "quality": "240p",
+   "url": "https://raw.githubusercontent.com/ahmedelzeaky85/turkish-podcasts-a2/main/ep05/240.mp4",
+   "bytes": 10016871,
+   "producerVerified": false,
+   "sha256": "5068febd832a78608c63fbd2e86f6520d4c5f9fa72e3d40204067f99c8c9d570"
+  }
+ ],
+ "missing": [
+  "quizzes"
+ ],
+ "sentences": [],
+ "quiz": [],
+ "quizAvailable": false,
+ "arVtt": "https://raw.githubusercontent.com/ahmedelzeaky85/turkish-podcasts-a2/main/ep05/ep05.ar.vtt",
+ "mediaNeedsReverify": false,
+ "contentMissing": false,
+ "format": "dialogue",
+ "transcript": [
+  {
+   "n": 1,
+   "speaker": "Elif",
+   "en": "Herkese merhaba ve «Türkçe Kolay»a tekrar hoş geldiniz. Türkçeyi adım adım öğreten podcast.",
+   "ar": "مرحباً بعودتكم إلى «توركجه كولاي»، البودكاست الذي يعلّمكم التركية خطوة بخطوة.",
+   "start": 0.0,
+   "end": 7.84
+  },
+  {
+   "n": 2,
+   "speaker": "Elif",
+   "en": "Bu, ikinci seviye, beşinci bölüm.",
+   "ar": "هذا هو المستوى المبتدئ الثاني، الحلقة الخامسة.",
+   "start": 8.19,
+   "end": 11.11
+  },
+  {
+   "n": 3,
+   "speaker": "Elif",
+   "en": "Bugün «Doktorda» hikâyesini dinleyeceksiniz.",
+   "ar": "اليوم تستمعون إلى قصة «عند الطبيب».",
+   "start": 11.46,
+   "end": 15.1
+  },
+  {
+   "n": 4,
+   "speaker": "Elif",
+   "en": "Elif'in üç gündür başı ağrıyor. Kerem onu doktora gitmeye ikna ediyor.",
+   "ar": "رأس إليف يؤلمها منذ ثلاثة أيام. ويقنعها كريم بالذهاب إلى الطبيب.",
+   "start": 15.45,
+   "end": 21.65
+  },
+  {
+   "n": 5,
+   "speaker": "Elif",
+   "en": "Randevu almak, doktorun soruları ve sonuç: hepsi bugünkü hikâyede.",
+   "ar": "أخذ الموعد، وأسئلة الطبيب، والنتيجة: كل ذلك في قصة اليوم.",
+   "start": 22.0,
+   "end": 28.32
+  },
+  {
+   "n": 6,
+   "speaker": "Elif",
+   "en": "Sağlık kelimeleri zordur ama gerekli. Birlikte öğrenelim.",
+   "ar": "كلمات الصحة صعبة لكنها ضرورية. لنتعلمها معاً.",
+   "start": 28.67,
+   "end": 33.11
+  },
+  {
+   "n": 7,
+   "speaker": "Elif",
+   "en": "Önce konuşmayı dinleyin, sonra bir daha dinleyin ve yüksek sesle tekrar edin.",
+   "ar": "استمعوا إلى المحادثة أولاً، ثم استمعوا مرة أخرى وكرّروا بصوت عالٍ.",
+   "start": 33.46,
+   "end": 40.18
+  },
+  {
+   "n": 8,
+   "speaker": "Elif",
+   "en": "Hikâye üç bölümden oluşuyor. Her bölümden sonra önemli cümleleri tekrar ediyorum.",
+   "ar": "تتكوّن القصة من ثلاثة أجزاء. بعد كل جزء أكرّر الجمل المهمة.",
+   "start": 40.53,
+   "end": 47.77
+  },
+  {
+   "n": 9,
+   "speaker": "Elif",
+   "en": "Sonunda on cümle tekrar ediyoruz ve siz yüksek sesle cevap veriyorsunuz.",
+   "ar": "وفي النهاية نراجع عشر جمل، وأنتم تجيبون بصوت عالٍ.",
+   "start": 48.12,
+   "end": 53.88
+  },
+  {
+   "n": 10,
+   "speaker": "Elif",
+   "en": "Hazır mısınız? Başlayalım.",
+   "ar": "هل أنتم مستعدون؟ لنبدأ.",
+   "start": 54.88,
+   "end": 57.28
+  },
+  {
+   "n": 11,
+   "speaker": "Elif",
+   "en": "Birinci bölüm: ağrı.",
+   "ar": "الجزء الأولى: الألم.",
+   "start": 58.28,
+   "end": 60.56
+  },
+  {
+   "n": 12,
+   "speaker": "Kerem",
+   "en": "Elif, yine başını tutuyorsun. İyi misin?",
+   "ar": "إليف، أنتِ تمسكين رأسك مرة أخرى. هل أنتِ بخير؟",
+   "start": 60.91,
+   "end": 64.83
+  },
+  {
+   "n": 13,
+   "speaker": "Elif",
+   "en": "Değilim. Üç gündür başım ağrıyor.",
+   "ar": "لست بخير. رأسي يؤلمني منذ ثلاثة أيام.",
+   "start": 65.18,
+   "end": 68.62
+  },
+  {
+   "n": 14,
+   "speaker": "Kerem",
+   "en": "Üç gün mü? Doktora gitmedin mi?",
+   "ar": "ثلاثة أيام؟ ألم تذهبي إلى الطبيب؟",
+   "start": 68.97,
+   "end": 71.93
+  },
+  {
+   "n": 15,
+   "speaker": "Elif",
+   "en": "Gitmedim. İşten izin almak zor.",
+   "ar": "لم أذهب. الأخذ إجازة من العمل صعب.",
+   "start": 72.28,
+   "end": 74.88
+  },
+  {
+   "n": 16,
+   "speaker": "Kerem",
+   "en": "Sağlık işten önce gelir.",
+   "ar": "الصحة تأتي قبل العمل.",
+   "start": 75.23,
+   "end": 77.63
+  },
+  {
+   "n": 17,
+   "speaker": "Elif",
+   "en": "Biliyorum. Ama ağrı kesici içiyorum ve geçiyor.",
+   "ar": "أعرف. لكنني آخذ مسكّناً للألم فيزول.",
+   "start": 77.98,
+   "end": 81.78
+  },
+  {
+   "n": 18,
+   "speaker": "Kerem",
+   "en": "Ne kadar süre geçiyor?",
+   "ar": "وكم يستمر زواله؟",
+   "start": 82.13,
+   "end": 84.25
+  },
+  {
+   "n": 19,
+   "speaker": "Elif",
+   "en": "İki saat sonra yine başlıyor.",
+   "ar": "يعود بعد ساعتين.",
+   "start": 84.6,
+   "end": 87.28
+  },
+  {
+   "n": 20,
+   "speaker": "Kerem",
+   "en": "Bu iyi bir işaret değil. Bugün randevu al.",
+   "ar": "هذه ليست علامة جيدة. خذي موعداً اليوم.",
+   "start": 87.63,
+   "end": 91.11
+  },
+  {
+   "n": 21,
+   "speaker": "Elif",
+   "en": "Nasıl alacağım? Hastaneye mi gideyim?",
+   "ar": "كيف آخذ موعداً؟ هل أذهب إلى المستشفى؟",
+   "start": 91.46,
+   "end": 94.58
+  },
+  {
+   "n": 22,
+   "speaker": "Kerem",
+   "en": "Önce aile hekimine git. O seni yönlendirir.",
+   "ar": "اذهبي إلى طبيب الأسرة أولاً. هو سيوجّهك.",
+   "start": 94.93,
+   "end": 98.37
+  },
+  {
+   "n": 23,
+   "speaker": "Elif",
+   "en": "Aile hekimi nerede?",
+   "ar": "أين طبيب الأسرة؟",
+   "start": 98.72,
+   "end": 100.8
+  },
+  {
+   "n": 24,
+   "speaker": "Kerem",
+   "en": "Sağlık ocağında. Bizim sokakta, caminin yanında.",
+   "ar": "في مركز الصحة. في شارعنا، بجانب الجامع.",
+   "start": 101.15,
+   "end": 105.15
+  },
+  {
+   "n": 25,
+   "speaker": "Elif",
+   "en": "Telefonla randevu alabilir miyim?",
+   "ar": "هل يمكنني أخذ موعد بالهاتف؟",
+   "start": 105.5,
+   "end": 108.18
+  },
+  {
+   "n": 26,
+   "speaker": "Kerem",
+   "en": "Alabilirsin. Sabah erken ara.",
+   "ar": "يمكنك. اتصلي صباحاً باكراً.",
+   "start": 108.53,
+   "end": 111.33
+  },
+  {
+   "n": 27,
+   "speaker": "Elif",
+   "en": "Tamam. Yarın sabah ararım.",
+   "ar": "حسناً. سأتصل صباح غد.",
+   "start": 111.68,
+   "end": 113.88
+  },
+  {
+   "n": 28,
+   "speaker": "Kerem",
+   "en": "Yarın değil, bugün ara. Şimdi.",
+   "ar": "ليس غداً، اتصلي اليوم. الآن.",
+   "start": 114.23,
+   "end": 117.35
+  },
+  {
+   "n": 29,
+   "speaker": "Elif",
+   "en": "Şimdi mi? Tamam, arıyorum.",
+   "ar": "الآن؟ حسناً، سأتصل.",
+   "start": 117.7,
+   "end": 120.54
+  },
+  {
+   "n": 30,
+   "speaker": "Kerem",
+   "en": "Ne dediler?",
+   "ar": "وماذا قالوا؟",
+   "start": 120.89,
+   "end": 122.01
+  },
+  {
+   "n": 31,
+   "speaker": "Elif",
+   "en": "Yarın saat dokuzda randevu var.",
+   "ar": "هناك موعد غداً في التاسعة.",
+   "start": 122.36,
+   "end": 125.24
+  },
+  {
+   "n": 32,
+   "speaker": "Kerem",
+   "en": "Çok iyi. Aç karnına git, belki kan alırlar.",
+   "ar": "جيد جداً. اذهبي على معدة فارغة، ربما يأخذون دماً.",
+   "start": 125.59,
+   "end": 129.19
+  },
+  {
+   "n": 33,
+   "speaker": "Elif",
+   "en": "Kan mı? İğneden korkuyorum.",
+   "ar": "دم؟ أنا أخاف من الإبرة.",
+   "start": 129.54,
+   "end": 132.54
+  },
+  {
+   "n": 34,
+   "speaker": "Kerem",
+   "en": "Küçük bir iğne. Dayanılır.",
+   "ar": "إبرة صغيرة. يمكن تحمّلها.",
+   "start": 132.89,
+   "end": 135.37
+  },
+  {
+   "n": 35,
+   "speaker": "Elif",
+   "en": "Sen de gelir misin?",
+   "ar": "هل تأتي أيضاً؟",
+   "start": 135.72,
+   "end": 137.4
+  },
+  {
+   "n": 36,
+   "speaker": "Kerem",
+   "en": "Gelemem, işteyim. Ama sonra ararım.",
+   "ar": "لا أستطيع، أنا في العمل. لكنني سأتصل بعدها.",
+   "start": 137.75,
+   "end": 141.19
+  },
+  {
+   "n": 37,
+   "speaker": "Elif",
+   "en": "Tamam. En azından yalnız gitmeyeceğim.",
+   "ar": "حسناً. على الأقل لن أذهب وحدي.",
+   "start": 141.54,
+   "end": 144.5
+  },
+  {
+   "n": 38,
+   "speaker": "Elif",
+   "en": "Birinci bölümün önemli cümleleri.",
+   "ar": "الجمل المهمة في الجزء الأولى.",
+   "start": 145.5,
+   "end": 148.3
+  },
+  {
+   "n": 39,
+   "speaker": "Elif",
+   "en": "Üç gündür başım ağrıyor.",
+   "ar": "رأسي يؤلمني منذ ثلاثة أيام.",
+   "start": 148.65,
+   "end": 150.97
+  },
+  {
+   "n": 40,
+   "speaker": "Elif",
+   "en": "Bir daha: Üç gündür başım ağrıyor.",
+   "ar": "مرة أخرى: رأسي يؤلمني منذ ثلاثة أيام.",
+   "start": 151.32,
+   "end": 155.0
+  },
+  {
+   "n": 41,
+   "speaker": "Elif",
+   "en": "Ağrı kesici içiyorum ama iki saat sonra yine başlıyor.",
+   "ar": "آخذ مسكّناً، لكن الألم يعود بعد ساعتين.",
+   "start": 155.35,
+   "end": 159.55
+  },
+  {
+   "n": 42,
+   "speaker": "Elif",
+   "en": "Bir daha: Ağrı kesici içiyorum ama iki saat sonra yine başlıyor.",
+   "ar": "مرة أخرى: آخذ مسكّناً، لكن الألم يعود بعد ساعتين.",
+   "start": 159.9,
+   "end": 166.1
+  },
+  {
+   "n": 43,
+   "speaker": "Elif",
+   "en": "Önce aile hekimine gitmem gerek.",
+   "ar": "يجب أن أذهب إلى طبيب الأسرة أولاً.",
+   "start": 166.45,
+   "end": 169.05
+  },
+  {
+   "n": 44,
+   "speaker": "Elif",
+   "en": "Bir daha: Önce aile hekimine gitmem gerek.",
+   "ar": "مرة أخرى: يجب أن أذهب إلى طبيب الأسرة أولاً.",
+   "start": 169.4,
+   "end": 173.92
+  },
+  {
+   "n": 45,
+   "speaker": "Elif",
+   "en": "Telefonla randevu aldım.",
+   "ar": "أخذت موعداً بالهاتف.",
+   "start": 174.27,
+   "end": 176.55
+  },
+  {
+   "n": 46,
+   "speaker": "Elif",
+   "en": "Bir daha: Telefonla randevu aldım.",
+   "ar": "مرة أخرى: أخذت موعداً بالهاتف.",
+   "start": 176.9,
+   "end": 180.46
+  },
+  {
+   "n": 47,
+   "speaker": "Elif",
+   "en": "Yarın saat dokuzda gideceğim.",
+   "ar": "سأذهب غداً في التاسعة.",
+   "start": 180.81,
+   "end": 183.37
+  },
+  {
+   "n": 48,
+   "speaker": "Elif",
+   "en": "Bir daha: Yarın saat dokuzda gideceğim.",
+   "ar": "مرة أخرى: سأذهب غداً في التاسعة.",
+   "start": 183.72,
+   "end": 188.24
+  },
+  {
+   "n": 49,
+   "speaker": "Elif",
+   "en": "Aç karnına gitmem gerekiyor.",
+   "ar": "يجب أن أذهب على معدة فارغة.",
+   "start": 188.59,
+   "end": 190.95
+  },
+  {
+   "n": 50,
+   "speaker": "Elif",
+   "en": "Bir daha: Aç karnına gitmem gerekiyor.",
+   "ar": "مرة أخرى: يجب أن أذهب على معدة فارغة.",
+   "start": 191.3,
+   "end": 194.74
+  },
+  {
+   "n": 51,
+   "speaker": "Elif",
+   "en": "Ikinci bölüm: muayene.",
+   "ar": "الجزء الثانية: الفحص.",
+   "start": 195.74,
+   "end": 197.94
+  },
+  {
+   "n": 52,
+   "speaker": "Elif",
+   "en": "Sağlık ocağına geldim. Sıra numarası aldım.",
+   "ar": "وصلت إلى مركز الصحة. أخذت رقم دور.",
+   "start": 198.29,
+   "end": 201.81
+  },
+  {
+   "n": 53,
+   "speaker": "Kerem",
+   "en": "Çok bekledin mi?",
+   "ar": "هل انتظرتِ كثيراً؟",
+   "start": 202.16,
+   "end": 203.6
+  },
+  {
+   "n": 54,
+   "speaker": "Elif",
+   "en": "Yarım saat bekledim. Sonra adımı çağırdılar.",
+   "ar": "انتظرت نصف ساعة. ثم نادوا اسمي.",
+   "start": 203.95,
+   "end": 207.83
+  },
+  {
+   "n": 55,
+   "speaker": "Kerem",
+   "en": "Doktor nasıl bir insan?",
+   "ar": "كيف هو الطبيب؟",
+   "start": 208.18,
+   "end": 210.34
+  },
+  {
+   "n": 56,
+   "speaker": "Elif",
+   "en": "Genç bir doktor. Adı Emre. Çok sakin konuşuyor.",
+   "ar": "طبيب شاب. اسمه أمره. يتكلم بهدوء شديد.",
+   "start": 210.69,
+   "end": 215.33
+  },
+  {
+   "n": 57,
+   "speaker": "Kerem",
+   "en": "Ne sordu?",
+   "ar": "وماذا سأل؟",
+   "start": 215.68,
+   "end": 217.04
+  },
+  {
+   "n": 58,
+   "speaker": "Elif",
+   "en": "Önce «nereniz ağrıyor?» diye sordu.",
+   "ar": "سأل أولاً: «أين يؤلمك؟».",
+   "start": 217.39,
+   "end": 220.63
+  },
+  {
+   "n": 59,
+   "speaker": "Kerem",
+   "en": "Sonra?",
+   "ar": "ثم؟",
+   "start": 220.98,
+   "end": 222.1
+  },
+  {
+   "n": 60,
+   "speaker": "Elif",
+   "en": "«Ne zamandan beri?» diye sordu.",
+   "ar": "سأل: «منذ متى؟».",
+   "start": 222.45,
+   "end": 225.17
+  },
+  {
+   "n": 61,
+   "speaker": "Kerem",
+   "en": "Sen ne dedin?",
+   "ar": "وماذا قلتِ؟",
+   "start": 225.52,
+   "end": 227.2
+  },
+  {
+   "n": 62,
+   "speaker": "Elif",
+   "en": "«Üç gündür» dedim.",
+   "ar": "قلت: «منذ ثلاثة أيام».",
+   "start": 227.55,
+   "end": 229.15
+  },
+  {
+   "n": 63,
+   "speaker": "Kerem",
+   "en": "Başka sorular?",
+   "ar": "أسئلة أخرى؟",
+   "start": 229.5,
+   "end": 230.98
+  },
+  {
+   "n": 64,
+   "speaker": "Elif",
+   "en": "«Günde kaç saat uyuyorsunuz?» diye sordu.",
+   "ar": "سأل: «كم ساعة تنامين في اليوم؟».",
+   "start": 231.33,
+   "end": 234.93
+  },
+  {
+   "n": 65,
+   "speaker": "Kerem",
+   "en": "Sen kaç saat uyuyorsun?",
+   "ar": "وكم ساعة تنامين؟",
+   "start": 235.28,
+   "end": 237.36
+  },
+  {
+   "n": 66,
+   "speaker": "Elif",
+   "en": "Beş, bazen altı saat.",
+   "ar": "خمس، وأحياناً ست ساعات.",
+   "start": 237.71,
+   "end": 240.59
+  },
+  {
+   "n": 67,
+   "speaker": "Kerem",
+   "en": "Bu az. Sonra?",
+   "ar": "هذا قليل. ثم؟",
+   "start": 240.94,
+   "end": 243.34
+  },
+  {
+   "n": 68,
+   "speaker": "Elif",
+   "en": "«Çok mu çalışıyorsunuz?» diye sordu.",
+   "ar": "سأل: «هل تعملين كثيراً؟».",
+   "start": 243.69,
+   "end": 246.45
+  },
+  {
+   "n": 69,
+   "speaker": "Kerem",
+   "en": "Ve sen?",
+   "ar": "وأنتِ؟",
+   "start": 246.8,
+   "end": 247.96
+  },
+  {
+   "n": 70,
+   "speaker": "Elif",
+   "en": "«Evet» dedim. «İki işte çalışıyorum.»",
+   "ar": "قلت: «نعم. أعمل في عملين».",
+   "start": 248.31,
+   "end": 251.79
+  },
+  {
+   "n": 71,
+   "speaker": "Kerem",
+   "en": "Doktor ne dedi?",
+   "ar": "وماذا قال الطبيب؟",
+   "start": 252.14,
+   "end": 253.86
+  },
+  {
+   "n": 72,
+   "speaker": "Elif",
+   "en": "«Kan alalım ve tansiyonunuza bakalım» dedi.",
+   "ar": "قال: «لنأخذ دماً ونقيس ضغطك».",
+   "start": 254.21,
+   "end": 257.97
+  },
+  {
+   "n": 73,
+   "speaker": "Kerem",
+   "en": "Kan aldılar mı?",
+   "ar": "هل أخذوا الدم؟",
+   "start": 258.32,
+   "end": 259.8
+  },
+  {
+   "n": 74,
+   "speaker": "Elif",
+   "en": "Aldılar. Ama çok korktum.",
+   "ar": "أخذوه. لكنني خفت كثيراً.",
+   "start": 260.15,
+   "end": 262.99
+  },
+  {
+   "n": 75,
+   "speaker": "Kerem",
+   "en": "Ve tansiyon?",
+   "ar": "والضغط؟",
+   "start": 263.34,
+   "end": 264.78
+  },
+  {
+   "n": 76,
+   "speaker": "Elif",
+   "en": "Biraz yüksek çıktı. «On dört, dokuz» dedi.",
+   "ar": "جاء مرتفعاً قليلاً. قال: «أربعة عشر، تسعة».",
+   "start": 265.13,
+   "end": 268.53
+  },
+  {
+   "n": 77,
+   "speaker": "Kerem",
+   "en": "Yani yüksek.",
+   "ar": "أي مرتفع.",
+   "start": 268.88,
+   "end": 270.68
+  },
+  {
+   "n": 78,
+   "speaker": "Elif",
+   "en": "Evet. Doktor dedi ki: «Bu yorgunluktan olabilir.»",
+   "ar": "نعم. قال الطبيب: «قد يكون هذا من الإرهاق».",
+   "start": 271.03,
+   "end": 275.43
+  },
+  {
+   "n": 79,
+   "speaker": "Kerem",
+   "en": "Sonuçlar ne zaman çıkacak?",
+   "ar": "ومتى تظهر النتائج؟",
+   "start": 275.78,
+   "end": 277.86
+  },
+  {
+   "n": 80,
+   "speaker": "Elif",
+   "en": "Yarın öğleden sonra. Telefonla öğreneceğim.",
+   "ar": "غداً بعد الظهر. سأعرفها بالهاتف.",
+   "start": 278.21,
+   "end": 281.85
+  },
+  {
+   "n": 81,
+   "speaker": "Kerem",
+   "en": "İlaç verdi mi?",
+   "ar": "هل أعطاك دواءً؟",
+   "start": 282.2,
+   "end": 283.68
+  },
+  {
+   "n": 82,
+   "speaker": "Elif",
+   "en": "Bir ilaç verdi. Günde bir tane, akşam.",
+   "ar": "أعطاني دواءً. واحدة في اليوم، مساءً.",
+   "start": 284.03,
+   "end": 287.71
+  },
+  {
+   "n": 83,
+   "speaker": "Kerem",
+   "en": "Başka ne dedi?",
+   "ar": "وماذا قال أيضاً؟",
+   "start": 288.06,
+   "end": 289.46
+  },
+  {
+   "n": 84,
+   "speaker": "Elif",
+   "en": "«İki gün dinlenin, çok su için» dedi.",
+   "ar": "قال: «استريحي يومين، واشربي ماءً كثيراً».",
+   "start": 289.81,
+   "end": 293.09
+  },
+  {
+   "n": 85,
+   "speaker": "Kerem",
+   "en": "Dinlenmek sana zor geliyor, değil mi?",
+   "ar": "الراحة صعبة عليك، أليس كذلك؟",
+   "start": 293.44,
+   "end": 296.44
+  },
+  {
+   "n": 86,
+   "speaker": "Elif",
+   "en": "Çok zor. Ama bu sefer dinleneceğim.",
+   "ar": "صعبة جداً. لكنني هذه المرة سأستريح.",
+   "start": 296.79,
+   "end": 300.15
+  },
+  {
+   "n": 87,
+   "speaker": "Elif",
+   "en": "Ikinci bölümün önemli cümleleri.",
+   "ar": "الجمل المهمة في الجزء الثانية.",
+   "start": 301.15,
+   "end": 303.91
+  },
+  {
+   "n": 88,
+   "speaker": "Elif",
+   "en": "Sağlık ocağında yarım saat bekledim.",
+   "ar": "انتظرت نصف ساعة في مركز الصحة.",
+   "start": 304.26,
+   "end": 307.34
+  },
+  {
+   "n": 89,
+   "speaker": "Elif",
+   "en": "Bir daha: Sağlık ocağında yarım saat bekledim.",
+   "ar": "مرة أخرى: انتظرت نصف ساعة في مركز الصحة.",
+   "start": 307.69,
+   "end": 311.89
+  },
+  {
+   "n": 90,
+   "speaker": "Elif",
+   "en": "Doktor «nereniz ağrıyor?» diye sordu.",
+   "ar": "سأل الطبيب: «أين يؤلمك؟».",
+   "start": 312.24,
+   "end": 315.76
+  },
+  {
+   "n": 91,
+   "speaker": "Elif",
+   "en": "Bir daha: Doktor «nereniz ağrıyor?» diye sordu.",
+   "ar": "مرة أخرى: سأل الطبيب: «أين يؤلمك؟».",
+   "start": 316.11,
+   "end": 321.27
+  },
+  {
+   "n": 92,
+   "speaker": "Elif",
+   "en": "«Günde kaç saat uyuyorsunuz?» diye sordu.",
+   "ar": "سأل: «كم ساعة تنامين في اليوم؟».",
+   "start": 321.62,
+   "end": 325.5
+  },
+  {
+   "n": 93,
+   "speaker": "Elif",
+   "en": "Bir daha: «Günde kaç saat uyuyorsunuz?» diye sordu.",
+   "ar": "مرة أخرى: سأل: «كم ساعة تنامين في اليوم؟».",
+   "start": 325.85,
+   "end": 330.29
+  },
+  {
+   "n": 94,
+   "speaker": "Elif",
+   "en": "Beş saat uyuyorum ve iki işte çalışıyorum.",
+   "ar": "أنام خمس ساعات وأعمل في عملين.",
+   "start": 330.64,
+   "end": 334.56
+  },
+  {
+   "n": 95,
+   "speaker": "Elif",
+   "en": "Bir daha: Beş saat uyuyorum ve iki işte çalışıyorum.",
+   "ar": "مرة أخرى: أنام خمس ساعات وأعمل في عملين.",
+   "start": 334.91,
+   "end": 340.03
+  },
+  {
+   "n": 96,
+   "speaker": "Elif",
+   "en": "Kan aldılar ve tansiyonuma baktılar.",
+   "ar": "أخذوا دماً وقاسوا ضغطي.",
+   "start": 340.38,
+   "end": 343.34
+  },
+  {
+   "n": 97,
+   "speaker": "Elif",
+   "en": "Bir daha: Kan aldılar ve tansiyonuma baktılar.",
+   "ar": "مرة أخرى: أخذوا دماً وقاسوا ضغطي.",
+   "start": 343.69,
+   "end": 348.41
+  },
+  {
+   "n": 98,
+   "speaker": "Elif",
+   "en": "Tansiyon biraz yüksek çıktı.",
+   "ar": "جاء الضغط مرتفعاً قليلاً.",
+   "start": 348.76,
+   "end": 351.16
+  },
+  {
+   "n": 99,
+   "speaker": "Elif",
+   "en": "Bir daha: Tansiyon biraz yüksek çıktı.",
+   "ar": "مرة أخرى: جاء الضغط مرتفعاً قليلاً.",
+   "start": 351.51,
+   "end": 355.35
+  },
+  {
+   "n": 100,
+   "speaker": "Elif",
+   "en": "Üçüncü bölüm: sonuç.",
+   "ar": "الجزء الثالثة: النتيجة.",
+   "start": 356.35,
+   "end": 358.59
+  },
+  {
+   "n": 101,
+   "speaker": "Kerem",
+   "en": "Sonuçları öğrendin mi?",
+   "ar": "هل عرفتِ النتائج؟",
+   "start": 358.94,
+   "end": 360.78
+  },
+  {
+   "n": 102,
+   "speaker": "Elif",
+   "en": "Öğrendim. Kan temiz. Yani kötü bir şey yok.",
+   "ar": "عرفت. الدم نظيف. أي لا يوجد شيء سيئ.",
+   "start": 361.13,
+   "end": 364.69
+  },
+  {
+   "n": 103,
+   "speaker": "Kerem",
+   "en": "Çok sevindim.",
+   "ar": "فرحت كثيراً.",
+   "start": 365.04,
+   "end": 366.24
+  },
+  {
+   "n": 104,
+   "speaker": "Elif",
+   "en": "Doktor dedi ki: «Ağrı stresten ve uykusuzluktan.»",
+   "ar": "قال الطبيب: «الألم من التوتر وقلة النوم».",
+   "start": 366.59,
+   "end": 370.83
+  },
+  {
+   "n": 105,
+   "speaker": "Kerem",
+   "en": "Yani ilaç yetmez.",
+   "ar": "أي أن الدواء لا يكفي.",
+   "start": 371.18,
+   "end": 373.46
+  },
+  {
+   "n": 106,
+   "speaker": "Elif",
+   "en": "Yetmez. Uyku ve dinlenme de gerek.",
+   "ar": "لا يكفي. النوم والراحة ضروريان أيضاً.",
+   "start": 373.81,
+   "end": 377.05
+  },
+  {
+   "n": 107,
+   "speaker": "Kerem",
+   "en": "Nasıl uyuyacaksın? İki işle zor.",
+   "ar": "كيف ستنامين؟ مع عملين صعب.",
+   "start": 377.4,
+   "end": 380.44
+  },
+  {
+   "n": 108,
+   "speaker": "Elif",
+   "en": "Bir işten ayrılmayı düşünüyorum.",
+   "ar": "أفكر في ترك أحد العملين.",
+   "start": 380.79,
+   "end": 382.95
+  },
+  {
+   "n": 109,
+   "speaker": "Kerem",
+   "en": "Ciddi misin?",
+   "ar": "هل أنتِ جدية؟",
+   "start": 383.3,
+   "end": 384.54
+  },
+  {
+   "n": 110,
+   "speaker": "Elif",
+   "en": "Ciddiyim. Sağlığım daha önemli.",
+   "ar": "جدية. صحتي أهم.",
+   "start": 384.89,
+   "end": 387.89
+  },
+  {
+   "n": 111,
+   "speaker": "Kerem",
+   "en": "Bu doğru bir karar.",
+   "ar": "هذا قرار صحيح.",
+   "start": 388.24,
+   "end": 390.2
+  },
+  {
+   "n": 112,
+   "speaker": "Elif",
+   "en": "Ama para azalacak.",
+   "ar": "لكن المال سيقل.",
+   "start": 390.55,
+   "end": 392.55
+  },
+  {
+   "n": 113,
+   "speaker": "Kerem",
+   "en": "Para azalır ama sen iyi olursun.",
+   "ar": "المال يقل، لكنك تكونين بخير.",
+   "start": 392.9,
+   "end": 395.86
+  },
+  {
+   "n": 114,
+   "speaker": "Elif",
+   "en": "Bir de akşamları erken yatacağım.",
+   "ar": "وسأنام مبكراً في المساء أيضاً.",
+   "start": 396.21,
+   "end": 399.73
+  },
+  {
+   "n": 115,
+   "speaker": "Kerem",
+   "en": "Saat kaçta?",
+   "ar": "في أي ساعة؟",
+   "start": 400.08,
+   "end": 401.44
+  },
+  {
+   "n": 116,
+   "speaker": "Elif",
+   "en": "En geç on birde. Telefonu da bırakacağım.",
+   "ar": "في الحادية عشرة كأقصى حد. وسأترك الهاتف أيضاً.",
+   "start": 401.79,
+   "end": 405.23
+  },
+  {
+   "n": 117,
+   "speaker": "Kerem",
+   "en": "Telefonsuz uyumak zor mu?",
+   "ar": "هل النوم بلا هاتف صعب؟",
+   "start": 405.58,
+   "end": 407.94
+  },
+  {
+   "n": 118,
+   "speaker": "Elif",
+   "en": "İlk günler zor olacak. Ama deneyeceğim.",
+   "ar": "الأيام الأولى ستكون صعبة. لكنني سأحاول.",
+   "start": 408.29,
+   "end": 411.65
+  },
+  {
+   "n": 119,
+   "speaker": "Kerem",
+   "en": "Yürüyüş de iyi gelir. Her akşam yarım saat.",
+   "ar": "المشي أيضاً مفيد. نصف ساعة كل مساء.",
+   "start": 412.0,
+   "end": 415.52
+  },
+  {
+   "n": 120,
+   "speaker": "Elif",
+   "en": "Bunu doktor da söyledi.",
+   "ar": "الطبيب قال هذا أيضاً.",
+   "start": 415.87,
+   "end": 418.31
+  },
+  {
+   "n": 121,
+   "speaker": "Kerem",
+   "en": "O zaman birlikte yürüyelim.",
+   "ar": "إذن لنتمشَّ معاً.",
+   "start": 418.66,
+   "end": 420.5
+  },
+  {
+   "n": 122,
+   "speaker": "Elif",
+   "en": "Olur. Yarın akşam sekizde?",
+   "ar": "حسناً. غداً مساءً في الثامنة؟",
+   "start": 420.85,
+   "end": 423.33
+  },
+  {
+   "n": 123,
+   "speaker": "Kerem",
+   "en": "Sekizde parkın önünde.",
+   "ar": "في الثامنة أمام الحديقة.",
+   "start": 423.68,
+   "end": 425.84
+  },
+  {
+   "n": 124,
+   "speaker": "Elif",
+   "en": "Söz.",
+   "ar": "اتفقنا.",
+   "start": 426.19,
+   "end": 427.23
+  },
+  {
+   "n": 125,
+   "speaker": "Kerem",
+   "en": "Bir de ilacını unutma.",
+   "ar": "ولا تنسي دواءك.",
+   "start": 427.58,
+   "end": 429.66
+  },
+  {
+   "n": 126,
+   "speaker": "Elif",
+   "en": "Unutmadım. Cebimde.",
+   "ar": "لم أنسه. في جيبي.",
+   "start": 430.01,
+   "end": 432.01
+  },
+  {
+   "n": 127,
+   "speaker": "Kerem",
+   "en": "Güzel. Bak, sağlık planı hazır.",
+   "ar": "جميل. انظري، خطة الصحة جاهزة.",
+   "start": 432.36,
+   "end": 435.08
+  },
+  {
+   "n": 128,
+   "speaker": "Elif",
+   "en": "Plan hazır ama uygulamak zor.",
+   "ar": "الخطة جاهزة، لكن التطبيق صعب.",
+   "start": 435.43,
+   "end": 438.27
+  },
+  {
+   "n": 129,
+   "speaker": "Kerem",
+   "en": "Adım adım. Bugün erken yat, yeter.",
+   "ar": "خطوة بخطوة. نم مبكراً اليوم، وهذا يكفي.",
+   "start": 438.62,
+   "end": 442.06
+  },
+  {
+   "n": 130,
+   "speaker": "Elif",
+   "en": "Üçüncü bölümün önemli cümleleri.",
+   "ar": "الجمل المهمة في الجزء الثالثة.",
+   "start": 443.06,
+   "end": 445.74
+  },
+  {
+   "n": 131,
+   "speaker": "Elif",
+   "en": "Kan temiz çıktı.",
+   "ar": "جاء الدم نظيفاً.",
+   "start": 446.09,
+   "end": 447.69
+  },
+  {
+   "n": 132,
+   "speaker": "Elif",
+   "en": "Bir daha: Kan temiz çıktı.",
+   "ar": "مرة أخرى: جاء الدم نظيفاً.",
+   "start": 448.04,
+   "end": 451.52
+  },
+  {
+   "n": 133,
+   "speaker": "Elif",
+   "en": "Ağrı stresten ve uykusuzluktan.",
+   "ar": "الألم من التوتر وقلة النوم.",
+   "start": 451.87,
+   "end": 455.03
+  },
+  {
+   "n": 134,
+   "speaker": "Elif",
+   "en": "Bir daha: Ağrı stresten ve uykusuzluktan.",
+   "ar": "مرة أخرى: الألم من التوتر وقلة النوم.",
+   "start": 455.38,
+   "end": 460.06
+  },
+  {
+   "n": 135,
+   "speaker": "Elif",
+   "en": "Bir işten ayrılmayı düşünüyorum.",
+   "ar": "أفكر في ترك أحد العملين.",
+   "start": 460.41,
+   "end": 462.65
+  },
+  {
+   "n": 136,
+   "speaker": "Elif",
+   "en": "Bir daha: Bir işten ayrılmayı düşünüyorum.",
+   "ar": "مرة أخرى: أفكر في ترك أحد العملين.",
+   "start": 463.0,
+   "end": 467.52
+  },
+  {
+   "n": 137,
+   "speaker": "Elif",
+   "en": "En geç on birde yatacağım.",
+   "ar": "سأنام في الحادية عشرة كأقصى حد.",
+   "start": 467.87,
+   "end": 470.43
+  },
+  {
+   "n": 138,
+   "speaker": "Elif",
+   "en": "Bir daha: En geç on birde yatacağım.",
+   "ar": "مرة أخرى: سأنام في الحادية عشرة كأقصى حد.",
+   "start": 470.78,
+   "end": 474.5
+  },
+  {
+   "n": 139,
+   "speaker": "Elif",
+   "en": "Her akşam yarım saat yürüyeceğiz.",
+   "ar": "سنتمشّى نصف ساعة كل مساء.",
+   "start": 474.85,
+   "end": 477.73
+  },
+  {
+   "n": 140,
+   "speaker": "Elif",
+   "en": "Bir daha: Her akşam yarım saat yürüyeceğiz.",
+   "ar": "مرة أخرى: سنتمشّى نصف ساعة كل مساء.",
+   "start": 478.08,
+   "end": 482.76
+  },
+  {
+   "n": 141,
+   "speaker": "Elif",
+   "en": "Bugün erken yatmak yeter.",
+   "ar": "النوم مبكراً اليوم يكفي.",
+   "start": 483.11,
+   "end": 485.23
+  },
+  {
+   "n": 142,
+   "speaker": "Elif",
+   "en": "Bir daha: Bugün erken yatmak yeter.",
+   "ar": "مرة أخرى: النوم مبكراً اليوم يكفي.",
+   "start": 485.58,
+   "end": 489.5
+  },
+  {
+   "n": 143,
+   "speaker": "Elif",
+   "en": "Yeni kelimeler.",
+   "ar": "كلمات جديدة.",
+   "start": 490.5,
+   "end": 492.02
+  },
+  {
+   "n": 144,
+   "speaker": "Elif",
+   "en": "ağrı: vücudun acıması.",
+   "ar": "الألم: أن يتوجع الجسم.",
+   "start": 492.37,
+   "end": 495.21
+  },
+  {
+   "n": 145,
+   "speaker": "Elif",
+   "en": "randevu: doktor için alınan saat.",
+   "ar": "الموعد: الساعة المأخوذة للطبيب.",
+   "start": 495.56,
+   "end": 499.24
+  },
+  {
+   "n": 146,
+   "speaker": "Elif",
+   "en": "aile hekimi: mahallenin doktoru.",
+   "ar": "طبيب الأسرة: طبيب الحي.",
+   "start": 499.59,
+   "end": 502.87
+  },
+  {
+   "n": 147,
+   "speaker": "Elif",
+   "en": "tansiyon: kanın basıncı.",
+   "ar": "الضغط: ضغط الدم.",
+   "start": 503.22,
+   "end": 505.78
+  },
+  {
+   "n": 148,
+   "speaker": "Elif",
+   "en": "kan almak: iğneyle kan almak.",
+   "ar": "سحب الدم: أخذ الدم بإبرة.",
+   "start": 506.13,
+   "end": 509.37
+  },
+  {
+   "n": 149,
+   "speaker": "Elif",
+   "en": "reçete: ilacın yazıldığı kâğıt.",
+   "ar": "الوصفة: الورقة التي يُكتب فيها الدواء.",
+   "start": 509.72,
+   "end": 513.08
+  },
+  {
+   "n": 150,
+   "speaker": "Elif",
+   "en": "dinlenmek: hiçbir şey yapmamak.",
+   "ar": "الراحة: ألا تفعل شيئاً.",
+   "start": 513.43,
+   "end": 516.87
+  },
+  {
+   "n": 151,
+   "speaker": "Elif",
+   "en": "uykusuzluk: az uyumak.",
+   "ar": "قلة النوم: أن تنام قليلاً.",
+   "start": 517.22,
+   "end": 519.98
+  },
+  {
+   "n": 152,
+   "speaker": "Elif",
+   "en": "Şimdi on cümle. Ben söylüyorum, siz tekrar edin.",
+   "ar": "الآن عشر جمل. أنا أقول، وأنتم تكرّرون.",
+   "start": 520.98,
+   "end": 526.1
+  },
+  {
+   "n": 153,
+   "speaker": "Elif",
+   "en": "Tekrar edin: Üç gündür başım ağrıyor.",
+   "ar": "كرّروا: رأسي يؤلمني منذ ثلاثة أيام.",
+   "start": 530.1,
+   "end": 534.5
+  },
+  {
+   "n": 154,
+   "speaker": "Elif",
+   "en": "Tekrar edin: Aile hekiminden randevu aldım.",
+   "ar": "كرّروا: أخذت موعداً عند طبيب الأسرة.",
+   "start": 538.5,
+   "end": 543.02
+  },
+  {
+   "n": 155,
+   "speaker": "Elif",
+   "en": "Tekrar edin: Aç karnına gittim.",
+   "ar": "كرّروا: ذهبت على معدة فارغة.",
+   "start": 547.02,
+   "end": 550.3
+  },
+  {
+   "n": 156,
+   "speaker": "Elif",
+   "en": "Tekrar edin: Doktor birkaç soru sordu.",
+   "ar": "كرّروا: سأل الطبيب عدة أسئلة.",
+   "start": 554.3,
+   "end": 558.3
+  },
+  {
+   "n": 157,
+   "speaker": "Elif",
+   "en": "Tekrar edin: Kan aldılar ve tansiyonuma baktılar.",
+   "ar": "كرّروا: أخذوا دماً وقاسوا ضغطي.",
+   "start": 562.3,
+   "end": 567.18
+  },
+  {
+   "n": 158,
+   "speaker": "Elif",
+   "en": "Tekrar edin: Kan temiz çıktı.",
+   "ar": "كرّروا: جاء الدم نظيفاً.",
+   "start": 571.18,
+   "end": 574.78
+  },
+  {
+   "n": 159,
+   "speaker": "Elif",
+   "en": "Tekrar edin: Ağrı stresten ve uykusuzluktan.",
+   "ar": "كرّروا: الألم من التوتر وقلة النوم.",
+   "start": 578.78,
+   "end": 583.78
+  },
+  {
+   "n": 160,
+   "speaker": "Elif",
+   "en": "Tekrar edin: Bir işten ayrılmayı düşünüyorum.",
+   "ar": "كرّروا: أفكر في ترك أحد العملين.",
+   "start": 587.78,
+   "end": 591.74
+  },
+  {
+   "n": 161,
+   "speaker": "Elif",
+   "en": "Tekrar edin: Her akşam yarım saat yürüyeceğiz.",
+   "ar": "كرّروا: سنتمشّى نصف ساعة كل مساء.",
+   "start": 595.74,
+   "end": 600.46
+  },
+  {
+   "n": 162,
+   "speaker": "Elif",
+   "en": "Tekrar edin: Bugün erken yatacağım.",
+   "ar": "كرّروا: سأنام مبكراً اليوم.",
+   "start": 604.46,
+   "end": 607.7
+  },
+  {
+   "n": 163,
+   "speaker": "Elif",
+   "en": "Şimdi kısa sorular. Cevabı duyacaksınız.",
+   "ar": "الآن أسئلة قصيرة. وستسمعون الجواب.",
+   "start": 608.7,
+   "end": 612.3
+  },
+  {
+   "n": 164,
+   "speaker": "Elif",
+   "en": "Elif kaç gündür hasta?",
+   "ar": "منذ كم يوماً إليف مريضة؟",
+   "start": 612.65,
+   "end": 614.77
+  },
+  {
+   "n": 165,
+   "speaker": "Elif",
+   "en": "Cevap: üç gündür.",
+   "ar": "الجواب: منذ ثلاثة أيام.",
+   "start": 615.12,
+   "end": 617.16
+  },
+  {
+   "n": 166,
+   "speaker": "Elif",
+   "en": "Nereye gitti?",
+   "ar": "إلى أين ذهبت؟",
+   "start": 617.51,
+   "end": 618.95
+  },
+  {
+   "n": 167,
+   "speaker": "Elif",
+   "en": "Cevap: sağlık ocağına gitti.",
+   "ar": "الجواب: ذهبت إلى مركز الصحة.",
+   "start": 619.3,
+   "end": 621.98
+  },
+  {
+   "n": 168,
+   "speaker": "Elif",
+   "en": "Doktor ne sordu?",
+   "ar": "ماذا سأل الطبيب؟",
+   "start": 622.33,
+   "end": 624.09
+  },
+  {
+   "n": 169,
+   "speaker": "Elif",
+   "en": "Cevap: uyku ve iş hakkında sorular sordu.",
+   "ar": "الجواب: سأل أسئلة عن النوم والعمل.",
+   "start": 624.44,
+   "end": 629.2
+  },
+  {
+   "n": 170,
+   "speaker": "Elif",
+   "en": "Tansiyonu nasıl çıktı?",
+   "ar": "كيف جاء ضغطها؟",
+   "start": 629.55,
+   "end": 631.55
+  },
+  {
+   "n": 171,
+   "speaker": "Elif",
+   "en": "Cevap: biraz yüksek çıktı.",
+   "ar": "الجواب: جاء مرتفعاً قليلاً.",
+   "start": 631.9,
+   "end": 634.26
+  },
+  {
+   "n": 172,
+   "speaker": "Elif",
+   "en": "Ne yapmaya karar verdi?",
+   "ar": "بماذا قررت؟",
+   "start": 634.61,
+   "end": 636.77
+  },
+  {
+   "n": 173,
+   "speaker": "Elif",
+   "en": "Cevap: bir işten ayrılmaya ve erken yatmaya.",
+   "ar": "الجواب: أن تترك أحد العملين وتنام مبكراً.",
+   "start": 637.12,
+   "end": 641.76
+  },
+  {
+   "n": 174,
+   "speaker": "Elif",
+   "en": "Şimdi alıştırma zamanı.",
+   "ar": "الآن وقت التمرين.",
+   "start": 642.76,
+   "end": 644.92
+  },
+  {
+   "n": 175,
+   "speaker": "Elif",
+   "en": "Birinci alıştırma: doktora üç şikâyetinizi söyleyin. Şimdi sıra sizde.",
+   "ar": "التمرين الأول: قولوا للطبيب ثلاث شكاوى. الآن دوركم.",
+   "start": 650.92,
+   "end": 657.56
+  },
+  {
+   "n": 176,
+   "speaker": "Elif",
+   "en": "İkinci alıştırma: «ne zamandan beri?» sorusuna cevap verin. Şimdi sıra sizde.",
+   "ar": "التمرين الثاني: أجيبوا على سؤال «منذ متى؟». الآن دوركم.",
+   "start": 663.56,
+   "end": 669.96
+  },
+  {
+   "n": 177,
+   "speaker": "Elif",
+   "en": "Üçüncü alıştırma: sağlık için üç plan söyleyin. Şimdi sıra sizde.",
+   "ar": "التمرين الثالث: قولوا ثلاث خطط للصحة. الآن دوركم.",
+   "start": 675.96,
+   "end": 681.92
+  },
+  {
+   "n": 178,
+   "speaker": "Elif",
+   "en": "Dördüncü alıştırma: bu bölümü bir kez daha dinleyin, ama metne bakmayın.",
+   "ar": "التمرين الرابع: استمعوا إلى هذه الحلقة مرة أخرى، لكن دون النظر إلى النص.",
+   "start": 687.92,
+   "end": 693.08
+  },
+  {
+   "n": 179,
+   "speaker": "Elif",
+   "en": "Bugün «Doktorda» hikâyesini dinlediniz.",
+   "ar": "استمعتم اليوم إلى قصة «عند الطبيب».",
+   "start": 693.43,
+   "end": 697.03
+  },
+  {
+   "n": 180,
+   "speaker": "Elif",
+   "en": "Elif üç gün bekledi, sonra doktora gitti.",
+   "ar": "انتظرت إليف ثلاثة أيام، ثم ذهبت إلى الطبيب.",
+   "start": 697.38,
+   "end": 701.7
+  },
+  {
+   "n": 181,
+   "speaker": "Elif",
+   "en": "Beklemek ağrıyı büyütür, sormak küçültür.",
+   "ar": "الانتظار يكبّر الألم، والسؤال يصغّره.",
+   "start": 702.05,
+   "end": 706.25
+  },
+  {
+   "n": 182,
+   "speaker": "Elif",
+   "en": "Bugünün cümlelerini üç kez yüksek sesle söyleyin.",
+   "ar": "قولوا جمل اليوم ثلاث مرات بصوت عالٍ.",
+   "start": 706.6,
+   "end": 710.64
+  },
+  {
+   "n": 183,
+   "speaker": "Elif",
+   "en": "Gelecek bölümde Kerem trene biniyor ve başka bir şehirdeki ablasına gidiyor.",
+   "ar": "في الحلقة القادمة يستقل كريم القطار ويذهب إلى أخته في مدينة أخرى.",
+   "start": 710.99,
+   "end": 716.63
+  },
+  {
+   "n": 184,
+   "speaker": "Elif",
+   "en": "Bu podcast, günlük videolarınızla birlikte ilerliyor.",
+   "ar": "هذا البودكاست يسير مع فيديوهاتكم اليومية.",
+   "start": 716.98,
+   "end": 720.86
+  },
+  {
+   "n": 185,
+   "speaker": "Elif",
+   "en": "Her gün videonuzu izleyin, cümlelerinizi öğrenin ve yüksek sesle konuşun.",
+   "ar": "شاهدوا فيديوكل يوم، وتعلّموا جملكم، وتحدثوا بصوت عالٍ.",
+   "start": 721.21,
+   "end": 727.97
+  },
+  {
+   "n": 186,
+   "speaker": "Elif",
+   "en": "Adım adım, gün gün Türkçe konuşacaksınız.",
+   "ar": "خطوة بخطوة، ويوماً بعد يوم، ستتحدثون التركية.",
+   "start": 728.32,
+   "end": 732.4
+  },
+  {
+   "n": 187,
+   "speaker": "Elif",
+   "en": "«Türkçe Kolay»ı dinlediğiniz için teşekkür ederim, ikinci seviye.",
+   "ar": "شكراً لاستماعكم إلى «توركجه كولاي»، المستوى المبتدئ الثاني.",
+   "start": 732.75,
+   "end": 737.03
+  },
+  {
+   "n": 188,
+   "speaker": "Elif",
+   "en": "Alıştırmaya devam, gülümsemeye devam, yakında görüşürüz.",
+   "ar": "واصلوا التمرين، وواصلوا الابتسام، إلى اللقاء قريباً.",
+   "start": 737.38,
+   "end": 742.1
+  },
+  {
+   "n": 189,
+   "speaker": "Elif",
+   "en": "Son bir kez sloganımız: dinleyin, tekrarlayın, hatırlayın.",
+   "ar": "وللمرة الأخيرة شعارنا: استمعوا، وكرّروا، واحفظوا.",
+   "start": 742.45,
+   "end": 748.21
+  },
+  {
+   "n": 190,
+   "speaker": "Elif",
+   "en": "Dinleyin. Tekrarlayın. Hatırlayın.",
+   "ar": "استمعوا. كرّروا. احفظوا.",
+   "start": 748.56,
+   "end": 752.52
+  },
+  {
+   "n": 191,
+   "speaker": "Elif",
+   "en": "«Türkçe Kolay»da bir sonraki bölümde görüşürüz.",
+   "ar": "إلى الحلقة القادمة في «توركجه كولاي».",
+   "start": 752.87,
+   "end": 756.55
+  }
+ ],
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/turkish-podcasts-a2/main/ep05/lines/",
+  "ext": "mp3",
+  "count": 191,
+  "ver": "06035910",
+  "prefix": "tr-a2-ep05"
+ }
+}

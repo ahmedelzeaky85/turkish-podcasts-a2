@@ -1,0 +1,41 @@
+{
+ "id": "tr-a2-ep05",
+ "order": 5,
+ "level": "A2",
+ "language": "tr",
+ "titleEn": "Doktorda",
+ "titleAr": "عند الطبيب",
+ "durationSeconds": 756.55,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 17947835,
+   "sha256": "951b8bf16bd7d24f35a6f6b7e6f16a09c95079939a980bdab056b7075093bae8"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 12377721,
+   "sha256": "8c07d389c645811e330b42b27d2927b496b6cbcadd447a351718d77b0440f1f9"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 10016871,
+   "sha256": "5068febd832a78608c63fbd2e86f6520d4c5f9fa72e3d40204067f99c8c9d570"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 191,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/turkish-podcasts-a2/main/ep05/lines/",
+  "ext": "mp3",
+  "count": 191,
+  "ver": "06035910",
+  "prefix": "tr-a2-ep05"
+ },
+ "arVtt": "ep05.ar.vtt",
+ "arVttBytes": 17100,
+ "arVttSha256": "31dd02f22b8afa85d0769260c93e8461a35ebc90a22df3e00aa82972fb6c02e3",
+ "arabicLatinLines": []
+}
