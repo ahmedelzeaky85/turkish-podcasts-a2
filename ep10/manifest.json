@@ -1,0 +1,41 @@
+{
+ "id": "tr-a2-ep10",
+ "order": 10,
+ "level": "A2",
+ "language": "tr",
+ "titleEn": "Yeni İş",
+ "titleAr": "العمل الجديد",
+ "durationSeconds": 752.61,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 17903735,
+   "sha256": "f74dfa4f5cca0cfbb9d637e2573259b77ed3a0094987efe1f4d53f3d9ac0c926"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 12287768,
+   "sha256": "b60ab6a94cd109330918053a01fbadeb21098e43aba4f8cfaa5ebe7183d087c4"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 9947497,
+   "sha256": "be5790b00f5a4d21584a1260a1713f054b51f4abf564ce11f032ff12647ac202"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 189,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/turkish-podcasts-a2/main/ep10/lines/",
+  "ext": "mp3",
+  "count": 189,
+  "ver": "2af1c0da",
+  "prefix": "tr-a2-ep10"
+ },
+ "arVtt": "ep10.ar.vtt",
+ "arVttBytes": 16749,
+ "arVttSha256": "f466eaa63dae0bfa656b776270797de2ef41143bc02f9087d57fece7ac8c6dac",
+ "arabicLatinLines": []
+}
