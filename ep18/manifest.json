@@ -1,0 +1,41 @@
+{
+ "id": "tr-a2-ep18",
+ "order": 18,
+ "level": "A2",
+ "language": "tr",
+ "titleEn": "Tatile Yalnız",
+ "titleAr": "في عطلة وحدها",
+ "durationSeconds": 718.51,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 16691609,
+   "sha256": "4c1ebd9a3822b790cf2dcaadb7f28fec75444e9637012be1fd5cef6f25bcb888"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 11558070,
+   "sha256": "6e95eca7c7a5df5e65103c195d5dd7ca72eea358afccbd4936afe590fc1896e4"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 9365165,
+   "sha256": "9ff4ecbd8dad3daf14fafcbacabac7c05396e380d09d2810fc6347c82287f17a"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 183,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/turkish-podcasts-a2/main/ep18/lines/",
+  "ext": "mp3",
+  "count": 183,
+  "ver": "ef4dc6af",
+  "prefix": "tr-a2-ep18"
+ },
+ "arVtt": "ep18.ar.vtt",
+ "arVttBytes": 16090,
+ "arVttSha256": "00627230da2b3394a0066be816ee433787fb596dd9f8f08e32df30c88231f530",
+ "arabicLatinLines": []
+}

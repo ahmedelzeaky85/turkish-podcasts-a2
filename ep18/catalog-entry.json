@@ -1,0 +1,1520 @@
+{
+ "id": "tr-a2-ep18",
+ "kind": "podcast",
+ "level": "A2",
+ "order": 18,
+ "titleEn": "Tatile Yalnız",
+ "titleAr": "في عطلة وحدها",
+ "productionStatus": "ready",
+ "voiceRevision": "tr-aoede-charon-1",
+ "producerReleaseHold": false,
+ "releaseStatus": "preview_ready",
+ "holdReasons": [],
+ "durationSeconds": 718.51,
+ "renditions": [
+  {
+   "quality": "720p",
+   "url": "https://raw.githubusercontent.com/ahmedelzeaky85/turkish-podcasts-a2/main/ep18/720.mp4",
+   "bytes": 16691609,
+   "producerVerified": false,
+   "sha256": "4c1ebd9a3822b790cf2dcaadb7f28fec75444e9637012be1fd5cef6f25bcb888"
+  },
+  {
+   "quality": "480p",
+   "url": "https://raw.githubusercontent.com/ahmedelzeaky85/turkish-podcasts-a2/main/ep18/480.mp4",
+   "bytes": 11558070,
+   "producerVerified": false,
+   "sha256": "6e95eca7c7a5df5e65103c195d5dd7ca72eea358afccbd4936afe590fc1896e4"
+  },
+  {
+   "quality": "240p",
+   "url": "https://raw.githubusercontent.com/ahmedelzeaky85/turkish-podcasts-a2/main/ep18/240.mp4",
+   "bytes": 9365165,
+   "producerVerified": false,
+   "sha256": "9ff4ecbd8dad3daf14fafcbacabac7c05396e380d09d2810fc6347c82287f17a"
+  }
+ ],
+ "missing": [
+  "quizzes"
+ ],
+ "sentences": [],
+ "quiz": [],
+ "quizAvailable": false,
+ "arVtt": "https://raw.githubusercontent.com/ahmedelzeaky85/turkish-podcasts-a2/main/ep18/ep18.ar.vtt",
+ "mediaNeedsReverify": false,
+ "contentMissing": false,
+ "format": "dialogue",
+ "transcript": [
+  {
+   "n": 1,
+   "speaker": "Elif",
+   "en": "Herkese merhaba ve «Türkçe Kolay»a tekrar hoş geldiniz. Türkçeyi adım adım öğreten podcast.",
+   "ar": "مرحباً بعودتكم إلى «توركجه كولاي»، البودكاست الذي يعلّمكم التركية خطوة بخطوة.",
+   "start": 0.0,
+   "end": 6.88
+  },
+  {
+   "n": 2,
+   "speaker": "Elif",
+   "en": "Bu, ikinci seviye, on sekizinci bölüm.",
+   "ar": "هذا هو المستوى المبتدئ الثاني، الحلقة الثامنة عشرة.",
+   "start": 7.23,
+   "end": 10.71
+  },
+  {
+   "n": 3,
+   "speaker": "Elif",
+   "en": "Bugün «Tatile Yalnız» hikâyesini dinleyeceksiniz.",
+   "ar": "اليوم تستمعون إلى قصة «في عطلة وحدها».",
+   "start": 11.06,
+   "end": 14.78
+  },
+  {
+   "n": 4,
+   "speaker": "Elif",
+   "en": "Elif ilk kez tek başına tatile gidiyor. Otobüs, otel ve yeni insanlar.",
+   "ar": "تسافر إليف وحدها في عطلة لأول مرة. الحافلة، والفندق، وأناس جدد.",
+   "start": 15.13,
+   "end": 22.01
+  },
+  {
+   "n": 5,
+   "speaker": "Elif",
+   "en": "Yalnız kalmak korkutucu mu, yoksa güzel mi? İkisi de.",
+   "ar": "هل الوحدة مخيفة أم جميلة؟ كلتاهما.",
+   "start": 22.36,
+   "end": 27.32
+  },
+  {
+   "n": 6,
+   "speaker": "Elif",
+   "en": "Bu bölümde yolculuk ve otel kelimeleri var.",
+   "ar": "في هذه الحلقة كلمات السفر والفندق.",
+   "start": 27.67,
+   "end": 31.59
+  },
+  {
+   "n": 7,
+   "speaker": "Elif",
+   "en": "Önce konuşmayı dinleyin, sonra bir daha dinleyin ve yüksek sesle tekrar edin.",
+   "ar": "استمعوا إلى المحادثة أولاً، ثم استمعوا مرة أخرى وكرّروا بصوت عالٍ.",
+   "start": 31.94,
+   "end": 38.5
+  },
+  {
+   "n": 8,
+   "speaker": "Elif",
+   "en": "Hikâye üç bölümden oluşuyor. Her bölümden sonra önemli cümleleri tekrar ediyorum.",
+   "ar": "تتكوّن القصة من ثلاثة أجزاء. بعد كل جزء أكرّر الجمل المهمة.",
+   "start": 38.85,
+   "end": 46.01
+  },
+  {
+   "n": 9,
+   "speaker": "Elif",
+   "en": "Sonunda on cümle tekrar ediyoruz ve siz yüksek sesle cevap veriyorsunuz.",
+   "ar": "وفي النهاية نراجع عشر جمل، وأنتم تجيبون بصوت عالٍ.",
+   "start": 46.36,
+   "end": 53.32
+  },
+  {
+   "n": 10,
+   "speaker": "Elif",
+   "en": "Hazır mısınız? Başlayalım.",
+   "ar": "هل أنتم مستعدون؟ لنبدأ.",
+   "start": 54.32,
+   "end": 56.88
+  },
+  {
+   "n": 11,
+   "speaker": "Elif",
+   "en": "Birinci bölüm: karar.",
+   "ar": "الجزء الأولى: القرار.",
+   "start": 57.88,
+   "end": 60.16
+  },
+  {
+   "n": 12,
+   "speaker": "Kerem",
+   "en": "Elif, üç gün izin aldın mı?",
+   "ar": "إليف، هل أخذتِ ثلاثة أيام إجازة؟",
+   "start": 60.51,
+   "end": 63.03
+  },
+  {
+   "n": 13,
+   "speaker": "Elif",
+   "en": "Aldım. Ama bir sorun var.",
+   "ar": "أخذت. لكن هناك مشكلة.",
+   "start": 63.38,
+   "end": 65.98
+  },
+  {
+   "n": 14,
+   "speaker": "Kerem",
+   "en": "Ne sorunu?",
+   "ar": "أي مشكلة؟",
+   "start": 66.33,
+   "end": 67.73
+  },
+  {
+   "n": 15,
+   "speaker": "Elif",
+   "en": "Yalnız gidiyorum. Kimse gelmiyor.",
+   "ar": "أنا ذاهبة وحدي. لا أحد يأتي.",
+   "start": 68.08,
+   "end": 70.96
+  },
+  {
+   "n": 16,
+   "speaker": "Kerem",
+   "en": "Çocuklar?",
+   "ar": "والأطفال؟",
+   "start": 71.31,
+   "end": 72.47
+  },
+  {
+   "n": 17,
+   "speaker": "Elif",
+   "en": "Annemde kalacaklar. On gün orada olacaklar.",
+   "ar": "سيبقون عند أمي. سيكونون هناك عشرة أيام.",
+   "start": 72.82,
+   "end": 76.74
+  },
+  {
+   "n": 18,
+   "speaker": "Kerem",
+   "en": "Yani ilk kez tek başına tatile gidiyorsun.",
+   "ar": "أي أنك تسافرين وحدك في عطلة لأول مرة.",
+   "start": 77.09,
+   "end": 80.05
+  },
+  {
+   "n": 19,
+   "speaker": "Elif",
+   "en": "İlk kez. Ve biraz korkuyorum.",
+   "ar": "لأول مرة. وأنا خائفة قليلاً.",
+   "start": 80.4,
+   "end": 83.44
+  },
+  {
+   "n": 20,
+   "speaker": "Kerem",
+   "en": "Neden?",
+   "ar": "لماذا؟",
+   "start": 83.79,
+   "end": 84.83
+  },
+  {
+   "n": 21,
+   "speaker": "Elif",
+   "en": "Yalnız kalınca ne yapacağımı bilmiyorum.",
+   "ar": "حين أبقى وحدي لا أعرف ماذا أفعل.",
+   "start": 85.18,
+   "end": 88.1
+  },
+  {
+   "n": 22,
+   "speaker": "Kerem",
+   "en": "Hiç yalnız kalmadın mı?",
+   "ar": "ألم تبقي وحدك أبداً؟",
+   "start": 88.45,
+   "end": 90.45
+  },
+  {
+   "n": 23,
+   "speaker": "Elif",
+   "en": "Bu kadar uzun süre kalmadım.",
+   "ar": "لم أبقَ هذه المدة الطويلة.",
+   "start": 90.8,
+   "end": 93.48
+  },
+  {
+   "n": 24,
+   "speaker": "Kerem",
+   "en": "Nereye gidiyorsun?",
+   "ar": "إلى أين تسافرين؟",
+   "start": 93.83,
+   "end": 95.35
+  },
+  {
+   "n": 25,
+   "speaker": "Elif",
+   "en": "Deniz kenarında küçük bir kasabaya.",
+   "ar": "إلى بلدة صغيرة على البحر.",
+   "start": 95.7,
+   "end": 99.22
+  },
+  {
+   "n": 26,
+   "speaker": "Kerem",
+   "en": "Kaç saat?",
+   "ar": "كم ساعة؟",
+   "start": 99.57,
+   "end": 100.93
+  },
+  {
+   "n": 27,
+   "speaker": "Elif",
+   "en": "Otobüsle beş saat.",
+   "ar": "خمس ساعات بالحافلة.",
+   "start": 101.28,
+   "end": 103.64
+  },
+  {
+   "n": 28,
+   "speaker": "Kerem",
+   "en": "Otel ayarladın mı?",
+   "ar": "هل رتّبتِ الفندق؟",
+   "start": 103.99,
+   "end": 105.55
+  },
+  {
+   "n": 29,
+   "speaker": "Elif",
+   "en": "Ayarladım. Küçük bir pansiyon.",
+   "ar": "رتّبت. نُزل صغير.",
+   "start": 105.9,
+   "end": 108.5
+  },
+  {
+   "n": 30,
+   "speaker": "Kerem",
+   "en": "Kahvaltı var mı?",
+   "ar": "هل هناك فطور؟",
+   "start": 108.85,
+   "end": 110.61
+  },
+  {
+   "n": 31,
+   "speaker": "Elif",
+   "en": "Var. Ve deniz manzaralı bir oda istedim.",
+   "ar": "نعم. وطلبت غرفة تطل على البحر.",
+   "start": 110.96,
+   "end": 114.28
+  },
+  {
+   "n": 32,
+   "speaker": "Kerem",
+   "en": "Bak, plan iyi.",
+   "ar": "انظري، الخطة جيدة.",
+   "start": 114.63,
+   "end": 116.27
+  },
+  {
+   "n": 33,
+   "speaker": "Elif",
+   "en": "Plan iyi ama ben iyi değilim.",
+   "ar": "الخطة جيدة لكنني لست بخير.",
+   "start": 116.62,
+   "end": 119.78
+  },
+  {
+   "n": 34,
+   "speaker": "Kerem",
+   "en": "Heyecan bu. Korku değil.",
+   "ar": "هذا توتر. ليس خوفاً.",
+   "start": 120.13,
+   "end": 122.25
+  },
+  {
+   "n": 35,
+   "speaker": "Elif",
+   "en": "İkisi çok benziyor.",
+   "ar": "الاثنان متشابهان جداً.",
+   "start": 122.6,
+   "end": 124.84
+  },
+  {
+   "n": 36,
+   "speaker": "Kerem",
+   "en": "Benziyor. Ama heyecan güzeldir.",
+   "ar": "متشابهان. لكن التوتر جميل.",
+   "start": 125.19,
+   "end": 128.03
+  },
+  {
+   "n": 37,
+   "speaker": "Elif",
+   "en": "Umarım haklısındır.",
+   "ar": "أتمنى أن تكون محقاً.",
+   "start": 128.38,
+   "end": 130.14
+  },
+  {
+   "n": 38,
+   "speaker": "Elif",
+   "en": "Birinci bölümün önemli cümleleri.",
+   "ar": "الجمل المهمة في الجزء الأولى.",
+   "start": 131.14,
+   "end": 133.9
+  },
+  {
+   "n": 39,
+   "speaker": "Elif",
+   "en": "Elif üç gün izin aldı.",
+   "ar": "أخذت إليف ثلاثة أيام إجازة.",
+   "start": 134.25,
+   "end": 137.05
+  },
+  {
+   "n": 40,
+   "speaker": "Elif",
+   "en": "Bir daha: Elif üç gün izin aldı.",
+   "ar": "مرة أخرى: أخذت إليف ثلاثة أيام إجازة.",
+   "start": 137.4,
+   "end": 141.08
+  },
+  {
+   "n": 41,
+   "speaker": "Elif",
+   "en": "Çocuklar annesinde kalacak.",
+   "ar": "سيبقى الأطفال عند أمها.",
+   "start": 141.43,
+   "end": 143.75
+  },
+  {
+   "n": 42,
+   "speaker": "Elif",
+   "en": "Bir daha: Çocuklar annesinde kalacak.",
+   "ar": "مرة أخرى: سيبقى الأطفال عند أمها.",
+   "start": 144.1,
+   "end": 148.1
+  },
+  {
+   "n": 43,
+   "speaker": "Elif",
+   "en": "İlk kez tek başına tatile gidiyor.",
+   "ar": "تسافر وحدها في عطلة لأول مرة.",
+   "start": 148.45,
+   "end": 151.53
+  },
+  {
+   "n": 44,
+   "speaker": "Elif",
+   "en": "Bir daha: İlk kez tek başına tatile gidiyor.",
+   "ar": "مرة أخرى: تسافر وحدها في عطلة لأول مرة.",
+   "start": 151.88,
+   "end": 156.16
+  },
+  {
+   "n": 45,
+   "speaker": "Elif",
+   "en": "Deniz kenarında küçük bir kasabaya gidiyor.",
+   "ar": "تسافر إلى بلدة صغيرة على البحر.",
+   "start": 156.51,
+   "end": 160.31
+  },
+  {
+   "n": 46,
+   "speaker": "Elif",
+   "en": "Bir daha: Deniz kenarında küçük bir kasabaya gidiyor.",
+   "ar": "مرة أخرى: تسافر إلى بلدة صغيرة على البحر.",
+   "start": 160.66,
+   "end": 166.1
+  },
+  {
+   "n": 47,
+   "speaker": "Elif",
+   "en": "Otobüs beş saat sürüyor.",
+   "ar": "الحافلة تستغرق خمس ساعات.",
+   "start": 166.45,
+   "end": 168.61
+  },
+  {
+   "n": 48,
+   "speaker": "Elif",
+   "en": "Bir daha: Otobüs beş saat sürüyor.",
+   "ar": "مرة أخرى: الحافلة تستغرق خمس ساعات.",
+   "start": 168.96,
+   "end": 172.6
+  },
+  {
+   "n": 49,
+   "speaker": "Elif",
+   "en": "Küçük bir pansiyonda kalacak.",
+   "ar": "ستقيم في نُزل صغير.",
+   "start": 172.95,
+   "end": 175.19
+  },
+  {
+   "n": 50,
+   "speaker": "Elif",
+   "en": "Bir daha: Küçük bir pansiyonda kalacak.",
+   "ar": "مرة أخرى: ستقيم في نُزل صغير.",
+   "start": 175.54,
+   "end": 179.66
+  },
+  {
+   "n": 51,
+   "speaker": "Elif",
+   "en": "Ikinci bölüm: yolculuk.",
+   "ar": "الجزء الثانية: الرحلة.",
+   "start": 180.66,
+   "end": 183.02
+  },
+  {
+   "n": 52,
+   "speaker": "Kerem",
+   "en": "Otobüse bindin mi?",
+   "ar": "هل ركبتِ الحافلة؟",
+   "start": 183.37,
+   "end": 185.17
+  },
+  {
+   "n": 53,
+   "speaker": "Elif",
+   "en": "Bindim. Pencere kenarındayım.",
+   "ar": "ركبت. أنا بجانب النافذة.",
+   "start": 185.52,
+   "end": 187.84
+  },
+  {
+   "n": 54,
+   "speaker": "Kerem",
+   "en": "Yanında kim var?",
+   "ar": "من بجانبك؟",
+   "start": 188.19,
+   "end": 190.23
+  },
+  {
+   "n": 55,
+   "speaker": "Elif",
+   "en": "Yaşlı bir teyze. Adı Meral.",
+   "ar": "حاجة مسنّة. اسمها ميرال.",
+   "start": 190.58,
+   "end": 193.5
+  },
+  {
+   "n": 56,
+   "speaker": "Kerem",
+   "en": "Konuştunuz mu?",
+   "ar": "هل تحدثتما؟",
+   "start": 193.85,
+   "end": 195.21
+  },
+  {
+   "n": 57,
+   "speaker": "Elif",
+   "en": "Konuştuk. O da aynı kasabaya gidiyor.",
+   "ar": "تحدثنا. هي أيضاً ذاهبة إلى البلدة نفسها.",
+   "start": 195.56,
+   "end": 198.88
+  },
+  {
+   "n": 58,
+   "speaker": "Kerem",
+   "en": "Ne tesadüf!",
+   "ar": "يا لها من مصادفة!",
+   "start": 199.23,
+   "end": 200.75
+  },
+  {
+   "n": 59,
+   "speaker": "Elif",
+   "en": "Her yaz oraya gidiyormuş.",
+   "ar": "قالت إنها تذهب كل صيف.",
+   "start": 201.1,
+   "end": 203.74
+  },
+  {
+   "n": 60,
+   "speaker": "Kerem",
+   "en": "Sana bir şeyler anlattı mı?",
+   "ar": "هل حكَت لك أشياء؟",
+   "start": 204.09,
+   "end": 206.09
+  },
+  {
+   "n": 61,
+   "speaker": "Elif",
+   "en": "Anlattı. Kasabadaki en iyi balıkçıyı söyledi.",
+   "ar": "حكَت. أخبرتني عن أفضل صياد سمك في البلدة.",
+   "start": 206.44,
+   "end": 210.48
+  },
+  {
+   "n": 62,
+   "speaker": "Kerem",
+   "en": "Bu çok işine yarar.",
+   "ar": "هذا مفيد جداً لك.",
+   "start": 210.83,
+   "end": 212.55
+  },
+  {
+   "n": 63,
+   "speaker": "Elif",
+   "en": "Bir de otelin yerini tarif etti.",
+   "ar": "ووصفت لي مكان الفندق أيضاً.",
+   "start": 212.9,
+   "end": 215.3
+  },
+  {
+   "n": 64,
+   "speaker": "Kerem",
+   "en": "Yolculuk nasıl geçiyor?",
+   "ar": "كيف تمضي الرحلة؟",
+   "start": 215.65,
+   "end": 217.41
+  },
+  {
+   "n": 65,
+   "speaker": "Elif",
+   "en": "Güzel. Manzara dağlar ve deniz.",
+   "ar": "جميلة. المنظر جبال وبحر.",
+   "start": 217.76,
+   "end": 222.36
+  },
+  {
+   "n": 66,
+   "speaker": "Kerem",
+   "en": "Yoruldun mu?",
+   "ar": "هل تعبتِ؟",
+   "start": 222.71,
+   "end": 224.07
+  },
+  {
+   "n": 67,
+   "speaker": "Elif",
+   "en": "Biraz. Ama uyumadım, manzaraya baktım.",
+   "ar": "قليلاً. لكنني لم أنم، نظرت إلى المنظر.",
+   "start": 224.42,
+   "end": 227.74
+  },
+  {
+   "n": 68,
+   "speaker": "Kerem",
+   "en": "Kasabaya vardın mı?",
+   "ar": "هل وصلتِ إلى البلدة؟",
+   "start": 228.09,
+   "end": 229.85
+  },
+  {
+   "n": 69,
+   "speaker": "Elif",
+   "en": "Vardım. Otobüsten indim ve Meral teyzeyle vedalaştım.",
+   "ar": "وصلت. نزلت من الحافلة وودّعت الحاجة ميرال.",
+   "start": 230.2,
+   "end": 235.52
+  },
+  {
+   "n": 70,
+   "speaker": "Kerem",
+   "en": "Pansiyonu buldun mu?",
+   "ar": "وهل وجدتِ النُزل؟",
+   "start": 235.87,
+   "end": 237.47
+  },
+  {
+   "n": 71,
+   "speaker": "Elif",
+   "en": "Buldum. Denizin hemen yanında.",
+   "ar": "وجدته. بجانب البحر تماماً.",
+   "start": 237.82,
+   "end": 240.9
+  },
+  {
+   "n": 72,
+   "speaker": "Kerem",
+   "en": "Oda nasıl?",
+   "ar": "كيف الغرفة؟",
+   "start": 241.25,
+   "end": 242.73
+  },
+  {
+   "n": 73,
+   "speaker": "Elif",
+   "en": "Küçük ama temiz. Ve pencereden deniz görünüyor.",
+   "ar": "صغيرة لكنها نظيفة. ومن النافذة يظهر البحر.",
+   "start": 243.08,
+   "end": 247.24
+  },
+  {
+   "n": 74,
+   "speaker": "Kerem",
+   "en": "Ses nasıl? Dalga sesi var mı?",
+   "ar": "وكيف الصوت؟ هل هناك صوت أمواج؟",
+   "start": 247.59,
+   "end": 250.47
+  },
+  {
+   "n": 75,
+   "speaker": "Elif",
+   "en": "Var. Bütün gece dalga sesi.",
+   "ar": "نعم. صوت الأمواج طوال الليل.",
+   "start": 250.82,
+   "end": 253.82
+  },
+  {
+   "n": 76,
+   "speaker": "Kerem",
+   "en": "Bu çok güzel.",
+   "ar": "هذا جميل جداً.",
+   "start": 254.17,
+   "end": 255.73
+  },
+  {
+   "n": 77,
+   "speaker": "Elif",
+   "en": "Evet. Ama ilk gece biraz garip hissettim.",
+   "ar": "نعم. لكنني في الليلة الأولى شعرت بشيء غريب.",
+   "start": 256.08,
+   "end": 259.52
+  },
+  {
+   "n": 78,
+   "speaker": "Elif",
+   "en": "Ikinci bölümün önemli cümleleri.",
+   "ar": "الجمل المهمة في الجزء الثانية.",
+   "start": 260.52,
+   "end": 263.44
+  },
+  {
+   "n": 79,
+   "speaker": "Elif",
+   "en": "Otobüste yaşlı bir teyze yanına oturdu.",
+   "ar": "جلست حاجة مسنّة بجانبها في الحافلة.",
+   "start": 263.79,
+   "end": 267.15
+  },
+  {
+   "n": 80,
+   "speaker": "Elif",
+   "en": "Bir daha: Otobüste yaşlı bir teyze yanına oturdu.",
+   "ar": "مرة أخرى: جلست حاجة مسنّة بجانبها في الحافلة.",
+   "start": 267.5,
+   "end": 272.66
+  },
+  {
+   "n": 81,
+   "speaker": "Elif",
+   "en": "Teyzenin adı Meral'di.",
+   "ar": "كان اسم الحاجة ميرال.",
+   "start": 273.01,
+   "end": 275.25
+  },
+  {
+   "n": 82,
+   "speaker": "Elif",
+   "en": "Bir daha: Teyzenin adı Meral'di.",
+   "ar": "مرة أخرى: كان اسم الحاجة ميرال.",
+   "start": 275.6,
+   "end": 279.6
+  },
+  {
+   "n": 83,
+   "speaker": "Elif",
+   "en": "O da aynı kasabaya gidiyordu.",
+   "ar": "كانت هي أيضاً ذاهبة إلى البلدة نفسها.",
+   "start": 279.95,
+   "end": 282.79
+  },
+  {
+   "n": 84,
+   "speaker": "Elif",
+   "en": "Bir daha: O da aynı kasabaya gidiyordu.",
+   "ar": "مرة أخرى: كانت هي أيضاً ذاهبة إلى البلدة نفسها.",
+   "start": 283.14,
+   "end": 287.42
+  },
+  {
+   "n": 85,
+   "speaker": "Elif",
+   "en": "Manzara dağlar ve denizdi.",
+   "ar": "كان المنظر جبالاً وبحراً.",
+   "start": 287.77,
+   "end": 290.69
+  },
+  {
+   "n": 86,
+   "speaker": "Elif",
+   "en": "Bir daha: Manzara dağlar ve denizdi.",
+   "ar": "مرة أخرى: كان المنظر جبالاً وبحراً.",
+   "start": 291.04,
+   "end": 295.68
+  },
+  {
+   "n": 87,
+   "speaker": "Elif",
+   "en": "Pansiyon denizin hemen yanında.",
+   "ar": "النُزل بجانب البحر تماماً.",
+   "start": 296.03,
+   "end": 299.07
+  },
+  {
+   "n": 88,
+   "speaker": "Elif",
+   "en": "Bir daha: Pansiyon denizin hemen yanında.",
+   "ar": "مرة أخرى: النُزل بجانب البحر تماماً.",
+   "start": 299.42,
+   "end": 303.9
+  },
+  {
+   "n": 89,
+   "speaker": "Elif",
+   "en": "Odanın penceresinden deniz görünüyor.",
+   "ar": "من نافذة الغرفة يظهر البحر.",
+   "start": 304.25,
+   "end": 307.41
+  },
+  {
+   "n": 90,
+   "speaker": "Elif",
+   "en": "Bir daha: Odanın penceresinden deniz görünüyor.",
+   "ar": "مرة أخرى: من نافذة الغرفة يظهر البحر.",
+   "start": 307.76,
+   "end": 312.6
+  },
+  {
+   "n": 91,
+   "speaker": "Elif",
+   "en": "Üçüncü bölüm: yalnızlık.",
+   "ar": "الجزء الثالثة: الوحدة.",
+   "start": 313.6,
+   "end": 316.2
+  },
+  {
+   "n": 92,
+   "speaker": "Kerem",
+   "en": "Neden garip hissettin?",
+   "ar": "لماذا شعرتِ بشيء غريب؟",
+   "start": 316.55,
+   "end": 318.47
+  },
+  {
+   "n": 93,
+   "speaker": "Elif",
+   "en": "Kimse yoktu. Ne çocuklar ne sen.",
+   "ar": "لم يكن أحد. لا الأطفال ولا أنت.",
+   "start": 318.82,
+   "end": 322.5
+  },
+  {
+   "n": 94,
+   "speaker": "Kerem",
+   "en": "Yalnızlık ağır mı geldi?",
+   "ar": "هل أثقلتك الوحدة؟",
+   "start": 322.85,
+   "end": 324.93
+  },
+  {
+   "n": 95,
+   "speaker": "Elif",
+   "en": "İlk akşam evet. Ağladım.",
+   "ar": "في المساء الأول نعم. بكيت.",
+   "start": 325.28,
+   "end": 328.64
+  },
+  {
+   "n": 96,
+   "speaker": "Kerem",
+   "en": "Ağladın mı?",
+   "ar": "بكيتِ؟",
+   "start": 328.99,
+   "end": 330.31
+  },
+  {
+   "n": 97,
+   "speaker": "Elif",
+   "en": "Biraz. Sonra kendime kızdım.",
+   "ar": "قليلاً. ثم غضبت على نفسي.",
+   "start": 330.66,
+   "end": 333.5
+  },
+  {
+   "n": 98,
+   "speaker": "Kerem",
+   "en": "Neden kızdın?",
+   "ar": "لماذا غضبتِ؟",
+   "start": 333.85,
+   "end": 335.21
+  },
+  {
+   "n": 99,
+   "speaker": "Elif",
+   "en": "«Bu kadar para verdim, üzülmek için değil» dedim.",
+   "ar": "قلت: «دفعت كل هذا المال، لا لأحزن».",
+   "start": 335.56,
+   "end": 339.4
+  },
+  {
+   "n": 100,
+   "speaker": "Kerem",
+   "en": "Ve sonra?",
+   "ar": "وبعد؟",
+   "start": 339.75,
+   "end": 340.95
+  },
+  {
+   "n": 101,
+   "speaker": "Elif",
+   "en": "Sonra dışarı çıktım ve denize gittim.",
+   "ar": "ثم خرجت وذهبت إلى البحر.",
+   "start": 341.3,
+   "end": 344.46
+  },
+  {
+   "n": 102,
+   "speaker": "Kerem",
+   "en": "Nasıldı?",
+   "ar": "وكيف كان؟",
+   "start": 344.81,
+   "end": 345.89
+  },
+  {
+   "n": 103,
+   "speaker": "Elif",
+   "en": "Çok güzeldi. Su ılıktı, hava temizdi.",
+   "ar": "كان جميلاً جداً. الماء دافئ، والهواء نظيف.",
+   "start": 346.24,
+   "end": 350.44
+  },
+  {
+   "n": 104,
+   "speaker": "Kerem",
+   "en": "Yüzdün mü?",
+   "ar": "هل سبحتِ؟",
+   "start": 350.79,
+   "end": 351.91
+  },
+  {
+   "n": 105,
+   "speaker": "Elif",
+   "en": "Yüzdüm. Yirmi yıl sonra ilk kez.",
+   "ar": "سبحت. لأول مرة بعد عشرين سنة.",
+   "start": 352.26,
+   "end": 355.66
+  },
+  {
+   "n": 106,
+   "speaker": "Kerem",
+   "en": "Yirmi yıl mı?",
+   "ar": "عشرين سنة؟",
+   "start": 356.01,
+   "end": 357.45
+  },
+  {
+   "n": 107,
+   "speaker": "Elif",
+   "en": "Çocuklarla hep kıyıda oturuyordum.",
+   "ar": "مع الأطفال كنت أجلس دائماً على الشاطئ.",
+   "start": 357.8,
+   "end": 361.04
+  },
+  {
+   "n": 108,
+   "speaker": "Kerem",
+   "en": "Bu büyük bir şey.",
+   "ar": "هذا شيء كبير.",
+   "start": 361.39,
+   "end": 363.35
+  },
+  {
+   "n": 109,
+   "speaker": "Elif",
+   "en": "Ertesi gün balıkçıya gittim.",
+   "ar": "في اليوم التالي ذهبت إلى الصياد.",
+   "start": 363.7,
+   "end": 366.1
+  },
+  {
+   "n": 110,
+   "speaker": "Kerem",
+   "en": "Meral teyzenin söylediği balıkçıya mı?",
+   "ar": "إلى الصياد الذي ذكرته الحاجة ميرال؟",
+   "start": 366.45,
+   "end": 369.21
+  },
+  {
+   "n": 111,
+   "speaker": "Elif",
+   "en": "Aynısına. Bana taze balık verdi.",
+   "ar": "نفسه. أعطاني سمكاً طازجاً.",
+   "start": 369.56,
+   "end": 372.8
+  },
+  {
+   "n": 112,
+   "speaker": "Kerem",
+   "en": "Ve sen ne yaptın?",
+   "ar": "وماذا فعلتِ؟",
+   "start": 373.15,
+   "end": 374.71
+  },
+  {
+   "n": 113,
+   "speaker": "Elif",
+   "en": "Bir lokantada pişirttim. Tek başıma yedim.",
+   "ar": "طلبت طهيه في مطعم. وأكلته وحدي.",
+   "start": 375.06,
+   "end": 378.38
+  },
+  {
+   "n": 114,
+   "speaker": "Kerem",
+   "en": "Zor oldu mu?",
+   "ar": "هل كان صعباً؟",
+   "start": 378.73,
+   "end": 379.97
+  },
+  {
+   "n": 115,
+   "speaker": "Elif",
+   "en": "İlk dakikalarda evet. Sonra alıştım.",
+   "ar": "في الدقائق الأولى نعم. ثم تعوّدت.",
+   "start": 380.32,
+   "end": 383.44
+  },
+  {
+   "n": 116,
+   "speaker": "Kerem",
+   "en": "Ve şimdi?",
+   "ar": "والآن؟",
+   "start": 383.79,
+   "end": 385.03
+  },
+  {
+   "n": 117,
+   "speaker": "Elif",
+   "en": "Şimdi iyi ki gelmişim diyorum.",
+   "ar": "الآن أقول: من حسن الحظ أنني أتيت.",
+   "start": 385.38,
+   "end": 388.06
+  },
+  {
+   "n": 118,
+   "speaker": "Kerem",
+   "en": "Gördün mü?",
+   "ar": "أرأيتِ؟",
+   "start": 388.41,
+   "end": 389.69
+  },
+  {
+   "n": 119,
+   "speaker": "Elif",
+   "en": "Gördüm. Yalnızlık korkutucu değilmiş.",
+   "ar": "رأيت. الوحدة لم تكن مخيفة.",
+   "start": 390.04,
+   "end": 393.4
+  },
+  {
+   "n": 120,
+   "speaker": "Kerem",
+   "en": "Sadece ilk akşam korkutucu.",
+   "ar": "مخيفة في المساء الأول فقط.",
+   "start": 393.75,
+   "end": 396.23
+  },
+  {
+   "n": 121,
+   "speaker": "Elif",
+   "en": "Aynen öyle.",
+   "ar": "بالضبط.",
+   "start": 396.58,
+   "end": 398.14
+  },
+  {
+   "n": 122,
+   "speaker": "Elif",
+   "en": "Üçüncü bölümün önemli cümleleri.",
+   "ar": "الجمل المهمة في الجزء الثالثة.",
+   "start": 399.14,
+   "end": 402.22
+  },
+  {
+   "n": 123,
+   "speaker": "Elif",
+   "en": "İlk akşam ağladı.",
+   "ar": "بكت في المساء الأول.",
+   "start": 402.57,
+   "end": 404.57
+  },
+  {
+   "n": 124,
+   "speaker": "Elif",
+   "en": "Bir daha: İlk akşam ağladı.",
+   "ar": "مرة أخرى: بكت في المساء الأول.",
+   "start": 404.92,
+   "end": 408.64
+  },
+  {
+   "n": 125,
+   "speaker": "Elif",
+   "en": "Sonra kendine kızdı.",
+   "ar": "ثم غضبت على نفسها.",
+   "start": 408.99,
+   "end": 410.99
+  },
+  {
+   "n": 126,
+   "speaker": "Elif",
+   "en": "Bir daha: Sonra kendine kızdı.",
+   "ar": "مرة أخرى: ثم غضبت على نفسها.",
+   "start": 411.34,
+   "end": 414.42
+  },
+  {
+   "n": 127,
+   "speaker": "Elif",
+   "en": "Denize gitti ve yüzdü.",
+   "ar": "ذهبت إلى البحر وسبحت.",
+   "start": 414.77,
+   "end": 417.29
+  },
+  {
+   "n": 128,
+   "speaker": "Elif",
+   "en": "Bir daha: Denize gitti ve yüzdü.",
+   "ar": "مرة أخرى: ذهبت إلى البحر وسبحت.",
+   "start": 417.64,
+   "end": 421.32
+  },
+  {
+   "n": 129,
+   "speaker": "Elif",
+   "en": "Yirmi yıl sonra ilk kez yüzdü.",
+   "ar": "سبحت لأول مرة بعد عشرين سنة.",
+   "start": 421.67,
+   "end": 424.39
+  },
+  {
+   "n": 130,
+   "speaker": "Elif",
+   "en": "Bir daha: Yirmi yıl sonra ilk kez yüzdü.",
+   "ar": "مرة أخرى: سبحت لأول مرة بعد عشرين سنة.",
+   "start": 424.74,
+   "end": 429.54
+  },
+  {
+   "n": 131,
+   "speaker": "Elif",
+   "en": "Balıkçıdan taze balık aldı.",
+   "ar": "أخذت سمكاً طازجاً من الصياد.",
+   "start": 429.89,
+   "end": 432.53
+  },
+  {
+   "n": 132,
+   "speaker": "Elif",
+   "en": "Bir daha: Balıkçıdan taze balık aldı.",
+   "ar": "مرة أخرى: أخذت سمكاً طازجاً من الصياد.",
+   "start": 432.88,
+   "end": 436.96
+  },
+  {
+   "n": 133,
+   "speaker": "Elif",
+   "en": "Şimdi «iyi ki gelmişim» diyor.",
+   "ar": "الآن تقول: «من حسن الحظ أنني أتيت».",
+   "start": 437.31,
+   "end": 440.19
+  },
+  {
+   "n": 134,
+   "speaker": "Elif",
+   "en": "Bir daha: Şimdi «iyi ki gelmişim» diyor.",
+   "ar": "مرة أخرى: الآن تقول: «من حسن الحظ أنني أتيت».",
+   "start": 440.54,
+   "end": 444.26
+  },
+  {
+   "n": 135,
+   "speaker": "Elif",
+   "en": "Yeni kelimeler.",
+   "ar": "كلمات جديدة.",
+   "start": 445.26,
+   "end": 446.86
+  },
+  {
+   "n": 136,
+   "speaker": "Elif",
+   "en": "tatil: işten uzak günler.",
+   "ar": "العطلة: أيام بعيدة عن العمل.",
+   "start": 447.21,
+   "end": 450.53
+  },
+  {
+   "n": 137,
+   "speaker": "Elif",
+   "en": "pansiyon: küçük otel.",
+   "ar": "النُزل: فندق صغير.",
+   "start": 450.88,
+   "end": 453.24
+  },
+  {
+   "n": 138,
+   "speaker": "Elif",
+   "en": "manzara: gördüğünüz yer.",
+   "ar": "المنظر: ما تراه من مكان.",
+   "start": 453.59,
+   "end": 456.27
+  },
+  {
+   "n": 139,
+   "speaker": "Elif",
+   "en": "dalga: denizin sesi ve hareketi.",
+   "ar": "الموج: صوت البحر وحركته.",
+   "start": 456.62,
+   "end": 460.7
+  },
+  {
+   "n": 140,
+   "speaker": "Elif",
+   "en": "yalnız: tek başına.",
+   "ar": "وحيد: بمفرده.",
+   "start": 461.05,
+   "end": 463.61
+  },
+  {
+   "n": 141,
+   "speaker": "Elif",
+   "en": "ılık: çok sıcak değil, çok soğuk değil.",
+   "ar": "دافئ: ليس حاراً ولا بارداً.",
+   "start": 463.96,
+   "end": 467.88
+  },
+  {
+   "n": 142,
+   "speaker": "Elif",
+   "en": "taze: yeni, bayat olmayan.",
+   "ar": "طازج: جديد غير قديم.",
+   "start": 468.23,
+   "end": 471.95
+  },
+  {
+   "n": 143,
+   "speaker": "Elif",
+   "en": "vedalaşmak: «hoşça kal» demek.",
+   "ar": "التوديع: أن تقول «إلى اللقاء».",
+   "start": 472.3,
+   "end": 475.38
+  },
+  {
+   "n": 144,
+   "speaker": "Elif",
+   "en": "Şimdi on cümle. Ben söylüyorum, siz tekrar edin.",
+   "ar": "الآن عشر جمل. أنا أقول، وأنتم تكرّرون.",
+   "start": 476.38,
+   "end": 480.78
+  },
+  {
+   "n": 145,
+   "speaker": "Elif",
+   "en": "Tekrar edin: Elif ilk kez tek başına tatile gitti.",
+   "ar": "كرّروا: سافرت إليف وحدها في عطلة لأول مرة.",
+   "start": 484.78,
+   "end": 490.02
+  },
+  {
+   "n": 146,
+   "speaker": "Elif",
+   "en": "Tekrar edin: Otobüs beş saat sürdü.",
+   "ar": "كرّروا: استغرقت الحافلة خمس ساعات.",
+   "start": 494.02,
+   "end": 498.06
+  },
+  {
+   "n": 147,
+   "speaker": "Elif",
+   "en": "Tekrar edin: Yanında Meral adında bir teyze oturdu.",
+   "ar": "كرّروا: جلست بجانبها حاجة اسمها ميرال.",
+   "start": 502.06,
+   "end": 507.94
+  },
+  {
+   "n": 148,
+   "speaker": "Elif",
+   "en": "Tekrar edin: Pansiyon denizin hemen yanındaydı.",
+   "ar": "كرّروا: كان النُزل بجانب البحر تماماً.",
+   "start": 511.94,
+   "end": 516.42
+  },
+  {
+   "n": 149,
+   "speaker": "Elif",
+   "en": "Tekrar edin: İlk akşam ağladım.",
+   "ar": "كرّروا: بكيت في المساء الأول.",
+   "start": 520.42,
+   "end": 524.02
+  },
+  {
+   "n": 150,
+   "speaker": "Elif",
+   "en": "Tekrar edin: Sonra denize gittim ve yüzdüm.",
+   "ar": "كرّروا: ثم ذهبت إلى البحر وسبحت.",
+   "start": 528.02,
+   "end": 532.38
+  },
+  {
+   "n": 151,
+   "speaker": "Elif",
+   "en": "Tekrar edin: Yirmi yıl sonra ilk kez yüzdüm.",
+   "ar": "كرّروا: سبحت لأول مرة بعد عشرين سنة.",
+   "start": 536.38,
+   "end": 541.3
+  },
+  {
+   "n": 152,
+   "speaker": "Elif",
+   "en": "Tekrar edin: Balıkçıdan taze balık aldım.",
+   "ar": "كرّروا: أخذت سمكاً طازجاً من الصياد.",
+   "start": 545.3,
+   "end": 549.34
+  },
+  {
+   "n": 153,
+   "speaker": "Elif",
+   "en": "Tekrar edin: Tek başıma yemek yedim.",
+   "ar": "كرّروا: أكلت وحدي.",
+   "start": 553.34,
+   "end": 556.86
+  },
+  {
+   "n": 154,
+   "speaker": "Elif",
+   "en": "Tekrar edin: İyi ki gelmişim.",
+   "ar": "كرّروا: من حسن الحظ أنني أتيت.",
+   "start": 560.86,
+   "end": 563.62
+  },
+  {
+   "n": 155,
+   "speaker": "Elif",
+   "en": "Şimdi kısa sorular. Cevabı duyacaksınız.",
+   "ar": "الآن أسئلة قصيرة. وستسمعون الجواب.",
+   "start": 564.62,
+   "end": 568.62
+  },
+  {
+   "n": 156,
+   "speaker": "Elif",
+   "en": "Elif nereye gitti?",
+   "ar": "إلى أين سافرت إليف؟",
+   "start": 568.97,
+   "end": 570.89
+  },
+  {
+   "n": 157,
+   "speaker": "Elif",
+   "en": "Cevap: deniz kenarında bir kasabaya.",
+   "ar": "الجواب: إلى بلدة على البحر.",
+   "start": 571.24,
+   "end": 574.28
+  },
+  {
+   "n": 158,
+   "speaker": "Elif",
+   "en": "Kaç saat sürdü?",
+   "ar": "وكم استغرقت؟",
+   "start": 574.63,
+   "end": 576.47
+  },
+  {
+   "n": 159,
+   "speaker": "Elif",
+   "en": "Cevap: beş saat sürdü.",
+   "ar": "الجواب: استغرقت خمس ساعات.",
+   "start": 576.82,
+   "end": 579.42
+  },
+  {
+   "n": 160,
+   "speaker": "Elif",
+   "en": "İlk akşam ne yaptı?",
+   "ar": "وماذا فعلت في المساء الأول؟",
+   "start": 579.77,
+   "end": 582.01
+  },
+  {
+   "n": 161,
+   "speaker": "Elif",
+   "en": "Cevap: ağladı.",
+   "ar": "الجواب: بكت.",
+   "start": 582.36,
+   "end": 584.44
+  },
+  {
+   "n": 162,
+   "speaker": "Elif",
+   "en": "Sonra ne yaptı?",
+   "ar": "ثم ماذا فعلت؟",
+   "start": 584.79,
+   "end": 586.43
+  },
+  {
+   "n": 163,
+   "speaker": "Elif",
+   "en": "Cevap: denize gitti ve yüzdü.",
+   "ar": "الجواب: ذهبت إلى البحر وسبحت.",
+   "start": 586.78,
+   "end": 590.06
+  },
+  {
+   "n": 164,
+   "speaker": "Elif",
+   "en": "Şimdi ne düşünüyor?",
+   "ar": "وماذا تفكّر الآن؟",
+   "start": 590.41,
+   "end": 592.21
+  },
+  {
+   "n": 165,
+   "speaker": "Elif",
+   "en": "Cevap: «iyi ki gelmişim» diyor.",
+   "ar": "الجواب: تقول: «من حسن الحظ أنني أتيت».",
+   "start": 592.56,
+   "end": 596.16
+  },
+  {
+   "n": 166,
+   "speaker": "Elif",
+   "en": "Şimdi alıştırma zamanı.",
+   "ar": "الآن وقت التمرين.",
+   "start": 597.16,
+   "end": 599.28
+  },
+  {
+   "n": 167,
+   "speaker": "Elif",
+   "en": "Birinci alıştırma: bir yolculuğunuzu anlatın: nereye, kaç saat, kiminle. Şimdi sıra sizde.",
+   "ar": "التمرين الأول: احكوا رحلة لكم: إلى أين، وكم ساعة، ومع من. الآن دوركم.",
+   "start": 605.28,
+   "end": 614.88
+  },
+  {
+   "n": 168,
+   "speaker": "Elif",
+   "en": "İkinci alıştırma: bir otelde oda isterken ne söylersiniz? Söyleyin. Şimdi sıra sizde.",
+   "ar": "التمرين الثاني: ماذا تقولون عند طلب غرفة في فندق؟ قولوا ذلك. الآن دوركم.",
+   "start": 620.88,
+   "end": 628.68
+  },
+  {
+   "n": 169,
+   "speaker": "Elif",
+   "en": "Üçüncü alıştırma: yalnız kaldığınızda ne yaparsınız? Anlatın. Şimdi sıra sizde.",
+   "ar": "التمرين الثالث: ماذا تفعلون حين تبقون وحدكم؟ احكوا. الآن دوركم.",
+   "start": 634.68,
+   "end": 642.28
+  },
+  {
+   "n": 170,
+   "speaker": "Elif",
+   "en": "Dördüncü alıştırma: bu bölümü bir kez daha dinleyin, ama metne bakmayın.",
+   "ar": "التمرين الرابع: استمعوا إلى هذه الحلقة مرة أخرى، لكن دون النظر إلى النص.",
+   "start": 648.28,
+   "end": 654.2
+  },
+  {
+   "n": 171,
+   "speaker": "Elif",
+   "en": "Bugün «Tatile Yalnız» hikâyesini dinlediniz.",
+   "ar": "استمعتم اليوم إلى قصة «في عطلة وحدها».",
+   "start": 654.55,
+   "end": 658.35
+  },
+  {
+   "n": 172,
+   "speaker": "Elif",
+   "en": "Elif ilk akşam ağladı, ikinci gün yüzdü.",
+   "ar": "بكت إليف في المساء الأول، وسبحت في اليوم الثاني.",
+   "start": 658.7,
+   "end": 663.5
+  },
+  {
+   "n": 173,
+   "speaker": "Elif",
+   "en": "Yalnızlık ilk akşam ağırdır, sonra hafifler.",
+   "ar": "الوحدة ثقيلة في المساء الأول، ثم تخفّ.",
+   "start": 663.85,
+   "end": 667.89
+  },
+  {
+   "n": 174,
+   "speaker": "Elif",
+   "en": "Bugünün cümlelerini üç kez yüksek sesle söyleyin.",
+   "ar": "قولوا جمل اليوم ثلاث مرات بصوت عالٍ.",
+   "start": 668.24,
+   "end": 672.44
+  },
+  {
+   "n": 175,
+   "speaker": "Elif",
+   "en": "Gelecek bölümde Elif'in memleketinden bir arkadaşı çıkıp geliyor ve şehri geziyorlar.",
+   "ar": "في الحلقة القادمة تزورها صديقة من بلدها، ويتجوّلان في المدينة.",
+   "start": 672.79,
+   "end": 679.11
+  },
+  {
+   "n": 176,
+   "speaker": "Elif",
+   "en": "Bu podcast, günlük videolarınızla birlikte ilerliyor.",
+   "ar": "هذا البودكاست يسير مع فيديوهاتكم اليومية.",
+   "start": 679.46,
+   "end": 683.38
+  },
+  {
+   "n": 177,
+   "speaker": "Elif",
+   "en": "Her gün videonuzu izleyin, cümlelerinizi öğrenin ve yüksek sesle konuşun.",
+   "ar": "شاهدوا فيديوكل يوم، وتعلّموا جملكم، وتحدثوا بصوت عالٍ.",
+   "start": 683.73,
+   "end": 689.73
+  },
+  {
+   "n": 178,
+   "speaker": "Elif",
+   "en": "Adım adım, gün gün Türkçe konuşacaksınız.",
+   "ar": "خطوة بخطوة، ويوماً بعد يوم، ستتحدثون التركية.",
+   "start": 690.08,
+   "end": 694.0
+  },
+  {
+   "n": 179,
+   "speaker": "Elif",
+   "en": "«Türkçe Kolay»ı dinlediğiniz için teşekkür ederim, ikinci seviye.",
+   "ar": "شكراً لاستماعكم إلى «توركجه كولاي»، المستوى المبتدئ الثاني.",
+   "start": 694.35,
+   "end": 698.99
+  },
+  {
+   "n": 180,
+   "speaker": "Elif",
+   "en": "Alıştırmaya devam, gülümsemeye devam, yakında görüşürüz.",
+   "ar": "واصلوا التمرين، وواصلوا الابتسام، إلى اللقاء قريباً.",
+   "start": 699.34,
+   "end": 704.18
+  },
+  {
+   "n": 181,
+   "speaker": "Elif",
+   "en": "Son bir kez sloganımız: dinleyin, tekrarlayın, hatırlayın.",
+   "ar": "وللمرة الأخيرة شعارنا: استمعوا، وكرّروا، واحفظوا.",
+   "start": 704.53,
+   "end": 710.13
+  },
+  {
+   "n": 182,
+   "speaker": "Elif",
+   "en": "Dinleyin. Tekrarlayın. Hatırlayın.",
+   "ar": "استمعوا. كرّروا. احفظوا.",
+   "start": 710.48,
+   "end": 714.52
+  },
+  {
+   "n": 183,
+   "speaker": "Elif",
+   "en": "«Türkçe Kolay»da bir sonraki bölümde görüşürüz.",
+   "ar": "إلى الحلقة القادمة في «توركجه كولاي».",
+   "start": 714.87,
+   "end": 718.51
+  }
+ ],
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/turkish-podcasts-a2/main/ep18/lines/",
+  "ext": "mp3",
+  "count": 183,
+  "ver": "ef4dc6af",
+  "prefix": "tr-a2-ep18"
+ }
+}
