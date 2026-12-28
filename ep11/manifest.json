@@ -1,0 +1,41 @@
+{
+ "id": "tr-a2-ep11",
+ "order": 11,
+ "level": "A2",
+ "language": "tr",
+ "titleEn": "Görüşme",
+ "titleAr": "المقابلة",
+ "durationSeconds": 736.68,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 17280649,
+   "sha256": "19ea714408f034e8920f5df235a8359f13c203926fd053e842be3761d76c40b9"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 11978473,
+   "sha256": "148da95b55784cd286b7c20dc96ab15ff1da11d22a0429d97729722ef9ae6627"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 9723788,
+   "sha256": "2ee3c49e1121f3a92e5995dd54947d55758d65e48ac9a6461095012761b00606"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 186,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/turkish-podcasts-a2/main/ep11/lines/",
+  "ext": "mp3",
+  "count": 186,
+  "ver": "ba4b7e61",
+  "prefix": "tr-a2-ep11"
+ },
+ "arVtt": "ep11.ar.vtt",
+ "arVttBytes": 16559,
+ "arVttSha256": "78569c6a7a2c0d3a6902582fcd15208f99ae4094230746bac01bf302378eecb4",
+ "arabicLatinLines": []
+}
