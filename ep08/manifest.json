@@ -1,0 +1,41 @@
+{
+ "id": "tr-a2-ep08",
+ "order": 8,
+ "level": "A2",
+ "language": "tr",
+ "titleEn": "Kombi Bozuldu",
+ "titleAr": "التدفئة معطلة",
+ "durationSeconds": 753.07,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 17915693,
+   "sha256": "e9a965692bf3f76a535e591e3e5d9eafa0122ad4c67a4a137aa4dea93a8c0aec"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 12363753,
+   "sha256": "6a9413a69c7d61f03c10afa31511db17e33c0b39dedf5221766ef38f8b95de5d"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 9978931,
+   "sha256": "3c6b596e97d5a31d7985bec7024751f92d65d9645c1044afa36b4ece34f14479"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 191,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/turkish-podcasts-a2/main/ep08/lines/",
+  "ext": "mp3",
+  "count": 191,
+  "ver": "7fb20cdc",
+  "prefix": "tr-a2-ep08"
+ },
+ "arVtt": "ep08.ar.vtt",
+ "arVttBytes": 17463,
+ "arVttSha256": "6c3b5a291ed39faacff5ad739a37da7ee5a784bd6758c26ed3b187d5d57ddd42",
+ "arabicLatinLines": []
+}

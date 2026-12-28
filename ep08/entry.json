@@ -1,0 +1,1562 @@
+{
+ "id": "tr-a2-ep08",
+ "kind": "podcast",
+ "level": "A2",
+ "order": 8,
+ "titleEn": "Kombi Bozuldu",
+ "titleAr": "التدفئة معطلة",
+ "productionStatus": "ready",
+ "voiceRevision": "tr-aoede-charon-1",
+ "producerReleaseHold": false,
+ "releaseStatus": "preview_ready",
+ "holdReasons": [],
+ "durationSeconds": 753.07,
+ "renditions": [],
+ "missing": [
+  "quizzes"
+ ],
+ "sentences": [],
+ "quiz": [],
+ "quizAvailable": false,
+ "arVtt": null,
+ "mediaNeedsReverify": false,
+ "contentMissing": false,
+ "format": "dialogue",
+ "transcript": [
+  {
+   "n": 1,
+   "speaker": "Elif",
+   "en": "Herkese merhaba ve «Türkçe Kolay»a tekrar hoş geldiniz. Türkçeyi adım adım öğreten podcast.",
+   "ar": "مرحباً بعودتكم إلى «توركجه كولاي»، البودكاست الذي يعلّمكم التركية خطوة بخطوة.",
+   "start": 0.0,
+   "end": 7.36
+  },
+  {
+   "n": 2,
+   "speaker": "Elif",
+   "en": "Bu, ikinci seviye, sekizinci bölüm.",
+   "ar": "هذا هو المستوى المبتدئ الثاني، الحلقة الثامنة.",
+   "start": 7.71,
+   "end": 10.79
+  },
+  {
+   "n": 3,
+   "speaker": "Elif",
+   "en": "Bugün «Kombi Bozuldu» hikâyesini dinleyeceksiniz.",
+   "ar": "اليوم تستمعون إلى قصة «التدفئة معطلة».",
+   "start": 11.14,
+   "end": 15.02
+  },
+  {
+   "n": 4,
+   "speaker": "Elif",
+   "en": "Kışın ortasında Elif'in kombisi bozuluyor. Sıcak su yok, ev de soğuyor.",
+   "ar": "في وسط الشتاء يتعطّل سخّان إليف. لا ماء ساخن، والبيت يبرد.",
+   "start": 15.37,
+   "end": 20.85
+  },
+  {
+   "n": 5,
+   "speaker": "Elif",
+   "en": "Ev sahibini aramak, tamirci bulmak ve fiyat konuşmak gerekiyor.",
+   "ar": "يجب أن تتصل بصاحب البيت، وأن تجد مصلّحاً، وأن تتكلم في السعر.",
+   "start": 21.2,
+   "end": 26.2
+  },
+  {
+   "n": 6,
+   "speaker": "Elif",
+   "en": "Kış günü evde sorun çıkmak zor bir şeydir. Ama çözümü var.",
+   "ar": "ظهور مشكلة في البيت في يوم شتوي أمر صعب. لكن له حل.",
+   "start": 26.55,
+   "end": 31.19
+  },
+  {
+   "n": 7,
+   "speaker": "Elif",
+   "en": "Önce konuşmayı dinleyin, sonra bir daha dinleyin ve yüksek sesle tekrar edin.",
+   "ar": "استمعوا إلى المحادثة أولاً، ثم استمعوا مرة أخرى وكرّروا بصوت عالٍ.",
+   "start": 31.54,
+   "end": 37.62
+  },
+  {
+   "n": 8,
+   "speaker": "Elif",
+   "en": "Hikâye üç bölümden oluşuyor. Her bölümden sonra önemli cümleleri tekrar ediyorum.",
+   "ar": "تتكوّن القصة من ثلاثة أجزاء. بعد كل جزء أكرّر الجمل المهمة.",
+   "start": 37.97,
+   "end": 45.21
+  },
+  {
+   "n": 9,
+   "speaker": "Elif",
+   "en": "Sonunda on cümle tekrar ediyoruz ve siz yüksek sesle cevap veriyorsunuz.",
+   "ar": "وفي النهاية نراجع عشر جمل، وأنتم تجيبون بصوت عالٍ.",
+   "start": 45.56,
+   "end": 51.24
+  },
+  {
+   "n": 10,
+   "speaker": "Elif",
+   "en": "Hazır mısınız? Başlayalım.",
+   "ar": "هل أنتم مستعدون؟ لنبدأ.",
+   "start": 52.24,
+   "end": 54.56
+  },
+  {
+   "n": 11,
+   "speaker": "Elif",
+   "en": "Birinci bölüm: soğuk su.",
+   "ar": "الجزء الأولى: الماء البارد.",
+   "start": 55.56,
+   "end": 58.28
+  },
+  {
+   "n": 12,
+   "speaker": "Kerem",
+   "en": "Elif, yüzün bembeyaz. Ne oldu?",
+   "ar": "إليف، وجهك شاحب جداً. ماذا حدث؟",
+   "start": 58.63,
+   "end": 61.51
+  },
+  {
+   "n": 13,
+   "speaker": "Elif",
+   "en": "Kombi bozuldu. Sıcak su yok.",
+   "ar": "تعطّل السخّان. لا ماء ساخن.",
+   "start": 61.86,
+   "end": 64.54
+  },
+  {
+   "n": 14,
+   "speaker": "Kerem",
+   "en": "Ne zaman fark ettin?",
+   "ar": "متى انتبهتِ؟",
+   "start": 64.89,
+   "end": 66.49
+  },
+  {
+   "n": 15,
+   "speaker": "Elif",
+   "en": "Sabah duş almak istedim, su buz gibiydi.",
+   "ar": "أردت الاستحمام صباحاً، فكان الماء بارداً كالجليد.",
+   "start": 66.84,
+   "end": 70.44
+  },
+  {
+   "n": 16,
+   "speaker": "Kerem",
+   "en": "Ev de soğuk mu?",
+   "ar": "هل البيت بارد أيضاً؟",
+   "start": 70.79,
+   "end": 72.43
+  },
+  {
+   "n": 17,
+   "speaker": "Elif",
+   "en": "Çok soğuk. Çocuklar battaniyeyle oturuyor.",
+   "ar": "بارد جداً. الأطفال يجلسون بالأغطية.",
+   "start": 72.78,
+   "end": 76.06
+  },
+  {
+   "n": 18,
+   "speaker": "Kerem",
+   "en": "Hemen ev sahibini ara.",
+   "ar": "اتصلي بصاحب البيت فوراً.",
+   "start": 76.41,
+   "end": 78.53
+  },
+  {
+   "n": 19,
+   "speaker": "Elif",
+   "en": "Aradım. Ama açmadı.",
+   "ar": "اتصلت. لكنه لم يجب.",
+   "start": 78.88,
+   "end": 81.04
+  },
+  {
+   "n": 20,
+   "speaker": "Kerem",
+   "en": "Bir daha ara. Mesaj da at.",
+   "ar": "اتصلي مرة أخرى. وأرسلي رسالة أيضاً.",
+   "start": 81.39,
+   "end": 84.07
+  },
+  {
+   "n": 21,
+   "speaker": "Elif",
+   "en": "Mesaj attım: «Kombi bozuldu, sıcak su yok.»",
+   "ar": "أرسلت رسالة: «تعطّل السخّان، لا ماء ساخن».",
+   "start": 84.42,
+   "end": 87.82
+  },
+  {
+   "n": 22,
+   "speaker": "Kerem",
+   "en": "Cevap geldi mi?",
+   "ar": "هل وصل الجواب؟",
+   "start": 88.17,
+   "end": 89.61
+  },
+  {
+   "n": 23,
+   "speaker": "Elif",
+   "en": "Geldi. «Ben şehir dışındayım, siz tamirci çağırın» dedi.",
+   "ar": "وصل. قال: «أنا خارج المدينة، اتصلوا أنتم بمصلّح».",
+   "start": 89.96,
+   "end": 94.8
+  },
+  {
+   "n": 24,
+   "speaker": "Kerem",
+   "en": "Parayı kim ödeyecek?",
+   "ar": "ومن سيدفع المال؟",
+   "start": 95.15,
+   "end": 96.83
+  },
+  {
+   "n": 25,
+   "speaker": "Elif",
+   "en": "«Sonra konuşuruz» dedi.",
+   "ar": "قال: «سنتكلم بعدين».",
+   "start": 97.18,
+   "end": 99.42
+  },
+  {
+   "n": 26,
+   "speaker": "Kerem",
+   "en": "Bu iyi bir cevap değil. Yazılı olsun.",
+   "ar": "هذا ليس جواباً جيداً. ليكن مكتوباً.",
+   "start": 99.77,
+   "end": 103.05
+  },
+  {
+   "n": 27,
+   "speaker": "Elif",
+   "en": "Ne demek istiyorsun?",
+   "ar": "ماذا تعني؟",
+   "start": 103.4,
+   "end": 105.16
+  },
+  {
+   "n": 28,
+   "speaker": "Kerem",
+   "en": "Mesajda «masrafı siz ödeyeceksiniz, değil mi?» diye sor.",
+   "ar": "اسألي في الرسالة: «ستدفعون التكلفة، أليس كذلك؟».",
+   "start": 105.51,
+   "end": 109.95
+  },
+  {
+   "n": 29,
+   "speaker": "Elif",
+   "en": "Sordum. «Evet» dedi.",
+   "ar": "سألت. قال: «نعم».",
+   "start": 110.3,
+   "end": 112.46
+  },
+  {
+   "n": 30,
+   "speaker": "Kerem",
+   "en": "Tamam. Şimdi tamirci bulalım.",
+   "ar": "حسناً. الآن لنجد مصلّحاً.",
+   "start": 112.81,
+   "end": 115.41
+  },
+  {
+   "n": 31,
+   "speaker": "Elif",
+   "en": "Nereden bulacağım?",
+   "ar": "من أين أجد واحداً؟",
+   "start": 115.76,
+   "end": 117.32
+  },
+  {
+   "n": 32,
+   "speaker": "Kerem",
+   "en": "Komşuya sor. Belki bilir.",
+   "ar": "اسألي الجار. ربما يعرف.",
+   "start": 117.67,
+   "end": 119.79
+  },
+  {
+   "n": 33,
+   "speaker": "Elif",
+   "en": "Alt kattaki Ayşe teyzeye sordum.",
+   "ar": "سألت الحاجة عائشة في الطابق الأسفل.",
+   "start": 120.14,
+   "end": 122.86
+  },
+  {
+   "n": 34,
+   "speaker": "Kerem",
+   "en": "Ne dedi?",
+   "ar": "وماذا قالت؟",
+   "start": 123.21,
+   "end": 124.53
+  },
+  {
+   "n": 35,
+   "speaker": "Elif",
+   "en": "«Benim tamircim iyi» dedi ve numarayı verdi.",
+   "ar": "قالت: «مصلّحي جيد» وأعطتني الرقم.",
+   "start": 124.88,
+   "end": 129.28
+  },
+  {
+   "n": 36,
+   "speaker": "Kerem",
+   "en": "Hemen ara.",
+   "ar": "اتصلي فوراً.",
+   "start": 129.63,
+   "end": 131.11
+  },
+  {
+   "n": 37,
+   "speaker": "Elif",
+   "en": "Aradım. Yarın sabah gelebilirmiş.",
+   "ar": "اتصلت. قال إنه يمكنه القدوم صباح غد.",
+   "start": 131.46,
+   "end": 134.3
+  },
+  {
+   "n": 38,
+   "speaker": "Kerem",
+   "en": "Yarın sabaha kadar nasıl dayanacaksınız?",
+   "ar": "كيف ستصمدون حتى صباح غد؟",
+   "start": 134.65,
+   "end": 137.77
+  },
+  {
+   "n": 39,
+   "speaker": "Elif",
+   "en": "Elektrikli ısıtıcı var. Onu açacağım.",
+   "ar": "هناك مدفأة كهربائية. سأشغّلها.",
+   "start": 138.12,
+   "end": 141.24
+  },
+  {
+   "n": 40,
+   "speaker": "Kerem",
+   "en": "Bir de sıcak su için kettle var.",
+   "ar": "وهناك غلاّية للماء الساخن.",
+   "start": 141.59,
+   "end": 144.23
+  },
+  {
+   "n": 41,
+   "speaker": "Elif",
+   "en": "Doğru. Çocuklar için yeter.",
+   "ar": "صحيح. يكفي للأطفال.",
+   "start": 144.58,
+   "end": 146.94
+  },
+  {
+   "n": 42,
+   "speaker": "Elif",
+   "en": "Birinci bölümün önemli cümleleri.",
+   "ar": "الجمل المهمة في الجزء الأولى.",
+   "start": 147.94,
+   "end": 150.62
+  },
+  {
+   "n": 43,
+   "speaker": "Elif",
+   "en": "Kombi bozuldu ve sıcak su yok.",
+   "ar": "تعطّل السخّان ولا ماء ساخن.",
+   "start": 150.97,
+   "end": 153.93
+  },
+  {
+   "n": 44,
+   "speaker": "Elif",
+   "en": "Bir daha: Kombi bozuldu ve sıcak su yok.",
+   "ar": "مرة أخرى: تعطّل السخّان ولا ماء ساخن.",
+   "start": 154.28,
+   "end": 159.04
+  },
+  {
+   "n": 45,
+   "speaker": "Elif",
+   "en": "Ev çok soğuktu.",
+   "ar": "كان البيت بارداً جداً.",
+   "start": 159.39,
+   "end": 161.07
+  },
+  {
+   "n": 46,
+   "speaker": "Elif",
+   "en": "Bir daha: Ev çok soğuktu.",
+   "ar": "مرة أخرى: كان البيت بارداً جداً.",
+   "start": 161.42,
+   "end": 164.7
+  },
+  {
+   "n": 47,
+   "speaker": "Elif",
+   "en": "Ev sahibi açmadı, sonra mesaj attı.",
+   "ar": "لم يجب صاحب البيت، ثم أرسل رسالة.",
+   "start": 165.05,
+   "end": 168.49
+  },
+  {
+   "n": 48,
+   "speaker": "Elif",
+   "en": "Bir daha: Ev sahibi açmadı, sonra mesaj attı.",
+   "ar": "مرة أخرى: لم يجب صاحب البيت، ثم أرسل رسالة.",
+   "start": 168.84,
+   "end": 173.4
+  },
+  {
+   "n": 49,
+   "speaker": "Elif",
+   "en": "«Siz tamirci çağırın» dedi.",
+   "ar": "قال: «اتصلوا أنتم بمصلّح».",
+   "start": 173.75,
+   "end": 176.35
+  },
+  {
+   "n": 50,
+   "speaker": "Elif",
+   "en": "Bir daha: «Siz tamirci çağırın» dedi.",
+   "ar": "مرة أخرى: قال: «اتصلوا أنتم بمصلّح».",
+   "start": 176.7,
+   "end": 180.54
+  },
+  {
+   "n": 51,
+   "speaker": "Elif",
+   "en": "Komşu bana tamirci numarası verdi.",
+   "ar": "أعطاني الجار رقم مصلّح.",
+   "start": 180.89,
+   "end": 183.89
+  },
+  {
+   "n": 52,
+   "speaker": "Elif",
+   "en": "Bir daha: Komşu bana tamirci numarası verdi.",
+   "ar": "مرة أخرى: أعطاني الجار رقم مصلّح.",
+   "start": 184.24,
+   "end": 188.84
+  },
+  {
+   "n": 53,
+   "speaker": "Elif",
+   "en": "Tamirci yarın sabah gelecek.",
+   "ar": "سيأتي المصلّح صباح غد.",
+   "start": 189.19,
+   "end": 191.63
+  },
+  {
+   "n": 54,
+   "speaker": "Elif",
+   "en": "Bir daha: Tamirci yarın sabah gelecek.",
+   "ar": "مرة أخرى: سيأتي المصلّح صباح غد.",
+   "start": 191.98,
+   "end": 195.62
+  },
+  {
+   "n": 55,
+   "speaker": "Elif",
+   "en": "Ikinci bölüm: tamirci.",
+   "ar": "الجزء الثانية: المصلّح.",
+   "start": 196.62,
+   "end": 199.02
+  },
+  {
+   "n": 56,
+   "speaker": "Kerem",
+   "en": "Tamirci geldi mi?",
+   "ar": "هل وصل المصلّح؟",
+   "start": 199.37,
+   "end": 201.25
+  },
+  {
+   "n": 57,
+   "speaker": "Elif",
+   "en": "Geldi. Sabah dokuzda kapıdaydı.",
+   "ar": "وصل. كان على الباب في التاسعة صباحاً.",
+   "start": 201.6,
+   "end": 204.48
+  },
+  {
+   "n": 58,
+   "speaker": "Kerem",
+   "en": "Ne dedi?",
+   "ar": "وماذا قال؟",
+   "start": 204.83,
+   "end": 205.95
+  },
+  {
+   "n": 59,
+   "speaker": "Elif",
+   "en": "«Önce bakayım» dedi ve kombinin yanına gitti.",
+   "ar": "قال: «سأنظر أولاً» وذهب إلى جانب السخّان.",
+   "start": 206.3,
+   "end": 210.06
+  },
+  {
+   "n": 60,
+   "speaker": "Kerem",
+   "en": "Sorun neymiş?",
+   "ar": "وما كانت المشكلة؟",
+   "start": 210.41,
+   "end": 211.93
+  },
+  {
+   "n": 61,
+   "speaker": "Elif",
+   "en": "«Filtre tıkanmış» dedi.",
+   "ar": "قال: «الفلتر مسدود».",
+   "start": 212.28,
+   "end": 214.6
+  },
+  {
+   "n": 62,
+   "speaker": "Kerem",
+   "en": "Sadece filtre mi?",
+   "ar": "الفلتر فقط؟",
+   "start": 214.95,
+   "end": 216.59
+  },
+  {
+   "n": 63,
+   "speaker": "Elif",
+   "en": "Bir de bir parça değişecekmiş.",
+   "ar": "وأيضاً قطعة تحتاج إلى تغيير.",
+   "start": 216.94,
+   "end": 219.42
+  },
+  {
+   "n": 64,
+   "speaker": "Kerem",
+   "en": "Parça elinde var mı?",
+   "ar": "هل القطعة عنده؟",
+   "start": 219.77,
+   "end": 221.81
+  },
+  {
+   "n": 65,
+   "speaker": "Elif",
+   "en": "Varmış. Yani bugün bitecek.",
+   "ar": "نعم. أي سينتهي اليوم.",
+   "start": 222.16,
+   "end": 224.88
+  },
+  {
+   "n": 66,
+   "speaker": "Kerem",
+   "en": "Fiyat ne dedi?",
+   "ar": "وماذا قال عن السعر؟",
+   "start": 225.23,
+   "end": 226.79
+  },
+  {
+   "n": 67,
+   "speaker": "Elif",
+   "en": "«Bin iki yüz lira» dedi.",
+   "ar": "قال: «ألف ومائتا ليرة».",
+   "start": 227.14,
+   "end": 229.22
+  },
+  {
+   "n": 68,
+   "speaker": "Kerem",
+   "en": "Sadece filtre ve bir parça için çok değil mi?",
+   "ar": "أليس هذا كثيراً لفلتر وقطعة فقط؟",
+   "start": 229.57,
+   "end": 233.41
+  },
+  {
+   "n": 69,
+   "speaker": "Elif",
+   "en": "Ben de öyle düşündüm. Ama kış günü pazarlık zor.",
+   "ar": "أنا أيضاً فكّرت هكذا. لكن المساومة صعبة في يوم شتوي.",
+   "start": 233.76,
+   "end": 237.28
+  },
+  {
+   "n": 70,
+   "speaker": "Kerem",
+   "en": "Yine de sormalısın. «Biraz indirim yapabilir misiniz?» de.",
+   "ar": "مع ذلك يجب أن تسألي. قولي: «هل يمكنكم تخفيضاً قليلاً؟».",
+   "start": 237.63,
+   "end": 241.59
+  },
+  {
+   "n": 71,
+   "speaker": "Elif",
+   "en": "Sordum. «Bin liraya olur» dedi.",
+   "ar": "سألت. قال: «يكون بألف ليرة».",
+   "start": 241.94,
+   "end": 244.7
+  },
+  {
+   "n": 72,
+   "speaker": "Kerem",
+   "en": "İki yüz lira indirim. Aferin.",
+   "ar": "تخفيض مائتي ليرة. أحسنتِ.",
+   "start": 245.05,
+   "end": 247.69
+  },
+  {
+   "n": 73,
+   "speaker": "Elif",
+   "en": "Ama faturayı istedim. Ev sahibi için.",
+   "ar": "لكنني طلبت فاتورة. من أجل صاحب البيت.",
+   "start": 248.04,
+   "end": 251.28
+  },
+  {
+   "n": 74,
+   "speaker": "Kerem",
+   "en": "Çok doğru. Faturasız para geri gelmez.",
+   "ar": "صحيح جداً. المال بلا فاتورة لا يعود.",
+   "start": 251.63,
+   "end": 255.03
+  },
+  {
+   "n": 75,
+   "speaker": "Elif",
+   "en": "Faturayı aldım ve fotoğrafını çektim.",
+   "ar": "أخذت الفاتورة وصوّرتها.",
+   "start": 255.38,
+   "end": 258.82
+  },
+  {
+   "n": 76,
+   "speaker": "Kerem",
+   "en": "Ev sahibine gönderdin mi?",
+   "ar": "هل أرسلتِها لصاحب البيت؟",
+   "start": 259.17,
+   "end": 261.37
+  },
+  {
+   "n": 77,
+   "speaker": "Elif",
+   "en": "Gönderdim. «Bin lira, fatura ekte» yazdım.",
+   "ar": "أرسلتها. كتبت: «ألف ليرة، الفاتورة مرفقة».",
+   "start": 261.72,
+   "end": 265.24
+  },
+  {
+   "n": 78,
+   "speaker": "Kerem",
+   "en": "Cevap?",
+   "ar": "والجواب؟",
+   "start": 265.59,
+   "end": 266.59
+  },
+  {
+   "n": 79,
+   "speaker": "Elif",
+   "en": "«Kiradan düşeriz» dedi.",
+   "ar": "قال: «سنخصمها من الإيجار».",
+   "start": 266.94,
+   "end": 269.14
+  },
+  {
+   "n": 80,
+   "speaker": "Kerem",
+   "en": "Bu iyi haber.",
+   "ar": "هذا خبر جيد.",
+   "start": 269.49,
+   "end": 270.73
+  },
+  {
+   "n": 81,
+   "speaker": "Elif",
+   "en": "Evet. Ama bunu da yazdım. Söz uçuyor, yazı kalıyor.",
+   "ar": "نعم. لكنني كتبت هذا أيضاً. الكلام يطير، والكتابة تبقى.",
+   "start": 271.08,
+   "end": 275.76
+  },
+  {
+   "n": 82,
+   "speaker": "Kerem",
+   "en": "Nereden öğrendin bunu?",
+   "ar": "من أين تعلّمتِ هذا؟",
+   "start": 276.11,
+   "end": 277.75
+  },
+  {
+   "n": 83,
+   "speaker": "Elif",
+   "en": "İlk işimde öğrendim. Her şeyi yazılı isteyin derlerdi.",
+   "ar": "تعلّمته في عملي الأول. كانوا يقولون: اطلبوا كل شيء مكتوباً.",
+   "start": 278.1,
+   "end": 282.18
+  },
+  {
+   "n": 84,
+   "speaker": "Kerem",
+   "en": "Doğru söylemişler.",
+   "ar": "قالوا صحيحاً.",
+   "start": 282.53,
+   "end": 284.09
+  },
+  {
+   "n": 85,
+   "speaker": "Elif",
+   "en": "Kombi çalışıyor. Ev ısındı.",
+   "ar": "السخّان يعمل. البيت دَفِئ.",
+   "start": 284.44,
+   "end": 287.28
+  },
+  {
+   "n": 86,
+   "speaker": "Kerem",
+   "en": "Çocuklar ne dedi?",
+   "ar": "وماذا قال الأطفال؟",
+   "start": 287.63,
+   "end": 289.51
+  },
+  {
+   "n": 87,
+   "speaker": "Elif",
+   "en": "«Anne, sıcak su var!» diye bağırdılar.",
+   "ar": "صرخوا: «ماما، هناك ماء ساخن!».",
+   "start": 289.86,
+   "end": 293.62
+  },
+  {
+   "n": 88,
+   "speaker": "Kerem",
+   "en": "Küçük şeyler bazen büyük mutluluk.",
+   "ar": "الأشياء الصغيرة أحياناً سعادة كبيرة.",
+   "start": 293.97,
+   "end": 297.93
+  },
+  {
+   "n": 89,
+   "speaker": "Elif",
+   "en": "Ikinci bölümün önemli cümleleri.",
+   "ar": "الجمل المهمة في الجزء الثانية.",
+   "start": 298.93,
+   "end": 301.73
+  },
+  {
+   "n": 90,
+   "speaker": "Elif",
+   "en": "Tamirci sorunu buldu: filtre tıkanmış.",
+   "ar": "وجد المصلّح المشكلة: الفلتر مسدود.",
+   "start": 302.08,
+   "end": 305.88
+  },
+  {
+   "n": 91,
+   "speaker": "Elif",
+   "en": "Bir daha: Tamirci sorunu buldu: filtre tıkanmış.",
+   "ar": "مرة أخرى: وجد المصلّح المشكلة: الفلتر مسدود.",
+   "start": 306.23,
+   "end": 311.87
+  },
+  {
+   "n": 92,
+   "speaker": "Elif",
+   "en": "Bir parça da değişti.",
+   "ar": "وتغيّرت قطعة أيضاً.",
+   "start": 312.22,
+   "end": 314.1
+  },
+  {
+   "n": 93,
+   "speaker": "Elif",
+   "en": "Bir daha: Bir parça da değişti.",
+   "ar": "مرة أخرى: وتغيّرت قطعة أيضاً.",
+   "start": 314.45,
+   "end": 317.97
+  },
+  {
+   "n": 94,
+   "speaker": "Elif",
+   "en": "Bin iki yüz lira istedi.",
+   "ar": "طلب ألفاً ومائتي ليرة.",
+   "start": 318.32,
+   "end": 320.64
+  },
+  {
+   "n": 95,
+   "speaker": "Elif",
+   "en": "Bir daha: Bin iki yüz lira istedi.",
+   "ar": "مرة أخرى: طلب ألفاً ومائتي ليرة.",
+   "start": 320.99,
+   "end": 324.59
+  },
+  {
+   "n": 96,
+   "speaker": "Elif",
+   "en": "Pazarlık yaptım, bin liraya indi.",
+   "ar": "ساومت، فنزل إلى ألف ليرة.",
+   "start": 324.94,
+   "end": 327.78
+  },
+  {
+   "n": 97,
+   "speaker": "Elif",
+   "en": "Bir daha: Pazarlık yaptım, bin liraya indi.",
+   "ar": "مرة أخرى: ساومت، فنزل إلى ألف ليرة.",
+   "start": 328.13,
+   "end": 332.73
+  },
+  {
+   "n": 98,
+   "speaker": "Elif",
+   "en": "Faturayı aldım ve ev sahibine gönderdim.",
+   "ar": "أخذت الفاتورة وأرسلتها لصاحب البيت.",
+   "start": 333.08,
+   "end": 336.84
+  },
+  {
+   "n": 99,
+   "speaker": "Elif",
+   "en": "Bir daha: Faturayı aldım ve ev sahibine gönderdim.",
+   "ar": "مرة أخرى: أخذت الفاتورة وأرسلتها لصاحب البيت.",
+   "start": 337.19,
+   "end": 342.39
+  },
+  {
+   "n": 100,
+   "speaker": "Elif",
+   "en": "«Kiradan düşeriz» dedi.",
+   "ar": "قال: «سنخصمها من الإيجار».",
+   "start": 342.74,
+   "end": 344.86
+  },
+  {
+   "n": 101,
+   "speaker": "Elif",
+   "en": "Bir daha: «Kiradan düşeriz» dedi.",
+   "ar": "مرة أخرى: قال: «سنخصمها من الإيجار».",
+   "start": 345.21,
+   "end": 348.09
+  },
+  {
+   "n": 102,
+   "speaker": "Elif",
+   "en": "Üçüncü bölüm: ders.",
+   "ar": "الجزء الثالثة: الدرس.",
+   "start": 349.09,
+   "end": 351.53
+  },
+  {
+   "n": 103,
+   "speaker": "Kerem",
+   "en": "Bu olaydan ne öğrendin?",
+   "ar": "وماذا تعلّمتِ من هذا؟",
+   "start": 351.88,
+   "end": 354.4
+  },
+  {
+   "n": 104,
+   "speaker": "Elif",
+   "en": "Birkaç şey öğrendim.",
+   "ar": "تعلّمت عدة أشياء.",
+   "start": 354.75,
+   "end": 356.83
+  },
+  {
+   "n": 105,
+   "speaker": "Kerem",
+   "en": "Mesela?",
+   "ar": "مثلاً؟",
+   "start": 357.18,
+   "end": 358.18
+  },
+  {
+   "n": 106,
+   "speaker": "Elif",
+   "en": "Birincisi: ev sahibine hemen haber vermek.",
+   "ar": "أولاً: إخبار صاحب البيت فوراً.",
+   "start": 358.53,
+   "end": 362.85
+  },
+  {
+   "n": 107,
+   "speaker": "Kerem",
+   "en": "İkincisi?",
+   "ar": "ثانياً؟",
+   "start": 363.2,
+   "end": 364.4
+  },
+  {
+   "n": 108,
+   "speaker": "Elif",
+   "en": "İkincisi: her şeyi yazılı yapmak.",
+   "ar": "ثانياً: أن يكون كل شيء مكتوباً.",
+   "start": 364.75,
+   "end": 368.07
+  },
+  {
+   "n": 109,
+   "speaker": "Kerem",
+   "en": "Üçüncüsü?",
+   "ar": "ثالثاً؟",
+   "start": 368.42,
+   "end": 369.86
+  },
+  {
+   "n": 110,
+   "speaker": "Elif",
+   "en": "Üçüncüsü: komşuya sormak. Ayşe teyze olmasaydı tamirci bulamazdım.",
+   "ar": "ثالثاً: سؤال الجار. لولا الحاجة عائشة لما وجدت مصلّحاً.",
+   "start": 370.21,
+   "end": 376.77
+  },
+  {
+   "n": 111,
+   "speaker": "Kerem",
+   "en": "Dördüncüsü de fatura.",
+   "ar": "والرابع الفاتورة.",
+   "start": 377.12,
+   "end": 379.04
+  },
+  {
+   "n": 112,
+   "speaker": "Elif",
+   "en": "Evet, fatura. Onsuz para geri gelmiyor.",
+   "ar": "نعم، الفاتورة. بدونها لا يعود المال.",
+   "start": 379.39,
+   "end": 383.11
+  },
+  {
+   "n": 113,
+   "speaker": "Kerem",
+   "en": "Bir de pazarlık.",
+   "ar": "والمساومة أيضاً.",
+   "start": 383.46,
+   "end": 385.26
+  },
+  {
+   "n": 114,
+   "speaker": "Elif",
+   "en": "Doğru. İki yüz lira az değil.",
+   "ar": "صحيح. مائتا ليرة ليست قليلة.",
+   "start": 385.61,
+   "end": 388.61
+  },
+  {
+   "n": 115,
+   "speaker": "Kerem",
+   "en": "Bu parayla ne yapacaksın?",
+   "ar": "وماذا ستفعلين بهذا المال؟",
+   "start": 388.96,
+   "end": 390.84
+  },
+  {
+   "n": 116,
+   "speaker": "Elif",
+   "en": "Çocuklara kışlık ayakkabı alacağım.",
+   "ar": "سأشتري للأطفال حذاءً شتوياً.",
+   "start": 391.19,
+   "end": 393.91
+  },
+  {
+   "n": 117,
+   "speaker": "Kerem",
+   "en": "Güzel. Bir de kendine bir şey al.",
+   "ar": "جميل. واشتري شيئاً لنفسك أيضاً.",
+   "start": 394.26,
+   "end": 396.82
+  },
+  {
+   "n": 118,
+   "speaker": "Elif",
+   "en": "Kendime mi? Hiç düşünmemiştim.",
+   "ar": "لنفسي؟ لم أفكر أبداً.",
+   "start": 397.17,
+   "end": 399.93
+  },
+  {
+   "n": 119,
+   "speaker": "Kerem",
+   "en": "Anneler hep böyle. Önce çocuklar.",
+   "ar": "الأمهات هكذا دائماً. الأطفال أولاً.",
+   "start": 400.28,
+   "end": 403.84
+  },
+  {
+   "n": 120,
+   "speaker": "Elif",
+   "en": "Haklısın. Belki bir kahve alırım.",
+   "ar": "أنت محق. ربما أشتري قهوة.",
+   "start": 404.19,
+   "end": 406.95
+  },
+  {
+   "n": 121,
+   "speaker": "Kerem",
+   "en": "Sadece bir kahve mi?",
+   "ar": "قهوة فقط؟",
+   "start": 407.3,
+   "end": 409.1
+  },
+  {
+   "n": 122,
+   "speaker": "Elif",
+   "en": "Şimdilik yeter. Küçük başlıyorum.",
+   "ar": "تكفي الآن. أبدأ صغيراً.",
+   "start": 409.45,
+   "end": 412.25
+  },
+  {
+   "n": 123,
+   "speaker": "Kerem",
+   "en": "Kombi için bir şey daha söyleyeyim.",
+   "ar": "سأقول شيئاً آخر عن السخّان.",
+   "start": 412.6,
+   "end": 415.0
+  },
+  {
+   "n": 124,
+   "speaker": "Elif",
+   "en": "Söyle.",
+   "ar": "قل.",
+   "start": 415.35,
+   "end": 416.39
+  },
+  {
+   "n": 125,
+   "speaker": "Kerem",
+   "en": "Her yıl bakım yaptır. Böylece kışın bozulmaz.",
+   "ar": "اطلبي صيانة كل سنة. هكذا لا يتعطّل في الشتاء.",
+   "start": 416.74,
+   "end": 420.5
+  },
+  {
+   "n": 126,
+   "speaker": "Elif",
+   "en": "Bakım ne kadar?",
+   "ar": "وكم الصيانة؟",
+   "start": 420.85,
+   "end": 422.49
+  },
+  {
+   "n": 127,
+   "speaker": "Kerem",
+   "en": "Üç yüz lira kadar. Ama sorun çıkarmaz.",
+   "ar": "حوالي ثلاثمائة ليرة. لكنها تمنع المشاكل.",
+   "start": 422.84,
+   "end": 425.88
+  },
+  {
+   "n": 128,
+   "speaker": "Elif",
+   "en": "Bunu not aldım. Gelecek sonbaharda yaptıracağım.",
+   "ar": "دوّنت هذا. سأطلبها في الخريف القادم.",
+   "start": 426.23,
+   "end": 429.55
+  },
+  {
+   "n": 129,
+   "speaker": "Kerem",
+   "en": "İşte plan hazır.",
+   "ar": "إذن الخطة جاهزة.",
+   "start": 429.9,
+   "end": 431.58
+  },
+  {
+   "n": 130,
+   "speaker": "Elif",
+   "en": "Üçüncü bölümün önemli cümleleri.",
+   "ar": "الجمل المهمة في الجزء الثالثة.",
+   "start": 432.58,
+   "end": 435.34
+  },
+  {
+   "n": 131,
+   "speaker": "Elif",
+   "en": "Ev sahibine hemen haber vermek gerekir.",
+   "ar": "يجب إخبار صاحب البيت فوراً.",
+   "start": 435.69,
+   "end": 439.01
+  },
+  {
+   "n": 132,
+   "speaker": "Elif",
+   "en": "Bir daha: Ev sahibine hemen haber vermek gerekir.",
+   "ar": "مرة أخرى: يجب إخبار صاحب البيت فوراً.",
+   "start": 439.36,
+   "end": 444.48
+  },
+  {
+   "n": 133,
+   "speaker": "Elif",
+   "en": "Her şey yazılı olmalı.",
+   "ar": "يجب أن يكون كل شيء مكتوباً.",
+   "start": 444.83,
+   "end": 446.75
+  },
+  {
+   "n": 134,
+   "speaker": "Elif",
+   "en": "Bir daha: Her şey yazılı olmalı.",
+   "ar": "مرة أخرى: يجب أن يكون كل شيء مكتوباً.",
+   "start": 447.1,
+   "end": 450.66
+  },
+  {
+   "n": 135,
+   "speaker": "Elif",
+   "en": "Komşuya sormak işi kolaylaştırır.",
+   "ar": "سؤال الجار يسهّل الأمر.",
+   "start": 451.01,
+   "end": 453.81
+  },
+  {
+   "n": 136,
+   "speaker": "Elif",
+   "en": "Bir daha: Komşuya sormak işi kolaylaştırır.",
+   "ar": "مرة أخرى: سؤال الجار يسهّل الأمر.",
+   "start": 454.16,
+   "end": 458.92
+  },
+  {
+   "n": 137,
+   "speaker": "Elif",
+   "en": "Fatura olmadan para geri gelmez.",
+   "ar": "بلا فاتورة لا يعود المال.",
+   "start": 459.27,
+   "end": 462.15
+  },
+  {
+   "n": 138,
+   "speaker": "Elif",
+   "en": "Bir daha: Fatura olmadan para geri gelmez.",
+   "ar": "مرة أخرى: بلا فاتورة لا يعود المال.",
+   "start": 462.5,
+   "end": 466.94
+  },
+  {
+   "n": 139,
+   "speaker": "Elif",
+   "en": "Pazarlık iki yüz lira kazandırdı.",
+   "ar": "المساومة وفّرت مائتي ليرة.",
+   "start": 467.29,
+   "end": 470.21
+  },
+  {
+   "n": 140,
+   "speaker": "Elif",
+   "en": "Bir daha: Pazarlık iki yüz lira kazandırdı.",
+   "ar": "مرة أخرى: المساومة وفّرت مائتي ليرة.",
+   "start": 470.56,
+   "end": 474.72
+  },
+  {
+   "n": 141,
+   "speaker": "Elif",
+   "en": "Her yıl bakım yaptırmak gerekir.",
+   "ar": "يجب طلب الصيانة كل سنة.",
+   "start": 475.07,
+   "end": 477.83
+  },
+  {
+   "n": 142,
+   "speaker": "Elif",
+   "en": "Bir daha: Her yıl bakım yaptırmak gerekir.",
+   "ar": "مرة أخرى: يجب طلب الصيانة كل سنة.",
+   "start": 478.18,
+   "end": 481.98
+  },
+  {
+   "n": 143,
+   "speaker": "Elif",
+   "en": "Yeni kelimeler.",
+   "ar": "كلمات جديدة.",
+   "start": 482.98,
+   "end": 484.62
+  },
+  {
+   "n": 144,
+   "speaker": "Elif",
+   "en": "kombi: evi ve suyu ısıtan makine.",
+   "ar": "السخّان: الآلة التي تدفئ البيت والماء.",
+   "start": 484.97,
+   "end": 488.57
+  },
+  {
+   "n": 145,
+   "speaker": "Elif",
+   "en": "tamirci: bozulan şeyi onaran kişi.",
+   "ar": "المصلّح: من يصلح ما يتعطّل.",
+   "start": 488.92,
+   "end": 492.6
+  },
+  {
+   "n": 146,
+   "speaker": "Elif",
+   "en": "filtre: suyu temizleyen parça.",
+   "ar": "الفلتر: القطعة التي تنقّي الماء.",
+   "start": 492.95,
+   "end": 496.07
+  },
+  {
+   "n": 147,
+   "speaker": "Elif",
+   "en": "fatura: ödediğinizin kâğıdı.",
+   "ar": "الفاتورة: ورقة ما دفعته.",
+   "start": 496.42,
+   "end": 499.66
+  },
+  {
+   "n": 148,
+   "speaker": "Elif",
+   "en": "pazarlık: fiyatı düşürmek için konuşmak.",
+   "ar": "المساومة: الكلام لتخفيض السعر.",
+   "start": 500.01,
+   "end": 503.97
+  },
+  {
+   "n": 149,
+   "speaker": "Elif",
+   "en": "bakım: düzenli kontrol.",
+   "ar": "الصيانة: فحص منتظم.",
+   "start": 504.32,
+   "end": 506.88
+  },
+  {
+   "n": 150,
+   "speaker": "Elif",
+   "en": "ı sıtıcı: elektrikle ısıtan alet.",
+   "ar": "المدفأة: آلة تدفئ بالكهرباء.",
+   "start": 507.23,
+   "end": 511.43
+  },
+  {
+   "n": 151,
+   "speaker": "Elif",
+   "en": "kira: ev için her ay verilen para.",
+   "ar": "الإيجار: المال الشهري للبيت.",
+   "start": 511.78,
+   "end": 515.58
+  },
+  {
+   "n": 152,
+   "speaker": "Elif",
+   "en": "Şimdi on cümle. Ben söylüyorum, siz tekrar edin.",
+   "ar": "الآن عشر جمل. أنا أقول، وأنتم تكرّرون.",
+   "start": 516.58,
+   "end": 520.66
+  },
+  {
+   "n": 153,
+   "speaker": "Elif",
+   "en": "Tekrar edin: Kombi bozuldu ve sıcak su yok.",
+   "ar": "كرّروا: تعطّل السخّان ولا ماء ساخن.",
+   "start": 524.66,
+   "end": 529.34
+  },
+  {
+   "n": 154,
+   "speaker": "Elif",
+   "en": "Tekrar edin: Ev sahibini aradım ama açmadı.",
+   "ar": "كرّروا: اتصلت بصاحب البيت لكنه لم يجب.",
+   "start": 533.34,
+   "end": 537.86
+  },
+  {
+   "n": 155,
+   "speaker": "Elif",
+   "en": "Tekrar edin: Mesaj attım: «Kombi bozuldu».",
+   "ar": "كرّروا: أرسلت رسالة: «تعطّل السخّان».",
+   "start": 541.86,
+   "end": 546.5
+  },
+  {
+   "n": 156,
+   "speaker": "Elif",
+   "en": "Tekrar edin: Komşum bana tamirci numarası verdi.",
+   "ar": "كرّروا: أعطاني جاري رقم مصلّح.",
+   "start": 550.5,
+   "end": 555.74
+  },
+  {
+   "n": 157,
+   "speaker": "Elif",
+   "en": "Tekrar edin: Tamirci sabah dokuzda geldi.",
+   "ar": "كرّروا: وصل المصلّح في التاسعة صباحاً.",
+   "start": 559.74,
+   "end": 564.06
+  },
+  {
+   "n": 158,
+   "speaker": "Elif",
+   "en": "Tekrar edin: Filtre tıkanmıştı.",
+   "ar": "كرّروا: كان الفلتر مسدوداً.",
+   "start": 568.06,
+   "end": 571.78
+  },
+  {
+   "n": 159,
+   "speaker": "Elif",
+   "en": "Tekrar edin: Pazarlık yaptım ve bin liraya indi.",
+   "ar": "كرّروا: ساومت فنزل إلى ألف ليرة.",
+   "start": 575.78,
+   "end": 580.34
+  },
+  {
+   "n": 160,
+   "speaker": "Elif",
+   "en": "Tekrar edin: Faturayı ev sahibine gönderdim.",
+   "ar": "كرّروا: أرسلت الفاتورة لصاحب البيت.",
+   "start": 584.34,
+   "end": 588.9
+  },
+  {
+   "n": 161,
+   "speaker": "Elif",
+   "en": "Tekrar edin: «Kiradan düşeriz» dedi.",
+   "ar": "كرّروا: قال: «سنخصمها من الإيجار».",
+   "start": 592.9,
+   "end": 596.3
+  },
+  {
+   "n": 162,
+   "speaker": "Elif",
+   "en": "Tekrar edin: Her yıl bakım yaptıracağım.",
+   "ar": "كرّروا: سأطلب الصيانة كل سنة.",
+   "start": 600.3,
+   "end": 603.98
+  },
+  {
+   "n": 163,
+   "speaker": "Elif",
+   "en": "Şimdi kısa sorular. Cevabı duyacaksınız.",
+   "ar": "الآن أسئلة قصيرة. وستسمعون الجواب.",
+   "start": 604.98,
+   "end": 608.14
+  },
+  {
+   "n": 164,
+   "speaker": "Elif",
+   "en": "Elif'in neyi bozuldu?",
+   "ar": "ماذا تعطّل عند إليف؟",
+   "start": 608.49,
+   "end": 610.73
+  },
+  {
+   "n": 165,
+   "speaker": "Elif",
+   "en": "Cevap: kombisi bozuldu.",
+   "ar": "الجواب: تعطّل سخّانها.",
+   "start": 611.08,
+   "end": 613.44
+  },
+  {
+   "n": 166,
+   "speaker": "Elif",
+   "en": "Ev sahibi ne dedi?",
+   "ar": "وماذا قال صاحب البيت؟",
+   "start": 613.79,
+   "end": 615.79
+  },
+  {
+   "n": 167,
+   "speaker": "Elif",
+   "en": "Cevap: «siz tamirci çağırın» dedi.",
+   "ar": "الجواب: قال: «اتصلوا أنتم بمصلّح».",
+   "start": 616.14,
+   "end": 619.38
+  },
+  {
+   "n": 168,
+   "speaker": "Elif",
+   "en": "Tamirci sorunu neymiş?",
+   "ar": "وما كانت المشكلة؟",
+   "start": 619.73,
+   "end": 621.81
+  },
+  {
+   "n": 169,
+   "speaker": "Elif",
+   "en": "Cevap: filtre tıkanmış ve bir parça değişmiş.",
+   "ar": "الجواب: الفلتر كان مسدوداً وتغيّرت قطعة.",
+   "start": 622.16,
+   "end": 626.84
+  },
+  {
+   "n": 170,
+   "speaker": "Elif",
+   "en": "Kaça anlaştılar?",
+   "ar": "وبكم اتفقوا؟",
+   "start": 627.19,
+   "end": 628.99
+  },
+  {
+   "n": 171,
+   "speaker": "Elif",
+   "en": "Cevap: bin liraya anlaştılar.",
+   "ar": "الجواب: اتفقوا على ألف ليرة.",
+   "start": 629.34,
+   "end": 632.38
+  },
+  {
+   "n": 172,
+   "speaker": "Elif",
+   "en": "Ev sahibi parayı ne yapacak?",
+   "ar": "وماذا سيفعل صاحب البيت بالمال؟",
+   "start": 632.73,
+   "end": 635.49
+  },
+  {
+   "n": 173,
+   "speaker": "Elif",
+   "en": "Cevap: kiradan düşecek.",
+   "ar": "الجواب: سيخصمه من الإيجار.",
+   "start": 635.84,
+   "end": 638.44
+  },
+  {
+   "n": 174,
+   "speaker": "Elif",
+   "en": "Şimdi alıştırma zamanı.",
+   "ar": "الآن وقت التمرين.",
+   "start": 639.44,
+   "end": 641.64
+  },
+  {
+   "n": 175,
+   "speaker": "Elif",
+   "en": "Birinci alıştırma: evinizde bozulan bir şeyi anlatın. Şimdi sıra sizde.",
+   "ar": "التمرين الأول: احكوا شيئاً تعطّل في بيتكم. الآن دوركم.",
+   "start": 647.64,
+   "end": 654.0
+  },
+  {
+   "n": 176,
+   "speaker": "Elif",
+   "en": "İkinci alıştırma: bir tamirciye telefonda üç soru sorun. Şimdi sıra sizde.",
+   "ar": "التمرين الثاني: اسألوا مصلّحاً ثلاثة أسئلة في الهاتف. الآن دوركم.",
+   "start": 660.0,
+   "end": 666.64
+  },
+  {
+   "n": 177,
+   "speaker": "Elif",
+   "en": "Üçüncü alıştırma: pazarlık için iki cümle söyleyin. Şimdi sıra sizde.",
+   "ar": "التمرين الثالث: قولوا جملتين للمساومة. الآن دوركم.",
+   "start": 672.64,
+   "end": 678.44
+  },
+  {
+   "n": 178,
+   "speaker": "Elif",
+   "en": "Dördüncü alıştırma: bu bölümü bir kez daha dinleyin, ama metne bakmayın.",
+   "ar": "التمرين الرابع: استمعوا إلى هذه الحلقة مرة أخرى، لكن دون النظر إلى النص.",
+   "start": 684.44,
+   "end": 690.12
+  },
+  {
+   "n": 179,
+   "speaker": "Elif",
+   "en": "Bugün «Kombi Bozuldu» hikâyesini dinlediniz.",
+   "ar": "استمعتم اليوم إلى قصة «التدفئة معطلة».",
+   "start": 690.47,
+   "end": 693.83
+  },
+  {
+   "n": 180,
+   "speaker": "Elif",
+   "en": "Elif sorunu çözdü: komşuya sordu, pazarlık yaptı, faturayı aldı.",
+   "ar": "حلّت إليف المشكلة: سألت الجار، وساومت، وأخذت الفاتورة.",
+   "start": 694.18,
+   "end": 700.34
+  },
+  {
+   "n": 181,
+   "speaker": "Elif",
+   "en": "Yazılı olan şey unutulmaz.",
+   "ar": "ما يُكتب لا يُنسى.",
+   "start": 700.69,
+   "end": 703.17
+  },
+  {
+   "n": 182,
+   "speaker": "Elif",
+   "en": "Bugünün cümlelerini üç kez yüksek sesle söyleyin.",
+   "ar": "قولوا جمل اليوم ثلاث مرات بصوت عالٍ.",
+   "start": 703.52,
+   "end": 707.68
+  },
+  {
+   "n": 183,
+   "speaker": "Elif",
+   "en": "Gelecek bölümde Elif yeni komşularına yemek yapıyor ve ilk kez onların evine gidiyor.",
+   "ar": "في الحلقة القادمة تُعدّ إليف طعاماً لجيرانها الجدد، وتذهب إلى بيتهم لأول مرة.",
+   "start": 708.03,
+   "end": 714.19
+  },
+  {
+   "n": 184,
+   "speaker": "Elif",
+   "en": "Bu podcast, günlük videolarınızla birlikte ilerliyor.",
+   "ar": "هذا البودكاست يسير مع فيديوهاتكم اليومية.",
+   "start": 714.54,
+   "end": 718.86
+  },
+  {
+   "n": 185,
+   "speaker": "Elif",
+   "en": "Her gün videonuzu izleyin, cümlelerinizi öğrenin ve yüksek sesle konuşun.",
+   "ar": "شاهدوا فيديوكل يوم، وتعلّموا جملكم، وتحدثوا بصوت عالٍ.",
+   "start": 719.21,
+   "end": 725.37
+  },
+  {
+   "n": 186,
+   "speaker": "Elif",
+   "en": "Adım adım, gün gün Türkçe konuşacaksınız.",
+   "ar": "خطوة بخطوة، ويوماً بعد يوم، ستتحدثون التركية.",
+   "start": 725.72,
+   "end": 729.76
+  },
+  {
+   "n": 187,
+   "speaker": "Elif",
+   "en": "«Türkçe Kolay»ı dinlediğiniz için teşekkür ederim, ikinci seviye.",
+   "ar": "شكراً لاستماعكم إلى «توركجه كولاي»، المستوى المبتدئ الثاني.",
+   "start": 730.11,
+   "end": 734.51
+  },
+  {
+   "n": 188,
+   "speaker": "Elif",
+   "en": "Alıştırmaya devam, gülümsemeye devam, yakında görüşürüz.",
+   "ar": "واصلوا التمرين، وواصلوا الابتسام، إلى اللقاء قريباً.",
+   "start": 734.86,
+   "end": 739.42
+  },
+  {
+   "n": 189,
+   "speaker": "Elif",
+   "en": "Son bir kez sloganımız: dinleyin, tekrarlayın, hatırlayın.",
+   "ar": "وللمرة الأخيرة شعارنا: استمعوا، وكرّروا، واحفظوا.",
+   "start": 739.77,
+   "end": 744.89
+  },
+  {
+   "n": 190,
+   "speaker": "Elif",
+   "en": "Dinleyin. Tekrarlayın. Hatırlayın.",
+   "ar": "استمعوا. كرّروا. احفظوا.",
+   "start": 745.24,
+   "end": 749.48
+  },
+  {
+   "n": 191,
+   "speaker": "Elif",
+   "en": "«Türkçe Kolay»da bir sonraki bölümde görüşürüz.",
+   "ar": "إلى الحلقة القادمة في «توركجه كولاي».",
+   "start": 749.83,
+   "end": 753.07
+  }
+ ],
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/turkish-podcasts-a2/main/ep08/lines/",
+  "ext": "mp3",
+  "count": 191,
+  "ver": "7fb20cdc",
+  "prefix": "tr-a2-ep08"
+ }
+}
