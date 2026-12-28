@@ -1,0 +1,41 @@
+{
+ "id": "tr-a2-ep16",
+ "order": 16,
+ "level": "A2",
+ "language": "tr",
+ "titleEn": "Anahtar Kayboldu",
+ "titleAr": "المفتاح ضاع",
+ "durationSeconds": 714.75,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 16872603,
+   "sha256": "42cee3869abe0a44aa1361481a65d00ddd8f584efa695cca2bf2c8542d93eebc"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 11674770,
+   "sha256": "4092044e8a99c32cacc90e726ee50f7304e7481bf7b0497beec8eb00e3880075"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 9378248,
+   "sha256": "a42a3d019dddc307ea5c7d634faa3a36af601b1953cc9297bcc686f3f46828f1"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 187,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/turkish-podcasts-a2/main/ep16/lines/",
+  "ext": "mp3",
+  "count": 187,
+  "ver": "bdd6cd5c",
+  "prefix": "tr-a2-ep16"
+ },
+ "arVtt": "ep16.ar.vtt",
+ "arVttBytes": 16207,
+ "arVttSha256": "798ede6ba4b35aef2c1624f43bfccf0d005ee60432eac3cfa4bad7c3b9fda393",
+ "arabicLatinLines": []
+}
