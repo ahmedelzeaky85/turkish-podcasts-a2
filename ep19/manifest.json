@@ -1,0 +1,41 @@
+{
+ "id": "tr-a2-ep19",
+ "order": 19,
+ "level": "A2",
+ "language": "tr",
+ "titleEn": "Memleketten Misafir",
+ "titleAr": "زيارة من الوطن",
+ "durationSeconds": 701.89,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 16608503,
+   "sha256": "92ca155cea38710c7eb105ed2000f87fb4050d4a89b8bb871b2c9d7bdcde8f6d"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 11446662,
+   "sha256": "0d0933337f581292900fc6d9e0370dd2377d8fa751b622ad1f2800f8c135bed9"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 9195656,
+   "sha256": "5527736b79053d44b3ae30eb8063dcd048d86ee651bb563e9b078e8b1bfcfaae"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 185,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/turkish-podcasts-a2/main/ep19/lines/",
+  "ext": "mp3",
+  "count": 185,
+  "ver": "6118c484",
+  "prefix": "tr-a2-ep19"
+ },
+ "arVtt": "ep19.ar.vtt",
+ "arVttBytes": 15929,
+ "arVttSha256": "e790bc065ffd851725f2ff4659379e37974e6f87b497e9ba7088cc95e8d8e29b",
+ "arabicLatinLines": []
+}
