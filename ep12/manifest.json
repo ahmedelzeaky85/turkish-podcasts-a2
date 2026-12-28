@@ -1,0 +1,41 @@
+{
+ "id": "tr-a2-ep12",
+ "order": 12,
+ "level": "A2",
+ "language": "tr",
+ "titleEn": "İlk Hafta Bir Hata",
+ "titleAr": "خطأ في الأسبوع الأول",
+ "durationSeconds": 754.18,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 17857041,
+   "sha256": "c634dc71aed914e6c93bee6f9238b4b797ae041c0383da20249e4aaba1f7f2f6"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 12348293,
+   "sha256": "2b3bd6f35b85fc7d8392a0a5e1b6dc070817264e3a3977e04e8906e21225cd1e"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 9996861,
+   "sha256": "3de466370cf9167e77930ccc2e4a3790dd5e498b2d0456123d065479e65aeee8"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 184,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/turkish-podcasts-a2/main/ep12/lines/",
+  "ext": "mp3",
+  "count": 184,
+  "ver": "07ffc763",
+  "prefix": "tr-a2-ep12"
+ },
+ "arVtt": "ep12.ar.vtt",
+ "arVttBytes": 16688,
+ "arVttSha256": "09e567c7c2a464f655b3047e05a31d261c4cf04d94f7ae48c7329f2ab0c252af",
+ "arabicLatinLines": []
+}
