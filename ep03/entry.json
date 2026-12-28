@@ -1,0 +1,1554 @@
+{
+ "id": "tr-a2-ep03",
+ "kind": "podcast",
+ "level": "A2",
+ "order": 3,
+ "titleEn": "Ev Arıyoruz",
+ "titleAr": "نبحث عن شقة",
+ "productionStatus": "ready",
+ "voiceRevision": "tr-aoede-charon-1",
+ "producerReleaseHold": false,
+ "releaseStatus": "preview_ready",
+ "holdReasons": [],
+ "durationSeconds": 776.64,
+ "renditions": [],
+ "missing": [
+  "quizzes"
+ ],
+ "sentences": [],
+ "quiz": [],
+ "quizAvailable": false,
+ "arVtt": null,
+ "mediaNeedsReverify": false,
+ "contentMissing": false,
+ "format": "dialogue",
+ "transcript": [
+  {
+   "n": 1,
+   "speaker": "Elif",
+   "en": "Herkese merhaba ve «Türkçe Kolay»a tekrar hoş geldiniz. Türkçeyi adım adım öğreten podcast.",
+   "ar": "مرحباً بعودتكم إلى «توركجه كولاي»، البودكاست الذي يعلّمكم التركية خطوة بخطوة.",
+   "start": 0.0,
+   "end": 7.56
+  },
+  {
+   "n": 2,
+   "speaker": "Elif",
+   "en": "Bu, ikinci seviye, üçüncü bölüm.",
+   "ar": "هذا هو المستوى المبتدئ الثاني، الحلقة الثالثة.",
+   "start": 7.91,
+   "end": 11.11
+  },
+  {
+   "n": 3,
+   "speaker": "Elif",
+   "en": "Bugün «Ev Arıyoruz» hikâyesini dinleyeceksiniz.",
+   "ar": "اليوم تستمعون إلى قصة «نبحث عن شقة».",
+   "start": 11.46,
+   "end": 15.18
+  },
+  {
+   "n": 4,
+   "speaker": "Elif",
+   "en": "Elif'in iki çocuğu var ve şimdiki ev küçük geliyor. Daha büyük bir ev arıyor.",
+   "ar": "لإليف طفلان، والبيت الحالي أصبح صغيراً عليهما. إنها تبحث عن بيت أكبر.",
+   "start": 15.53,
+   "end": 21.05
+  },
+  {
+   "n": 5,
+   "speaker": "Elif",
+   "en": "Kerem onunla birlikte üç eve bakıyor. Her evin bir sorunu var.",
+   "ar": "يذهب كريم معها لرؤية ثلاثة بيوت. ولكل بيت مشكلة.",
+   "start": 21.4,
+   "end": 27.08
+  },
+  {
+   "n": 6,
+   "speaker": "Elif",
+   "en": "Ev bakmak yorucu bir iştir. Ama sabırlı olmak gerekir.",
+   "ar": "البحث عن بيت عمل مرهق، لكن الصبر مطلوب.",
+   "start": 27.43,
+   "end": 31.75
+  },
+  {
+   "n": 7,
+   "speaker": "Elif",
+   "en": "Önce konuşmayı dinleyin, sonra bir daha dinleyin ve yüksek sesle tekrar edin.",
+   "ar": "استمعوا إلى المحادثة أولاً، ثم استمعوا مرة أخرى وكرّروا بصوت عالٍ.",
+   "start": 32.1,
+   "end": 39.22
+  },
+  {
+   "n": 8,
+   "speaker": "Elif",
+   "en": "Hikâye üç bölümden oluşuyor. Her bölümden sonra önemli cümleleri tekrar ediyorum.",
+   "ar": "تتكوّن القصة من ثلاثة أجزاء. بعد كل جزء أكرّر الجمل المهمة.",
+   "start": 39.57,
+   "end": 45.53
+  },
+  {
+   "n": 9,
+   "speaker": "Elif",
+   "en": "Sonunda on cümle tekrar ediyoruz ve siz yüksek sesle cevap veriyorsunuz.",
+   "ar": "وفي النهاية نراجع عشر جمل، وأنتم تجيبون بصوت عالٍ.",
+   "start": 45.88,
+   "end": 52.16
+  },
+  {
+   "n": 10,
+   "speaker": "Elif",
+   "en": "Hazır mısınız? Başlayalım.",
+   "ar": "هل أنتم مستعدون؟ لنبدأ.",
+   "start": 53.16,
+   "end": 55.64
+  },
+  {
+   "n": 11,
+   "speaker": "Elif",
+   "en": "Birinci bölüm: birinci ev.",
+   "ar": "الجزء الأولى: البيت الأول.",
+   "start": 56.64,
+   "end": 59.2
+  },
+  {
+   "n": 12,
+   "speaker": "Kerem",
+   "en": "Bugün üç eve bakacağız. Hazır mısın?",
+   "ar": "سنرى ثلاثة بيوت اليوم. هل أنتِ مستعدة؟",
+   "start": 59.55,
+   "end": 62.59
+  },
+  {
+   "n": 13,
+   "speaker": "Elif",
+   "en": "Hazırım. Ama biraz heyecanlıyım.",
+   "ar": "مستعدة. لكنني متوترة قليلاً.",
+   "start": 62.94,
+   "end": 65.42
+  },
+  {
+   "n": 14,
+   "speaker": "Kerem",
+   "en": "Neden?",
+   "ar": "لماذا؟",
+   "start": 65.77,
+   "end": 66.81
+  },
+  {
+   "n": 15,
+   "speaker": "Elif",
+   "en": "Çünkü doğru evi bulmak zor. Bir de kira çok yüksek.",
+   "ar": "لأن إيجاد البيت المناسب صعب. والإيجار مرتفع جداً.",
+   "start": 67.16,
+   "end": 71.56
+  },
+  {
+   "n": 16,
+   "speaker": "Kerem",
+   "en": "Önce bakalım, sonra konuşuruz.",
+   "ar": "لننظر أولاً، ثم نتكلم.",
+   "start": 71.91,
+   "end": 74.83
+  },
+  {
+   "n": 17,
+   "speaker": "Elif",
+   "en": "Emlakçı bizi birinci evde bekliyor.",
+   "ar": "السمسار ينتظرنا في البيت الأول.",
+   "start": 75.18,
+   "end": 78.18
+  },
+  {
+   "n": 18,
+   "speaker": "Kerem",
+   "en": "Bina eski görünüyor.",
+   "ar": "يبدو المبنى قديماً.",
+   "start": 78.53,
+   "end": 80.73
+  },
+  {
+   "n": 19,
+   "speaker": "Elif",
+   "en": "Evet. Ama içi önemli, dışı değil.",
+   "ar": "نعم. لكن المهم الداخل، لا الخارج.",
+   "start": 81.08,
+   "end": 84.28
+  },
+  {
+   "n": 20,
+   "speaker": "Kerem",
+   "en": "Kapıyı çaldık. Emlakçı açtı.",
+   "ar": "طرقنا الباب. فتح السمسار.",
+   "start": 84.63,
+   "end": 87.27
+  },
+  {
+   "n": 21,
+   "speaker": "Elif",
+   "en": "Merhaba. Ev kaç metrekare?",
+   "ar": "مرحباً. كم مساحة البيت؟",
+   "start": 87.62,
+   "end": 90.58
+  },
+  {
+   "n": 22,
+   "speaker": "Kerem",
+   "en": "«Yetmiş metrekare» dedi.",
+   "ar": "قال: «سبعون متراً مربعاً».",
+   "start": 90.93,
+   "end": 93.33
+  },
+  {
+   "n": 23,
+   "speaker": "Elif",
+   "en": "İki çocuk için biraz küçük.",
+   "ar": "صغير بعض الشيء لطفلين.",
+   "start": 93.68,
+   "end": 96.0
+  },
+  {
+   "n": 24,
+   "speaker": "Kerem",
+   "en": "Kaç oda var?",
+   "ar": "كم غرفة فيه؟",
+   "start": 96.35,
+   "end": 97.95
+  },
+  {
+   "n": 25,
+   "speaker": "Elif",
+   "en": "«Bir salon ve iki oda» dedi.",
+   "ar": "قال: «صالة وغرفتان».",
+   "start": 98.3,
+   "end": 101.5
+  },
+  {
+   "n": 26,
+   "speaker": "Kerem",
+   "en": "Mutfağa bakalım mı?",
+   "ar": "هل ننظر إلى المطبخ؟",
+   "start": 101.85,
+   "end": 103.49
+  },
+  {
+   "n": 27,
+   "speaker": "Elif",
+   "en": "Bakalım. Mutfak benim için önemli.",
+   "ar": "لننظر. المطبخ مهم بالنسبة لي.",
+   "start": 103.84,
+   "end": 106.68
+  },
+  {
+   "n": 28,
+   "speaker": "Kerem",
+   "en": "Mutfak çok küçük ve penceresi yok.",
+   "ar": "المطبخ صغير جداً وليس فيه نافذة.",
+   "start": 107.03,
+   "end": 110.75
+  },
+  {
+   "n": 29,
+   "speaker": "Elif",
+   "en": "Penceresiz mutfakta yemek yapamam.",
+   "ar": "لا أستطيع الطبخ في مطبخ بلا نافذة.",
+   "start": 111.1,
+   "end": 113.9
+  },
+  {
+   "n": 30,
+   "speaker": "Kerem",
+   "en": "Bir de banyo var. Banyo da eski.",
+   "ar": "وهناك حمام أيضاً. الحمام قديم كذلك.",
+   "start": 114.25,
+   "end": 117.17
+  },
+  {
+   "n": 31,
+   "speaker": "Elif",
+   "en": "Kirası ne kadar?",
+   "ar": "كم إيجاره؟",
+   "start": 117.52,
+   "end": 119.4
+  },
+  {
+   "n": 32,
+   "speaker": "Kerem",
+   "en": "«On iki bin lira» dedi.",
+   "ar": "قال: «اثنا عشر ألف ليرة».",
+   "start": 119.75,
+   "end": 122.23
+  },
+  {
+   "n": 33,
+   "speaker": "Elif",
+   "en": "On iki bin mi? Bu ev için çok fazla.",
+   "ar": "اثنا عشر ألفاً؟ هذا كثير جداً لهذا البيت.",
+   "start": 122.58,
+   "end": 125.94
+  },
+  {
+   "n": 34,
+   "speaker": "Kerem",
+   "en": "Katılıyorum. Bu ev olmaz.",
+   "ar": "أوافقك. هذا البيت لا يصلح.",
+   "start": 126.29,
+   "end": 128.81
+  },
+  {
+   "n": 35,
+   "speaker": "Elif",
+   "en": "Emlakçıya ne diyelim?",
+   "ar": "ماذا نقول للسمسار؟",
+   "start": 129.16,
+   "end": 131.12
+  },
+  {
+   "n": 36,
+   "speaker": "Kerem",
+   "en": "«Teşekkür ederiz, düşüneceğiz» diyelim.",
+   "ar": "لنقل: «شكراً، سنفكر».",
+   "start": 131.47,
+   "end": 133.95
+  },
+  {
+   "n": 37,
+   "speaker": "Elif",
+   "en": "Böyle söylemek kaba olmaz mı?",
+   "ar": "ألا يكون هذا وقاحة؟",
+   "start": 134.3,
+   "end": 136.54
+  },
+  {
+   "n": 38,
+   "speaker": "Kerem",
+   "en": "Hayır. Emlakçılar buna alışkın.",
+   "ar": "لا. السماسرة معتادون على ذلك.",
+   "start": 136.89,
+   "end": 139.33
+  },
+  {
+   "n": 39,
+   "speaker": "Elif",
+   "en": "Tamam. Bir sonraki eve gidelim.",
+   "ar": "حسناً. لنذهب إلى البيت التالي.",
+   "start": 139.68,
+   "end": 142.08
+  },
+  {
+   "n": 40,
+   "speaker": "Elif",
+   "en": "Birinci bölümün önemli cümleleri.",
+   "ar": "الجمل المهمة في الجزء الأولى.",
+   "start": 143.08,
+   "end": 146.08
+  },
+  {
+   "n": 41,
+   "speaker": "Elif",
+   "en": "Üç eve bakacağız.",
+   "ar": "سنرى ثلاثة بيوت.",
+   "start": 146.43,
+   "end": 148.15
+  },
+  {
+   "n": 42,
+   "speaker": "Elif",
+   "en": "Bir daha: Üç eve bakacağız.",
+   "ar": "مرة أخرى: سنرى ثلاثة بيوت.",
+   "start": 148.5,
+   "end": 151.74
+  },
+  {
+   "n": 43,
+   "speaker": "Elif",
+   "en": "Birinci ev yetmiş metrekareydi.",
+   "ar": "البيت الأول كان سبعين متراً مربعاً.",
+   "start": 152.09,
+   "end": 155.01
+  },
+  {
+   "n": 44,
+   "speaker": "Elif",
+   "en": "Bir daha: Birinci ev yetmiş metrekareydi.",
+   "ar": "مرة أخرى: البيت الأول كان سبعين متراً مربعاً.",
+   "start": 155.36,
+   "end": 159.56
+  },
+  {
+   "n": 45,
+   "speaker": "Elif",
+   "en": "Mutfakta pencere yoktu.",
+   "ar": "لم تكن في المطبخ نافذة.",
+   "start": 159.91,
+   "end": 162.15
+  },
+  {
+   "n": 46,
+   "speaker": "Elif",
+   "en": "Bir daha: Mutfakta pencere yoktu.",
+   "ar": "مرة أخرى: لم تكن في المطبخ نافذة.",
+   "start": 162.5,
+   "end": 166.66
+  },
+  {
+   "n": 47,
+   "speaker": "Elif",
+   "en": "Kirası on iki bin liraydı.",
+   "ar": "كان إيجاره اثني عشر ألف ليرة.",
+   "start": 167.01,
+   "end": 169.77
+  },
+  {
+   "n": 48,
+   "speaker": "Elif",
+   "en": "Bir daha: Kirası on iki bin liraydı.",
+   "ar": "مرة أخرى: كان إيجاره اثني عشر ألف ليرة.",
+   "start": 170.12,
+   "end": 173.48
+  },
+  {
+   "n": 49,
+   "speaker": "Elif",
+   "en": "Bu ev için çok fazla.",
+   "ar": "هذا كثير جداً لهذا البيت.",
+   "start": 173.83,
+   "end": 175.95
+  },
+  {
+   "n": 50,
+   "speaker": "Elif",
+   "en": "Bir daha: Bu ev için çok fazla.",
+   "ar": "مرة أخرى: هذا كثير جداً لهذا البيت.",
+   "start": 176.3,
+   "end": 179.66
+  },
+  {
+   "n": 51,
+   "speaker": "Elif",
+   "en": "Emlakçıya «düşüneceğiz» dedik.",
+   "ar": "قلنا للسمسار: «سنفكر».",
+   "start": 180.01,
+   "end": 182.73
+  },
+  {
+   "n": 52,
+   "speaker": "Elif",
+   "en": "Bir daha: Emlakçıya «düşüneceğiz» dedik.",
+   "ar": "مرة أخرى: قلنا للسمسار: «سنفكر».",
+   "start": 183.08,
+   "end": 187.6
+  },
+  {
+   "n": 53,
+   "speaker": "Elif",
+   "en": "Ikinci bölüm: ikinci ev.",
+   "ar": "الجزء الثانية: البيت الثاني.",
+   "start": 188.6,
+   "end": 191.2
+  },
+  {
+   "n": 54,
+   "speaker": "Kerem",
+   "en": "İkinci ev merkeze yakın. Ama sokak biraz gürültülü.",
+   "ar": "البيت الثاني قريب من المركز. لكن الشارع صاخب قليلاً.",
+   "start": 191.55,
+   "end": 195.71
+  },
+  {
+   "n": 55,
+   "speaker": "Elif",
+   "en": "Gürültü beni rahatsız etmez. Çocuklar da gürültüye alışkın.",
+   "ar": "الضوضاء لا تزعجني. والأطفال معتادون عليها.",
+   "start": 196.06,
+   "end": 200.5
+  },
+  {
+   "n": 56,
+   "speaker": "Kerem",
+   "en": "Bina yeni. Asansör de var.",
+   "ar": "المبنى جديد. وفيه مصعد أيضاً.",
+   "start": 200.85,
+   "end": 203.49
+  },
+  {
+   "n": 57,
+   "speaker": "Elif",
+   "en": "Asansör benim için çok önemli. Üçüncü kata çıkmak zor.",
+   "ar": "المصعد مهم جداً لي. الصعود إلى الطابق الثالث صعب.",
+   "start": 203.84,
+   "end": 208.36
+  },
+  {
+   "n": 58,
+   "speaker": "Kerem",
+   "en": "İçeri girdik. Salon büyük ve aydınlık.",
+   "ar": "دخلنا. الصالة كبيرة ومشرقة.",
+   "start": 208.71,
+   "end": 212.39
+  },
+  {
+   "n": 59,
+   "speaker": "Elif",
+   "en": "Bu salon çok güzel. Çocuklar burada oynayabilir.",
+   "ar": "هذه الصالة جميلة جداً. يمكن للأطفال اللعب هنا.",
+   "start": 212.74,
+   "end": 217.38
+  },
+  {
+   "n": 60,
+   "speaker": "Kerem",
+   "en": "Odalar da iyi. Üç oda var.",
+   "ar": "الغرف جيدة أيضاً. هناك ثلاث غرف.",
+   "start": 217.73,
+   "end": 220.13
+  },
+  {
+   "n": 61,
+   "speaker": "Elif",
+   "en": "Üç oda mı? Bu bizim için ideal.",
+   "ar": "ثلاث غرف؟ هذا مثالي لنا.",
+   "start": 220.48,
+   "end": 223.52
+  },
+  {
+   "n": 62,
+   "speaker": "Kerem",
+   "en": "Ama bir sorun var. Mutfak penceresi sokağa bakıyor.",
+   "ar": "لكن هناك مشكلة. نافذة المطبخ تطل على الشارع.",
+   "start": 223.87,
+   "end": 227.87
+  },
+  {
+   "n": 63,
+   "speaker": "Elif",
+   "en": "Yani çok gürültü olacak.",
+   "ar": "أي سيكون هناك ضجيج كثير.",
+   "start": 228.22,
+   "end": 230.42
+  },
+  {
+   "n": 64,
+   "speaker": "Kerem",
+   "en": "Evet. Sabah altıdan itibaren arabalar geçiyor.",
+   "ar": "نعم. من السادسة صباحاً تمرّ السيارات.",
+   "start": 230.77,
+   "end": 235.33
+  },
+  {
+   "n": 65,
+   "speaker": "Elif",
+   "en": "Okula uzak mı?",
+   "ar": "هل هو بعيد عن المدرسة؟",
+   "start": 235.68,
+   "end": 237.4
+  },
+  {
+   "n": 66,
+   "speaker": "Kerem",
+   "en": "Yürüyerek yirmi dakika. Otobüsle on dakika.",
+   "ar": "عشرون دقيقة سيراً. وعشر دقائق بالحافلة.",
+   "start": 237.75,
+   "end": 241.95
+  },
+  {
+   "n": 67,
+   "speaker": "Elif",
+   "en": "Otobüs sık mı geçiyor?",
+   "ar": "هل تمرّ الحافلات كثيراً؟",
+   "start": 242.3,
+   "end": 244.38
+  },
+  {
+   "n": 68,
+   "speaker": "Kerem",
+   "en": "On beş dakikada bir. Bu iyi.",
+   "ar": "كل خمس عشرة دقيقة. هذا جيد.",
+   "start": 244.73,
+   "end": 247.37
+  },
+  {
+   "n": 69,
+   "speaker": "Elif",
+   "en": "Kirası ne kadar?",
+   "ar": "كم إيجاره؟",
+   "start": 247.72,
+   "end": 249.6
+  },
+  {
+   "n": 70,
+   "speaker": "Kerem",
+   "en": "On dört bin lira. Ama pazarlık yapabiliriz.",
+   "ar": "أربعة عشر ألف ليرة. لكن يمكننا المساومة.",
+   "start": 249.95,
+   "end": 253.59
+  },
+  {
+   "n": 71,
+   "speaker": "Elif",
+   "en": "On dört bin benim bütçemin üstünde.",
+   "ar": "أربعة عشر ألفاً فوق ميزانيتي.",
+   "start": 253.94,
+   "end": 257.1
+  },
+  {
+   "n": 72,
+   "speaker": "Kerem",
+   "en": "Bütçen ne kadar?",
+   "ar": "كم ميزانيتك؟",
+   "start": 257.45,
+   "end": 259.05
+  },
+  {
+   "n": 73,
+   "speaker": "Elif",
+   "en": "En fazla on iki bin.",
+   "ar": "اثنا عشر ألفاً كأقصى حد.",
+   "start": 259.4,
+   "end": 261.6
+  },
+  {
+   "n": 74,
+   "speaker": "Kerem",
+   "en": "O zaman bu ev de zor.",
+   "ar": "إذن هذا البيت صعب أيضاً.",
+   "start": 261.95,
+   "end": 264.15
+  },
+  {
+   "n": 75,
+   "speaker": "Elif",
+   "en": "Ama çok güzel. Keşke daha ucuz olsaydı.",
+   "ar": "لكنه جميل جداً. ليتَه كان أرخص.",
+   "start": 264.5,
+   "end": 268.02
+  },
+  {
+   "n": 76,
+   "speaker": "Kerem",
+   "en": "«Keşke» ile cümle kurmak güzel, ama kirayı düşürmüyor.",
+   "ar": "الجملة بـ«ليت» جميلة، لكنها لا تخفّض الإيجار.",
+   "start": 268.37,
+   "end": 272.69
+  },
+  {
+   "n": 77,
+   "speaker": "Elif",
+   "en": "Doğru. Üçüncü eve bakalım.",
+   "ar": "صحيح. لننظر إلى البيت الثالث.",
+   "start": 273.04,
+   "end": 275.64
+  },
+  {
+   "n": 78,
+   "speaker": "Kerem",
+   "en": "Üçüncü ev biraz uzak. Ama kirası uygun.",
+   "ar": "البيت الثالث بعيد قليلاً. لكن إيجاره مناسب.",
+   "start": 275.99,
+   "end": 279.91
+  },
+  {
+   "n": 79,
+   "speaker": "Elif",
+   "en": "Ikinci bölümün önemli cümleleri.",
+   "ar": "الجمل المهمة في الجزء الثانية.",
+   "start": 280.91,
+   "end": 283.75
+  },
+  {
+   "n": 80,
+   "speaker": "Elif",
+   "en": "İkinci ev merkeze yakındı.",
+   "ar": "البيت الثاني كان قريباً من المركز.",
+   "start": 284.1,
+   "end": 286.5
+  },
+  {
+   "n": 81,
+   "speaker": "Elif",
+   "en": "Bir daha: İkinci ev merkeze yakındı.",
+   "ar": "مرة أخرى: البيت الثاني كان قريباً من المركز.",
+   "start": 286.85,
+   "end": 290.73
+  },
+  {
+   "n": 82,
+   "speaker": "Elif",
+   "en": "Salon büyük ve aydınlıktı.",
+   "ar": "كانت الصالة كبيرة ومشرقة.",
+   "start": 291.08,
+   "end": 293.84
+  },
+  {
+   "n": 83,
+   "speaker": "Elif",
+   "en": "Bir daha: Salon büyük ve aydınlıktı.",
+   "ar": "مرة أخرى: كانت الصالة كبيرة ومشرقة.",
+   "start": 294.19,
+   "end": 298.15
+  },
+  {
+   "n": 84,
+   "speaker": "Elif",
+   "en": "Mutfak penceresi sokağa bakıyordu.",
+   "ar": "كانت نافذة المطبخ تطل على الشارع.",
+   "start": 298.5,
+   "end": 301.5
+  },
+  {
+   "n": 85,
+   "speaker": "Elif",
+   "en": "Bir daha: Mutfak penceresi sokağa bakıyordu.",
+   "ar": "مرة أخرى: كانت نافذة المطبخ تطل على الشارع.",
+   "start": 301.85,
+   "end": 306.09
+  },
+  {
+   "n": 86,
+   "speaker": "Elif",
+   "en": "Kirası on dört bin liraydı.",
+   "ar": "كان إيجاره أربعة عشر ألف ليرة.",
+   "start": 306.44,
+   "end": 309.16
+  },
+  {
+   "n": 87,
+   "speaker": "Elif",
+   "en": "Bir daha: Kirası on dört bin liraydı.",
+   "ar": "مرة أخرى: كان إيجاره أربعة عشر ألف ليرة.",
+   "start": 309.51,
+   "end": 313.11
+  },
+  {
+   "n": 88,
+   "speaker": "Elif",
+   "en": "Bütçem on iki bin liraydı.",
+   "ar": "كانت ميزانيتي اثني عشر ألف ليرة.",
+   "start": 313.46,
+   "end": 315.98
+  },
+  {
+   "n": 89,
+   "speaker": "Elif",
+   "en": "Bir daha: Bütçem on iki bin liraydı.",
+   "ar": "مرة أخرى: كانت ميزانيتي اثني عشر ألف ليرة.",
+   "start": 316.33,
+   "end": 320.81
+  },
+  {
+   "n": 90,
+   "speaker": "Elif",
+   "en": "«Keşke daha ucuz olsaydı» dedim.",
+   "ar": "قلت: «ليته كان أرخص».",
+   "start": 321.16,
+   "end": 324.16
+  },
+  {
+   "n": 91,
+   "speaker": "Elif",
+   "en": "Bir daha: «Keşke daha ucuz olsaydı» dedim.",
+   "ar": "مرة أخرى: قلت: «ليته كان أرخص».",
+   "start": 324.51,
+   "end": 328.55
+  },
+  {
+   "n": 92,
+   "speaker": "Elif",
+   "en": "Üçüncü bölüm: üçüncü ev.",
+   "ar": "الجزء الثالثة: البيت الثالث.",
+   "start": 329.55,
+   "end": 332.23
+  },
+  {
+   "n": 93,
+   "speaker": "Kerem",
+   "en": "İşte geldik. Bina sakin bir sokakta.",
+   "ar": "لقد وصلنا. المبنى في شارع هادئ.",
+   "start": 332.58,
+   "end": 335.78
+  },
+  {
+   "n": 94,
+   "speaker": "Elif",
+   "en": "Sokak gerçekten sessiz. Bu çok iyi.",
+   "ar": "الشارع هادئ فعلاً. هذا جيد جداً.",
+   "start": 336.13,
+   "end": 340.05
+  },
+  {
+   "n": 95,
+   "speaker": "Kerem",
+   "en": "Ev sahibi bizi bekliyor. Yaşlı bir bey.",
+   "ar": "صاحب البيت ينتظرنا. رجل مسنّ.",
+   "start": 340.4,
+   "end": 343.88
+  },
+  {
+   "n": 96,
+   "speaker": "Elif",
+   "en": "Merhaba. Evin kaç odası var?",
+   "ar": "مرحباً. كم غرفة في البيت؟",
+   "start": 344.23,
+   "end": 347.47
+  },
+  {
+   "n": 97,
+   "speaker": "Kerem",
+   "en": "«İki oda ve bir salon» dedi. Bir de balkon var.",
+   "ar": "قال: «غرفتان وصالة». وهناك شرفة أيضاً.",
+   "start": 347.82,
+   "end": 352.3
+  },
+  {
+   "n": 98,
+   "speaker": "Elif",
+   "en": "Balkon mu? Çocuklar çok sevinir.",
+   "ar": "شرفة؟ سيفرح الأطفال كثيراً.",
+   "start": 352.65,
+   "end": 355.41
+  },
+  {
+   "n": 99,
+   "speaker": "Kerem",
+   "en": "Mutfak küçük ama penceresi var.",
+   "ar": "المطبخ صغير لكن فيه نافذة.",
+   "start": 355.76,
+   "end": 358.68
+  },
+  {
+   "n": 100,
+   "speaker": "Elif",
+   "en": "Pencereli mutfak yeter bana.",
+   "ar": "مطبخ بنافذة يكفيني.",
+   "start": 359.03,
+   "end": 361.47
+  },
+  {
+   "n": 101,
+   "speaker": "Kerem",
+   "en": "Banyo da yeni yapılmış.",
+   "ar": "الحمام مجدّد أيضاً.",
+   "start": 361.82,
+   "end": 363.94
+  },
+  {
+   "n": 102,
+   "speaker": "Elif",
+   "en": "Bu ev temiz ve sıcak görünüyor.",
+   "ar": "هذا البيت يبدو نظيفاً ودافئاً.",
+   "start": 364.29,
+   "end": 367.21
+  },
+  {
+   "n": 103,
+   "speaker": "Kerem",
+   "en": "Kirası on bir bin lira.",
+   "ar": "إيجاره أحد عشر ألف ليرة.",
+   "start": 367.56,
+   "end": 370.36
+  },
+  {
+   "n": 104,
+   "speaker": "Elif",
+   "en": "On bir bin mi? Bütçeme uygun.",
+   "ar": "أحد عشر ألفاً؟ يناسب ميزانيتي.",
+   "start": 370.71,
+   "end": 373.55
+  },
+  {
+   "n": 105,
+   "speaker": "Kerem",
+   "en": "Ama okula uzak. Yürüyerek otuz beş dakika.",
+   "ar": "لكنه بعيد عن المدرسة. خمس وثلاثون دقيقة سيراً.",
+   "start": 373.9,
+   "end": 377.74
+  },
+  {
+   "n": 106,
+   "speaker": "Elif",
+   "en": "Otobüs var mı?",
+   "ar": "هل هناك حافلة؟",
+   "start": 378.09,
+   "end": 379.81
+  },
+  {
+   "n": 107,
+   "speaker": "Kerem",
+   "en": "Var. Ama sabah çok kalabalık oluyor.",
+   "ar": "نعم. لكنها مزدحمة جداً صباحاً.",
+   "start": 380.16,
+   "end": 383.36
+  },
+  {
+   "n": 108,
+   "speaker": "Elif",
+   "en": "Çocuklar için zor olabilir.",
+   "ar": "قد يكون صعباً على الأطفال.",
+   "start": 383.71,
+   "end": 385.87
+  },
+  {
+   "n": 109,
+   "speaker": "Kerem",
+   "en": "Bir de ısıtma sistemi eski. Kışın fatura yüksek olabilir.",
+   "ar": "ونظام التدفئة قديم أيضاً. قد تكون الفاتورة عالية في الشتاء.",
+   "start": 386.22,
+   "end": 390.62
+  },
+  {
+   "n": 110,
+   "speaker": "Elif",
+   "en": "Yine de en iyi seçenek bu.",
+   "ar": "ومع ذلك، هذا أفضل خيار.",
+   "start": 390.97,
+   "end": 393.33
+  },
+  {
+   "n": 111,
+   "speaker": "Kerem",
+   "en": "Ev sahibiyle konuşmak ister misin?",
+   "ar": "هل تريدين الكلام مع صاحب البيت؟",
+   "start": 393.68,
+   "end": 396.04
+  },
+  {
+   "n": 112,
+   "speaker": "Elif",
+   "en": "İsterim. Ama nasıl başlayacağımı bilmiyorum.",
+   "ar": "أريد. لكنني لا أعرف كيف أبدأ.",
+   "start": 396.39,
+   "end": 399.59
+  },
+  {
+   "n": 113,
+   "speaker": "Kerem",
+   "en": "Basit. «Evi çok beğendim» de, sonra sorularını sor.",
+   "ar": "بسيط. قولي: «أعجبني البيت كثيراً»، ثم اسألي أسئلتك.",
+   "start": 399.94,
+   "end": 403.86
+  },
+  {
+   "n": 114,
+   "speaker": "Elif",
+   "en": "Evi çok beğendim. Ama okula uzak.",
+   "ar": "أعجبني البيت كثيراً. لكنه بعيد عن المدرسة.",
+   "start": 404.21,
+   "end": 407.61
+  },
+  {
+   "n": 115,
+   "speaker": "Kerem",
+   "en": "Ev sahibi dedi ki: «Otobüs durağı kapının önünde.»",
+   "ar": "قال صاحب البيت: «موقف الحافلة أمام الباب».",
+   "start": 407.96,
+   "end": 412.2
+  },
+  {
+   "n": 116,
+   "speaker": "Elif",
+   "en": "Bir de ısıtma sistemini sordum.",
+   "ar": "وسألت أيضاً عن نظام التدفئة.",
+   "start": 412.55,
+   "end": 415.07
+  },
+  {
+   "n": 117,
+   "speaker": "Kerem",
+   "en": "Ne dedi?",
+   "ar": "وماذا قال؟",
+   "start": 415.42,
+   "end": 416.62
+  },
+  {
+   "n": 118,
+   "speaker": "Elif",
+   "en": "«Gelecek yıl değiştireceğim» dedi.",
+   "ar": "قال: «سأغيّره العام القادم».",
+   "start": 416.97,
+   "end": 419.97
+  },
+  {
+   "n": 119,
+   "speaker": "Kerem",
+   "en": "Söz mü?",
+   "ar": "هل وعد؟",
+   "start": 420.32,
+   "end": 421.48
+  },
+  {
+   "n": 120,
+   "speaker": "Elif",
+   "en": "Söz verdi. Ama sözler kâğıda yazılmazsa unutulur.",
+   "ar": "وعد. لكن الوعود تُنسى إن لم تُكتب على ورق.",
+   "start": 421.83,
+   "end": 425.95
+  },
+  {
+   "n": 121,
+   "speaker": "Kerem",
+   "en": "Haklısın. Sözleşmeye yazdıralım.",
+   "ar": "أنتِ محقة. لنجعله يكتبها في العقد.",
+   "start": 426.3,
+   "end": 428.74
+  },
+  {
+   "n": 122,
+   "speaker": "Elif",
+   "en": "O zaman bu evi tutuyorum.",
+   "ar": "إذن سأستأجر هذا البيت.",
+   "start": 429.09,
+   "end": 431.29
+  },
+  {
+   "n": 123,
+   "speaker": "Kerem",
+   "en": "Tebrikler! Yeni evin hayırlı olsun.",
+   "ar": "مبروك! بيتك الجديد مبارك.",
+   "start": 431.64,
+   "end": 434.92
+  },
+  {
+   "n": 124,
+   "speaker": "Elif",
+   "en": "Teşekkür ederim Kerem. Bugün bana çok yardım ettin.",
+   "ar": "شكراً لك يا كريم. لقد ساعدتني كثيراً اليوم.",
+   "start": 435.27,
+   "end": 438.87
+  },
+  {
+   "n": 125,
+   "speaker": "Kerem",
+   "en": "Taşınırken de yardım ederim.",
+   "ar": "سأساعدك أيضاً أثناء الانتقال.",
+   "start": 439.22,
+   "end": 441.34
+  },
+  {
+   "n": 126,
+   "speaker": "Elif",
+   "en": "O zaman hiç yalnız değilim.",
+   "ar": "إذن أنا لست وحدي أبداً.",
+   "start": 441.69,
+   "end": 444.09
+  },
+  {
+   "n": 127,
+   "speaker": "Elif",
+   "en": "Üçüncü bölümün önemli cümleleri.",
+   "ar": "الجمل المهمة في الجزء الثالثة.",
+   "start": 445.09,
+   "end": 448.09
+  },
+  {
+   "n": 128,
+   "speaker": "Elif",
+   "en": "Üçüncü ev sakin bir sokaktaydı.",
+   "ar": "كان البيت الثالث في شارع هادئ.",
+   "start": 448.44,
+   "end": 451.52
+  },
+  {
+   "n": 129,
+   "speaker": "Elif",
+   "en": "Bir daha: Üçüncü ev sakin bir sokaktaydı.",
+   "ar": "مرة أخرى: كان البيت الثالث في شارع هادئ.",
+   "start": 451.87,
+   "end": 456.79
+  },
+  {
+   "n": 130,
+   "speaker": "Elif",
+   "en": "Balkonu vardı ve mutfağı pencereliydi.",
+   "ar": "كان فيه شرفة، ومطبخه بنافذة.",
+   "start": 457.14,
+   "end": 460.46
+  },
+  {
+   "n": 131,
+   "speaker": "Elif",
+   "en": "Bir daha: Balkonu vardı ve mutfağı pencereliydi.",
+   "ar": "مرة أخرى: كان فيه شرفة، ومطبخه بنافذة.",
+   "start": 460.81,
+   "end": 465.69
+  },
+  {
+   "n": 132,
+   "speaker": "Elif",
+   "en": "Kirası on bir bin liraydı.",
+   "ar": "كان إيجاره أحد عشر ألف ليرة.",
+   "start": 466.04,
+   "end": 468.88
+  },
+  {
+   "n": 133,
+   "speaker": "Elif",
+   "en": "Bir daha: Kirası on bir bin liraydı.",
+   "ar": "مرة أخرى: كان إيجاره أحد عشر ألف ليرة.",
+   "start": 469.23,
+   "end": 472.99
+  },
+  {
+   "n": 134,
+   "speaker": "Elif",
+   "en": "Okula uzaktı ama otobüs vardı.",
+   "ar": "كان بعيداً عن المدرسة، لكن هناك حافلة.",
+   "start": 473.34,
+   "end": 476.26
+  },
+  {
+   "n": 135,
+   "speaker": "Elif",
+   "en": "Bir daha: Okula uzaktı ama otobüs vardı.",
+   "ar": "مرة أخرى: كان بعيداً عن المدرسة، لكن هناك حافلة.",
+   "start": 476.61,
+   "end": 481.89
+  },
+  {
+   "n": 136,
+   "speaker": "Elif",
+   "en": "Isıtma sistemi eskiydi.",
+   "ar": "كان نظام التدفئة قديماً.",
+   "start": 482.24,
+   "end": 484.56
+  },
+  {
+   "n": 137,
+   "speaker": "Elif",
+   "en": "Bir daha: Isıtma sistemi eskiydi.",
+   "ar": "مرة أخرى: كان نظام التدفئة قديماً.",
+   "start": 484.91,
+   "end": 489.43
+  },
+  {
+   "n": 138,
+   "speaker": "Elif",
+   "en": "Ev sahibi gelecek yıl değiştireceğini söyledi.",
+   "ar": "قال صاحب البيت إنه سيغيّره العام القادم.",
+   "start": 489.78,
+   "end": 493.42
+  },
+  {
+   "n": 139,
+   "speaker": "Elif",
+   "en": "Bir daha: Ev sahibi gelecek yıl değiştireceğini söyledi.",
+   "ar": "مرة أخرى: قال صاحب البيت إنه سيغيّره العام القادم.",
+   "start": 493.77,
+   "end": 499.61
+  },
+  {
+   "n": 140,
+   "speaker": "Elif",
+   "en": "Sözü sözleşmeye yazdıralım.",
+   "ar": "لنجعل الوعد يُكتب في العقد.",
+   "start": 499.96,
+   "end": 502.48
+  },
+  {
+   "n": 141,
+   "speaker": "Elif",
+   "en": "Bir daha: Sözü sözleşmeye yazdıralım.",
+   "ar": "مرة أخرى: لنجعل الوعد يُكتب في العقد.",
+   "start": 502.83,
+   "end": 506.43
+  },
+  {
+   "n": 142,
+   "speaker": "Elif",
+   "en": "Yeni kelimeler.",
+   "ar": "كلمات جديدة.",
+   "start": 507.43,
+   "end": 508.95
+  },
+  {
+   "n": 143,
+   "speaker": "Elif",
+   "en": "emlakçı: ev kiralayan kişi.",
+   "ar": "السمسار: من يؤجّر البيوت.",
+   "start": 509.3,
+   "end": 512.66
+  },
+  {
+   "n": 144,
+   "speaker": "Elif",
+   "en": "metrekare: evin büyüklüğü.",
+   "ar": "المتر المربع: مساحة البيت.",
+   "start": 513.01,
+   "end": 516.01
+  },
+  {
+   "n": 145,
+   "speaker": "Elif",
+   "en": "kira: ev için her ay verilen para.",
+   "ar": "الإيجار: المال المدفوع شهرياً للبيت.",
+   "start": 516.36,
+   "end": 520.32
+  },
+  {
+   "n": 146,
+   "speaker": "Elif",
+   "en": "bütçe: paranın sınırı.",
+   "ar": "الميزانية: حدّ المال.",
+   "start": 520.67,
+   "end": 523.07
+  },
+  {
+   "n": 147,
+   "speaker": "Elif",
+   "en": "pazarlık: fiyatı düşürmek için konuşmak.",
+   "ar": "المساومة: الكلام لتخفيض السعر.",
+   "start": 523.42,
+   "end": 527.38
+  },
+  {
+   "n": 148,
+   "speaker": "Elif",
+   "en": "sözleşme: imzalanan kâğıt.",
+   "ar": "العقد: الورقة الموقّعة.",
+   "start": 527.73,
+   "end": 530.89
+  },
+  {
+   "n": 149,
+   "speaker": "Elif",
+   "en": "asansör: kata çıkaran makine.",
+   "ar": "المصعد: الآلة التي تصعد بك إلى الطابق.",
+   "start": 531.24,
+   "end": 534.24
+  },
+  {
+   "n": 150,
+   "speaker": "Elif",
+   "en": "balkon: evin dışındaki küçük yer.",
+   "ar": "الشرفة: المكان الصغير خارج البيت.",
+   "start": 534.59,
+   "end": 538.03
+  },
+  {
+   "n": 151,
+   "speaker": "Elif",
+   "en": "Şimdi on cümle. Ben söylüyorum, siz tekrar edin.",
+   "ar": "الآن عشر جمل. أنا أقول، وأنتم تكرّرون.",
+   "start": 539.03,
+   "end": 544.03
+  },
+  {
+   "n": 152,
+   "speaker": "Elif",
+   "en": "Tekrar edin: Üç eve baktık.",
+   "ar": "كرّروا: نظرنا إلى ثلاثة بيوت.",
+   "start": 548.03,
+   "end": 551.15
+  },
+  {
+   "n": 153,
+   "speaker": "Elif",
+   "en": "Tekrar edin: Birinci ev küçüktü ve pahalıydı.",
+   "ar": "كرّروا: البيت الأول كان صغيراً وغالياً.",
+   "start": 555.15,
+   "end": 559.83
+  },
+  {
+   "n": 154,
+   "speaker": "Elif",
+   "en": "Tekrar edin: İkinci evin salonu büyüktü.",
+   "ar": "كرّروا: كانت صالة البيت الثاني كبيرة.",
+   "start": 563.83,
+   "end": 568.31
+  },
+  {
+   "n": 155,
+   "speaker": "Elif",
+   "en": "Tekrar edin: Ama mutfak penceresi sokağa bakıyordu.",
+   "ar": "كرّروا: لكن نافذة المطبخ كانت تطل على الشارع.",
+   "start": 572.31,
+   "end": 577.31
+  },
+  {
+   "n": 156,
+   "speaker": "Elif",
+   "en": "Tekrar edin: Üçüncü ev sakin bir sokaktaydı.",
+   "ar": "كرّروا: البيت الثالث كان في شارع هادئ.",
+   "start": 581.31,
+   "end": 586.19
+  },
+  {
+   "n": 157,
+   "speaker": "Elif",
+   "en": "Tekrar edin: Kirası on bir bin liraydı.",
+   "ar": "كرّروا: كان إيجاره أحد عشر ألف ليرة.",
+   "start": 590.19,
+   "end": 593.79
+  },
+  {
+   "n": 158,
+   "speaker": "Elif",
+   "en": "Tekrar edin: Bütçeme uygundu.",
+   "ar": "كرّروا: كان يناسب ميزانيتي.",
+   "start": 597.79,
+   "end": 601.15
+  },
+  {
+   "n": 159,
+   "speaker": "Elif",
+   "en": "Tekrar edin: Ev sahibi ısıtmayı değiştireceğini söyledi.",
+   "ar": "كرّروا: قال صاحب البيت إنه سيغيّر التدفئة.",
+   "start": 605.15,
+   "end": 610.51
+  },
+  {
+   "n": 160,
+   "speaker": "Elif",
+   "en": "Tekrar edin: Sözü sözleşmeye yazdıralım.",
+   "ar": "كرّروا: لنجعل الوعد يُكتب في العقد.",
+   "start": 614.51,
+   "end": 618.47
+  },
+  {
+   "n": 161,
+   "speaker": "Elif",
+   "en": "Tekrar edin: Bu evi tutuyorum.",
+   "ar": "كرّروا: سأستأجر هذا البيت.",
+   "start": 622.47,
+   "end": 625.71
+  },
+  {
+   "n": 162,
+   "speaker": "Elif",
+   "en": "Şimdi kısa sorular. Cevabı duyacaksınız.",
+   "ar": "الآن أسئلة قصيرة. وستسمعون الجواب.",
+   "start": 626.71,
+   "end": 630.55
+  },
+  {
+   "n": 163,
+   "speaker": "Elif",
+   "en": "Elif neden yeni ev arıyor?",
+   "ar": "لماذا تبحث إليف عن بيت جديد؟",
+   "start": 630.9,
+   "end": 633.5
+  },
+  {
+   "n": 164,
+   "speaker": "Elif",
+   "en": "Cevap: çünkü şimdiki ev küçük.",
+   "ar": "الجواب: لأن البيت الحالي صغير.",
+   "start": 633.85,
+   "end": 637.37
+  },
+  {
+   "n": 165,
+   "speaker": "Elif",
+   "en": "Birinci evin kaç odası vardı?",
+   "ar": "كم غرفة كان في البيت الأول؟",
+   "start": 637.72,
+   "end": 640.2
+  },
+  {
+   "n": 166,
+   "speaker": "Elif",
+   "en": "Cevap: iki oda ve bir salon.",
+   "ar": "الجواب: غرفتان وصالة.",
+   "start": 640.55,
+   "end": 643.71
+  },
+  {
+   "n": 167,
+   "speaker": "Elif",
+   "en": "İkinci evin sorunu neydi?",
+   "ar": "ما مشكلة البيت الثاني؟",
+   "start": 644.06,
+   "end": 646.38
+  },
+  {
+   "n": 168,
+   "speaker": "Elif",
+   "en": "Cevap: mutfak penceresi sokağa bakıyordu.",
+   "ar": "الجواب: نافذة المطبخ كانت تطل على الشارع.",
+   "start": 646.73,
+   "end": 650.33
+  },
+  {
+   "n": 169,
+   "speaker": "Elif",
+   "en": "Üçüncü evin kirası ne kadardı?",
+   "ar": "كم كان إيجار البيت الثالث؟",
+   "start": 650.68,
+   "end": 653.76
+  },
+  {
+   "n": 170,
+   "speaker": "Elif",
+   "en": "Cevap: on bir bin lira.",
+   "ar": "الجواب: أحد عشر ألف ليرة.",
+   "start": 654.11,
+   "end": 656.79
+  },
+  {
+   "n": 171,
+   "speaker": "Elif",
+   "en": "Hangi evi tuttular?",
+   "ar": "أي بيت استأجروا؟",
+   "start": 657.14,
+   "end": 659.22
+  },
+  {
+   "n": 172,
+   "speaker": "Elif",
+   "en": "Cevap: üçüncü evi tuttular.",
+   "ar": "الجواب: استأجروا البيت الثالث.",
+   "start": 659.57,
+   "end": 662.29
+  },
+  {
+   "n": 173,
+   "speaker": "Elif",
+   "en": "Şimdi alıştırma zamanı.",
+   "ar": "الآن وقت التمرين.",
+   "start": 663.29,
+   "end": 665.81
+  },
+  {
+   "n": 174,
+   "speaker": "Elif",
+   "en": "Birinci alıştırma: kendi evinizi üç cümleyle anlatın. Şimdi sıra sizde.",
+   "ar": "التمرين الأول: صفوا بيتكم في ثلاث جمل. الآن دوركم.",
+   "start": 671.81,
+   "end": 677.53
+  },
+  {
+   "n": 175,
+   "speaker": "Elif",
+   "en": "İkinci alıştırma: «keşke» ile iki cümle kurun. Şimdi sıra sizde.",
+   "ar": "التمرين الثاني: كوّنوا جملتين بأداة «ليت». الآن دوركم.",
+   "start": 683.53,
+   "end": 689.37
+  },
+  {
+   "n": 176,
+   "speaker": "Elif",
+   "en": "Üçüncü alıştırma: bir ev sahibine üç soru sorun. Şimdi sıra sizde.",
+   "ar": "التمرين الثالث: اسألوا صاحب بيت ثلاثة أسئلة. الآن دوركم.",
+   "start": 695.37,
+   "end": 701.45
+  },
+  {
+   "n": 177,
+   "speaker": "Elif",
+   "en": "Dördüncü alıştırma: bu bölümü bir kez daha dinleyin, ama metne bakmayın.",
+   "ar": "التمرين الرابع: استمعوا إلى هذه الحلقة مرة أخرى، لكن دون النظر إلى النص.",
+   "start": 707.45,
+   "end": 713.21
+  },
+  {
+   "n": 178,
+   "speaker": "Elif",
+   "en": "Bugün «Ev Arıyoruz» hikâyesini dinlediniz.",
+   "ar": "استمعتم اليوم إلى قصة «نبحث عن شقة».",
+   "start": 713.56,
+   "end": 717.24
+  },
+  {
+   "n": 179,
+   "speaker": "Elif",
+   "en": "Elif üç eve baktı ve doğru evi seçti.",
+   "ar": "نظرت إليف إلى ثلاثة بيوت واختارت البيت المناسب.",
+   "start": 717.59,
+   "end": 721.51
+  },
+  {
+   "n": 180,
+   "speaker": "Elif",
+   "en": "Doğru sorular sormak, doğru kararı getirir.",
+   "ar": "السؤال الصحيح يجلب القرار الصحيح.",
+   "start": 721.86,
+   "end": 725.34
+  },
+  {
+   "n": 181,
+   "speaker": "Elif",
+   "en": "Bugünün cümlelerini üç kez yüksek sesle söyleyin.",
+   "ar": "قولوا جمل اليوم ثلاث مرات بصوت عالٍ.",
+   "start": 725.69,
+   "end": 729.73
+  },
+  {
+   "n": 182,
+   "speaker": "Elif",
+   "en": "Gelecek bölümde Elif ilk veli toplantısına gidiyor ve öğretmenle konuşuyor.",
+   "ar": "في الحلقة القادمة تذهب إليف إلى أول اجتماع للآباء وتتحدث مع المعلّمة.",
+   "start": 730.08,
+   "end": 736.28
+  },
+  {
+   "n": 183,
+   "speaker": "Elif",
+   "en": "Bu podcast, günlük videolarınızla birlikte ilerliyor.",
+   "ar": "هذا البودكاست يسير مع فيديوهاتكم اليومية.",
+   "start": 736.63,
+   "end": 740.59
+  },
+  {
+   "n": 184,
+   "speaker": "Elif",
+   "en": "Her gün videonuzu izleyin, cümlelerinizi öğrenin ve yüksek sesle konuşun.",
+   "ar": "شاهدوا فيديوكل يوم، وتعلّموا جملكم، وتحدثوا بصوت عالٍ.",
+   "start": 740.94,
+   "end": 747.3
+  },
+  {
+   "n": 185,
+   "speaker": "Elif",
+   "en": "Adım adım, gün gün Türkçe konuşacaksınız.",
+   "ar": "خطوة بخطوة، ويوماً بعد يوم، ستتحدثون التركية.",
+   "start": 747.65,
+   "end": 752.61
+  },
+  {
+   "n": 186,
+   "speaker": "Elif",
+   "en": "«Türkçe Kolay»ı dinlediğiniz için teşekkür ederim, ikinci seviye.",
+   "ar": "شكراً لاستماعكم إلى «توركجه كولاي»، المستوى المبتدئ الثاني.",
+   "start": 752.96,
+   "end": 757.4
+  },
+  {
+   "n": 187,
+   "speaker": "Elif",
+   "en": "Alıştırmaya devam, gülümsemeye devam, yakında görüşürüz.",
+   "ar": "واصلوا التمرين، وواصلوا الابتسام، إلى اللقاء قريباً.",
+   "start": 757.75,
+   "end": 762.27
+  },
+  {
+   "n": 188,
+   "speaker": "Elif",
+   "en": "Son bir kez sloganımız: dinleyin, tekrarlayın, hatırlayın.",
+   "ar": "وللمرة الأخيرة شعارنا: استمعوا، وكرّروا، واحفظوا.",
+   "start": 762.62,
+   "end": 768.5
+  },
+  {
+   "n": 189,
+   "speaker": "Elif",
+   "en": "Dinleyin. Tekrarlayın. Hatırlayın.",
+   "ar": "استمعوا. كرّروا. احفظوا.",
+   "start": 768.85,
+   "end": 772.69
+  },
+  {
+   "n": 190,
+   "speaker": "Elif",
+   "en": "«Türkçe Kolay»da bir sonraki bölümde görüşürüz.",
+   "ar": "إلى الحلقة القادمة في «توركجه كولاي».",
+   "start": 773.04,
+   "end": 776.64
+  }
+ ],
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/turkish-podcasts-a2/main/ep03/lines/",
+  "ext": "mp3",
+  "count": 190,
+  "ver": "b76cf911",
+  "prefix": "tr-a2-ep03"
+ }
+}

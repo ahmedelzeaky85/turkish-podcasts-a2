@@ -1,0 +1,41 @@
+{
+ "id": "tr-a2-ep03",
+ "order": 3,
+ "level": "A2",
+ "language": "tr",
+ "titleEn": "Ev Arıyoruz",
+ "titleAr": "نبحث عن شقة",
+ "durationSeconds": 776.64,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 18392378,
+   "sha256": "536ece3c83d83d186f97c40b337e072b62304d60b19435993dd60e30619e1c39"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 12779992,
+   "sha256": "d7d77a8d761819cbe140fce7305ad0c7b8e0988233bbf237dfcd8de5e6a63691"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 10323638,
+   "sha256": "ed098f72634934efcb8a0a3475ad81852eebad443f2377ffa5961d1d0e6a83af"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 190,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/turkish-podcasts-a2/main/ep03/lines/",
+  "ext": "mp3",
+  "count": 190,
+  "ver": "b76cf911",
+  "prefix": "tr-a2-ep03"
+ },
+ "arVtt": "ep03.ar.vtt",
+ "arVttBytes": 18077,
+ "arVttSha256": "ad2389fcdc013236c1ad2ef00fe2a74f5a05bea682f3e7b973fd8b08641be671",
+ "arabicLatinLines": []
+}
