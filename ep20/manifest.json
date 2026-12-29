@@ -1,0 +1,41 @@
+{
+ "id": "tr-a2-ep20",
+ "order": 20,
+ "level": "A2",
+ "language": "tr",
+ "titleEn": "Türkiye'de Bir Yıl",
+ "titleAr": "سنة في تركيا",
+ "durationSeconds": 702.83,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 16578541,
+   "sha256": "e2acfd2f993a896fb1822f87c65ab0be6a8859f8495527cd677be62b9dd5e129"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 11395384,
+   "sha256": "c1be056bd5cc1fa9ff670c793185f680245baec39b7a31dec0cbaf89960a3367"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 9188801,
+   "sha256": "c7bd1656a92d75a453ed0d18c14936a5010f2cf9949d8499beb9484ad1765f4f"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 183,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/turkish-podcasts-a2/main/ep20/lines/",
+  "ext": "mp3",
+  "count": 183,
+  "ver": "25e003ac",
+  "prefix": "tr-a2-ep20"
+ },
+ "arVtt": "ep20.ar.vtt",
+ "arVttBytes": 15589,
+ "arVttSha256": "16f1f4a799a634e273aacb2de5c6c5e8ef67b68f78c9367ae2f17a0e5f69a440",
+ "arabicLatinLines": []
+}
